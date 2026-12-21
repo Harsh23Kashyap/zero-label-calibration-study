@@ -11,3 +11,5 @@
 
 `amend2_fast.py` and `stratppi_indep.py` are covered by the AMENDMENT-2 seal, `results/amendment-2-freeze.json`.
 - `stratppi_ladder.py`: StratPPI with the bin edges, stratum weights, lambda clipping and sparse-stratum merge as switches, so each convention of the two implementations can be toggled alone, plus a wrapper for GLIDE's StratifiedPPIMeanEstimator (the named reference). Its corners equal `ppi_core.py` and `stratppi_indep.py` to 1.2e-14. Covered by the AMENDMENT-3 seal, `results/amendment-3-freeze.json`.
+
+Implementation reading note: the rectifier variance here uses the difference between the human-label gradient and the weighted autorater gradient, following Equation 11 and the appendix proof in the archived [StratPPI v2 paper](https://arxiv.org/abs/2406.04291v2). Algorithm 1, line 11 on page 6, prints a plus sign instead. The implementations in this package use subtraction. This discrepancy does not establish which expression the authors used in their experiments, and it does not change any saved result here.
