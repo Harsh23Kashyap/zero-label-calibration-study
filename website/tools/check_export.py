@@ -13,6 +13,27 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_DATA = [os.path.join(HERE, "..", "dist", "data.json"), os.path.join(HERE, "..", "public", "data.json")]
 
 
+def reject_nonfinite(value):
+    raise ValueError(f"non-finite JSON number: {value}")
+
+
+def finite_number(value):
+    return type(value) is int or (type(value) is float and math.isfinite(value))
+
+
+def same_value(actual, expected):
+    """Compare JSON values without treating booleans as the numbers 0 and 1."""
+    if isinstance(expected, dict):
+        return (isinstance(actual, dict) and actual.keys() == expected.keys()
+                and all(same_value(actual[k], v) for k, v in expected.items()))
+    if isinstance(expected, list):
+        return (isinstance(actual, list) and len(actual) == len(expected)
+                and all(same_value(a, b) for a, b in zip(actual, expected)))
+    if type(expected) in (int, float):
+        return finite_number(actual) and actual == expected
+    return type(actual) is type(expected) and actual == expected
+
+
 def main(argv):
     if len(argv) < 2:
         print(__doc__)
@@ -23,14 +44,29 @@ def main(argv):
         return 1
     try:
         with open(argv[1]) as f:
-            rec = json.load(f)
+            rec = json.load(f, parse_constant=reject_nonfinite)
         with open(data_path) as f:
-            data = json.load(f)
-    except (OSError, UnicodeError, json.JSONDecodeError) as error:
+            data = json.load(f, parse_constant=reject_nonfinite)
+    except (OSError, UnicodeError, ValueError) as error:
         print(f"FAIL unable to read JSON input ({type(error).__name__})")
         return 1
     if not isinstance(rec, dict) or not isinstance(data, dict):
         print("FAIL record and data must be JSON objects")
+        return 1
+    if type(rec.get("schema")) is not int or rec["schema"] != 1:
+        print("FAIL record schema must be the integer 1")
+        return 1
+    required_target = {"name", "rules", "truth", "judge_reranked", "control_300", "check", "audit", "nested", "budget"}
+    if (type(data.get("schema")) is not int or data["schema"] != 4
+            or not isinstance(data.get("data_sha256"), str)
+            or not isinstance(data.get("package_version"), str)
+            or not isinstance(data.get("claims"), list)
+            or not all(isinstance(c, dict) and isinstance(c.get("id"), str) for c in data["claims"])
+            or not isinstance(data.get("targets"), list)
+            or not data["targets"]
+            or not all(isinstance(t, dict) and required_target <= t.keys()
+                       and isinstance(t["rules"], dict) for t in data["targets"])):
+        print("FAIL unexpected study data shape")
         return 1
     claim_ids = rec.get("claim_ids")
     if not isinstance(claim_ids, list) or not all(isinstance(x, str) for x in claim_ids):
@@ -40,8 +76,7 @@ def main(argv):
         print("FAIL system, rule and method must be strings")
         return 1
     interval = rec.get("interval")
-    number = lambda x: type(x) in (int, float) and math.isfinite(x)
-    if not isinstance(interval, dict) or not all(number(interval.get(key)) for key in ("lo", "hi")) or not number(rec.get("truth")):
+    if not isinstance(interval, dict) or not all(finite_number(interval.get(key)) for key in ("lo", "hi")) or not finite_number(rec.get("truth")):
         print("FAIL interval bounds and truth must be finite numbers")
         return 1
     problems = []
@@ -60,14 +95,14 @@ def main(argv):
         problems.append(f"unknown system {rec.get('system')!r}")
     else:
         rule = target["rules"].get(rec.get("rule"))
-        if rule is None or rec.get("method") not in ("strat", "unstrat"):
+        if not isinstance(rule, dict) or rec.get("method") not in ("strat", "unstrat") or rec["method"] not in rule or "n_sources" not in rule:
             problems.append("unknown rule or method")
         else:
             want = {"truth": target["truth"], "judge_reranked": target["judge_reranked"], "n_sources": rule["n_sources"],
                     "interval": rule[rec["method"]], "control_300": target["control_300"], "check": target["check"],
                     "audit": target["audit"], "nested": target["nested"], "budget": target["budget"]}
             for key, value in want.items():
-                if rec.get(key) != value:
+                if not same_value(rec.get(key), value):
                     problems.append(f"{key} differs from data.json")
             iv = rec.get("interval") or {}
             if iv and iv.get("covers") != (iv.get("lo", 1) <= rec.get("truth", -1) <= iv.get("hi", 0)):
