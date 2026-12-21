@@ -2,6 +2,10 @@
 
 Each runner takes the path to the AttributedQA `ratings.csv` and refuses to write into an existing output directory.
 
+The six `run_extension.py` and `run_amendment1.py` through `run_amendment5.py` wrappers print the worker's status but do not propagate a failed worker's exit code. Their shell exit status alone does not establish a successful run. Check `exit_code` in the printed JSON or run record, and `returncode` in the gzip receipt; both must be zero. Then check that the worker produced every expected output and that the relevant validator reports `passed: true`.
+
+The preserved `results/extension-run-amendment-4-run1.json` is a failed attempt: `exit_code: 1`, `failure_kept: true`, and only two partial output files. `ran: true` records that execution was attempted. It does not mark the analysis complete. Keep that failure and its partial files when running the later amendment under a new name.
+
 - `baseline.py <ratings.csv> <out_dir>`: BayesPPI Table 2 and 3 and StratPPI Figure 2 settings on RTR-10 and Post-6.
 - `baseline_diag.py <ratings.csv> <out_dir>`: authored diagnostic for the baseline misses (binarized autorater, unlabeled-only pool).
 - `dev_check.py <ratings.csv> <out_dir>`: discriminating-power check on the two development systems, run before the seal.
