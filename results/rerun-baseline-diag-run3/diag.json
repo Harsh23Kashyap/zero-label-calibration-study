@@ -1,0 +1,74 @@
+{
+ "RTR-10|remaining": {
+  "difference_auto": {
+   "width": 0.10329709911596974,
+   "coverage": 0.969
+  },
+  "ppi_pp_auto": {
+   "width": 0.08951616831103147,
+   "coverage": 0.9815
+  },
+  "difference_nli": {
+   "width": 0.08929665834533401,
+   "coverage": 0.986
+  },
+  "bayes_strat5_nli": {
+   "width": 0.08359534575522135,
+   "coverage": 0.9855
+  }
+ },
+ "RTR-10|never_labeled": {
+  "difference_auto": {
+   "width": 0.1048298070228201,
+   "coverage": 0.97
+  },
+  "ppi_pp_auto": {
+   "width": 0.0900730800776696,
+   "coverage": 0.9755
+  },
+  "difference_nli": {
+   "width": 0.09050369976786202,
+   "coverage": 0.9855
+  },
+  "bayes_strat5_nli": {
+   "width": 0.08375928066633664,
+   "coverage": 0.977
+  }
+ },
+ "Post-6|remaining": {
+  "difference_auto": {
+   "width": 0.10080866795632369,
+   "coverage": 0.9555
+  },
+  "ppi_pp_auto": {
+   "width": 0.08832653387473093,
+   "coverage": 0.971
+  },
+  "difference_nli": {
+   "width": 0.08639390616541931,
+   "coverage": 0.9675
+  },
+  "bayes_strat5_nli": {
+   "width": 0.08484602853110346,
+   "coverage": 0.961
+  }
+ },
+ "Post-6|never_labeled": {
+  "difference_auto": {
+   "width": 0.10208164424577783,
+   "coverage": 0.946
+  },
+  "ppi_pp_auto": {
+   "width": 0.08875391129890134,
+   "coverage": 0.9635
+  },
+  "difference_nli": {
+   "width": 0.08746104863730725,
+   "coverage": 0.959
+  },
+  "bayes_strat5_nli": {
+   "width": 0.08598025029231166,
+   "coverage": 0.953
+  }
+ }
+}

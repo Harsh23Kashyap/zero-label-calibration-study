@@ -1,0 +1,598 @@
+{
+ "url": "http://127.0.0.1:5300/index.html",
+ "views": {
+  "desktop": {
+   "width": 1440,
+   "height": 900,
+   "navH": 72,
+   "scrollHeight": 14400,
+   "screens": 16,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "top",
+     "cls": "hero section",
+     "top": 0,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-01-a.jpg",
+       "scrollY": 0
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "paper",
+     "cls": "section",
+     "top": 900,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-02-a.jpg",
+       "scrollY": 900
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "study",
+     "cls": "section",
+     "top": 1800,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-03-a.jpg",
+       "scrollY": 1800
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "uncertainty",
+     "cls": "section",
+     "top": 2700,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-04-a.jpg",
+       "scrollY": 2700
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "reranked",
+     "cls": "section",
+     "top": 3600,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-05-a.jpg",
+       "scrollY": 3600
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "statement",
+     "cls": "section statement mo-wh",
+     "top": 4500,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-06-a.jpg",
+       "scrollY": 4500
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "section",
+     "id": "check",
+     "cls": "section",
+     "top": 5400,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-07-a.jpg",
+       "scrollY": 5400
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "tag": "section",
+     "id": "budget",
+     "cls": "section",
+     "top": 6300,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-08-a.jpg",
+       "scrollY": 6300
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "tag": "section",
+     "id": "sweep",
+     "cls": "section",
+     "top": 7200,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-09-a.jpg",
+       "scrollY": 7200
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "tag": "section",
+     "id": "control",
+     "cls": "section",
+     "top": 8100,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-10-a.jpg",
+       "scrollY": 8100
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "tag": "section",
+     "id": "audit",
+     "cls": "section",
+     "top": 9000,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-11-a.jpg",
+       "scrollY": 9000
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "tag": "section",
+     "id": "ladder",
+     "cls": "section",
+     "top": 9900,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-12-a.jpg",
+       "scrollY": 9900
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "tag": "section",
+     "id": "nested",
+     "cls": "section",
+     "top": 10800,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-13-a.jpg",
+       "scrollY": 10800
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "tag": "section",
+     "id": "application",
+     "cls": "section app",
+     "top": 11700,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-14-a.jpg",
+       "scrollY": 11700
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "tag": "section",
+     "id": "methods",
+     "cls": "section methods",
+     "top": 12600,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-15-a.jpg",
+       "scrollY": 12600
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "tag": "footer",
+     "id": "closing",
+     "cls": "closing",
+     "top": 13500,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-16-a.jpg",
+       "scrollY": 13500
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  },
+  "mobile": {
+   "width": 390,
+   "height": 844,
+   "navH": 56,
+   "scrollHeight": 24798,
+   "screens": 29.38,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "top",
+     "cls": "hero section",
+     "top": 0,
+     "h": 1887,
+     "hScreens": 2.24,
+     "offGrid": 199,
+     "tiles": [
+      {
+       "file": "mobile-sec-01-a.jpg",
+       "scrollY": 0
+      },
+      {
+       "file": "mobile-sec-01-b.jpg",
+       "scrollY": 844
+      },
+      {
+       "file": "mobile-sec-01-c.jpg",
+       "scrollY": 1043
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "paper",
+     "cls": "section",
+     "top": 1887,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-02-a.jpg",
+       "scrollY": 1887
+      },
+      {
+       "file": "mobile-sec-02-b.jpg",
+       "scrollY": 2731
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "study",
+     "cls": "section",
+     "top": 3575,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-03-a.jpg",
+       "scrollY": 3575
+      },
+      {
+       "file": "mobile-sec-03-b.jpg",
+       "scrollY": 4419
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "uncertainty",
+     "cls": "section",
+     "top": 5263,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-04-a.jpg",
+       "scrollY": 5263
+      },
+      {
+       "file": "mobile-sec-04-b.jpg",
+       "scrollY": 6107
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "reranked",
+     "cls": "section",
+     "top": 6951,
+     "h": 968,
+     "hScreens": 1.15,
+     "offGrid": 124,
+     "tiles": [
+      {
+       "file": "mobile-sec-05-a.jpg",
+       "scrollY": 6951
+      },
+      {
+       "file": "mobile-sec-05-b.jpg",
+       "scrollY": 7075
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "statement",
+     "cls": "section statement mo-wh",
+     "top": 7918,
+     "h": 844,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-06-a.jpg",
+       "scrollY": 7918
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "section",
+     "id": "check",
+     "cls": "section",
+     "top": 8762,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-07-a.jpg",
+       "scrollY": 8762
+      },
+      {
+       "file": "mobile-sec-07-b.jpg",
+       "scrollY": 9606
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "tag": "section",
+     "id": "budget",
+     "cls": "section",
+     "top": 10450,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-08-a.jpg",
+       "scrollY": 10450
+      },
+      {
+       "file": "mobile-sec-08-b.jpg",
+       "scrollY": 11294
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "tag": "section",
+     "id": "sweep",
+     "cls": "section",
+     "top": 12138,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-09-a.jpg",
+       "scrollY": 12138
+      },
+      {
+       "file": "mobile-sec-09-b.jpg",
+       "scrollY": 12982
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "tag": "section",
+     "id": "control",
+     "cls": "section",
+     "top": 13826,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-10-a.jpg",
+       "scrollY": 13826
+      },
+      {
+       "file": "mobile-sec-10-b.jpg",
+       "scrollY": 14670
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "tag": "section",
+     "id": "audit",
+     "cls": "section",
+     "top": 15514,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-11-a.jpg",
+       "scrollY": 15514
+      },
+      {
+       "file": "mobile-sec-11-b.jpg",
+       "scrollY": 16358
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "tag": "section",
+     "id": "ladder",
+     "cls": "section",
+     "top": 17202,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-12-a.jpg",
+       "scrollY": 17202
+      },
+      {
+       "file": "mobile-sec-12-b.jpg",
+       "scrollY": 18046
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "tag": "section",
+     "id": "nested",
+     "cls": "section",
+     "top": 18890,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-13-a.jpg",
+       "scrollY": 18890
+      },
+      {
+       "file": "mobile-sec-13-b.jpg",
+       "scrollY": 19734
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "tag": "section",
+     "id": "application",
+     "cls": "section app",
+     "top": 20578,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-14-a.jpg",
+       "scrollY": 20578
+      },
+      {
+       "file": "mobile-sec-14-b.jpg",
+       "scrollY": 21422
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "tag": "section",
+     "id": "methods",
+     "cls": "section methods",
+     "top": 22266,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-15-a.jpg",
+       "scrollY": 22266
+      },
+      {
+       "file": "mobile-sec-15-b.jpg",
+       "scrollY": 23110
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "tag": "footer",
+     "id": "closing",
+     "cls": "closing",
+     "top": 23954,
+     "h": 844,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-16-a.jpg",
+       "scrollY": 23954
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  }
+ },
+ "at": "2026-12-11T21:52:23.782Z"
+}

@@ -1,0 +1,151 @@
+{
+ "B": 10000,
+ "resampling": "question IDs with replacement, jointly for all 19 systems, the 1,000 labeled and 2,610 unlabeled questions resampled separately; bins rebuilt on each resample",
+ "primary": {
+  "coverage17_percentile95": {
+   "lo": 0.9411764705882353,
+   "hi": 0.9411764705882353
+  },
+  "count17_percentile95": {
+   "lo": 16.0,
+   "hi": 16.0
+  },
+  "share_count17_ge15": 1.0,
+  "mean_count17": 15.9869,
+  "coverage15_percentile95": {
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  "count15_percentile95": {
+   "lo": 15.0,
+   "hi": 15.0
+  },
+  "share_count15_eq15": 1.0,
+  "mean_count15": 15.0,
+  "unstrat_count17_percentile95": {
+   "lo": 15.0,
+   "hi": 16.0
+  },
+  "ratio17_percentile95": {
+   "lo": 0.6875643238463262,
+   "hi": 0.7864941912649126
+  },
+  "share_ratio17_lt1": 1.0,
+  "ratio15_percentile95": {
+   "lo": 0.6418589530312574,
+   "hi": 0.8884550871836577
+  },
+  "share_ratio15_lt1": 0.999,
+  "width17_percentile95": {
+   "lo": 0.12748701458897485,
+   "hi": 0.17170512289743012
+  },
+  "width15_percentile95": {
+   "lo": 0.13138328043526967,
+   "hi": 0.1768887345413709
+  },
+  "count17_distribution": {
+   "15": 131,
+   "16": 9869
+  }
+ },
+ "no_reranked": {
+  "coverage17_percentile95": {
+   "lo": 0.7647058823529411,
+   "hi": 0.8823529411764706
+  },
+  "count17_percentile95": {
+   "lo": 13.0,
+   "hi": 15.0
+  },
+  "share_count17_ge15": 0.3192,
+  "mean_count17": 14.1981,
+  "coverage15_percentile95": {
+   "lo": 0.8666666666666667,
+   "hi": 1.0
+  },
+  "count15_percentile95": {
+   "lo": 13.0,
+   "hi": 15.0
+  },
+  "share_count15_eq15": 0.311,
+  "mean_count15": 14.1846,
+  "unstrat_count17_percentile95": {
+   "lo": 13.0,
+   "hi": 15.0
+  },
+  "ratio17_percentile95": {
+   "lo": 0.6959400315448476,
+   "hi": 0.7929502345222629
+  },
+  "share_ratio17_lt1": 1.0,
+  "ratio15_percentile95": {
+   "lo": 0.6034235206021475,
+   "hi": 1.0070029083111955
+  },
+  "share_ratio15_lt1": 0.9718,
+  "width17_percentile95": {
+   "lo": 0.04205790979359363,
+   "hi": 0.08103279022611126
+  },
+  "width15_percentile95": {
+   "lo": 0.04208476091649967,
+   "hi": 0.0810861551050865
+  },
+  "count17_distribution": {
+   "12": 21,
+   "13": 1203,
+   "14": 5584,
+   "15": 3158,
+   "16": 34
+  }
+ },
+ "family_blocked": {
+  "coverage17_percentile95": {
+   "lo": 0.8823529411764706,
+   "hi": 0.9411764705882353
+  },
+  "count17_percentile95": {
+   "lo": 15.0,
+   "hi": 16.0
+  },
+  "share_count17_ge15": 1.0,
+  "mean_count17": 15.9577,
+  "coverage15_percentile95": {
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  "count15_percentile95": {
+   "lo": 15.0,
+   "hi": 15.0
+  },
+  "share_count15_eq15": 0.9997,
+  "mean_count15": 14.9997,
+  "unstrat_count17_percentile95": {
+   "lo": 15.0,
+   "hi": 16.0
+  },
+  "ratio17_percentile95": {
+   "lo": 0.6459990345019191,
+   "hi": 0.8302079577951936
+  },
+  "share_ratio17_lt1": 1.0,
+  "ratio15_percentile95": {
+   "lo": 0.5271640853614291,
+   "hi": 1.120749712512338
+  },
+  "share_ratio15_lt1": 0.9203,
+  "width17_percentile95": {
+   "lo": 0.11991930596813427,
+   "hi": 0.16695276989513302
+  },
+  "width15_percentile95": {
+   "lo": 0.12234253829360944,
+   "hi": 0.17093276316215433
+  },
+  "count17_distribution": {
+   "15": 423,
+   "16": 9577
+  }
+ }
+}

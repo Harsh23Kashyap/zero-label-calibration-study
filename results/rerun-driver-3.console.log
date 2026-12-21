@@ -1,0 +1,97 @@
+[
+ {
+  "cmd": [
+   "uv",
+   "sync",
+   "--frozen",
+   "--no-cache",
+   "-p",
+   "3.13"
+  ],
+  "cwd": "./rerun-env-3",
+  "log": "results/rerun-logs-3/uv-sync.log",
+  "exit_code": 0,
+  "seconds": 52.4
+ },
+ {
+  "step": "tests",
+  "cmd": [
+   "./rerun-env-3/.venv/bin/python",
+   "-m",
+   "pytest",
+   "-q",
+   "-p",
+   "no:cacheprovider",
+   "./tests"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-3/tests.log",
+  "exit_code": 0,
+  "seconds": 110.5
+ },
+ {
+  "step": "extension",
+  "cmd": [
+   "./rerun-env-3/.venv/bin/python",
+   "./scripts/run_extension.py",
+   "../../cache/datasets/attributed-qa/ratings.csv",
+   "rerun-extension-run3"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-3/extension.log",
+  "exit_code": 0,
+  "seconds": 884.9
+ },
+ {
+  "step": "baseline",
+  "cmd": [
+   "./rerun-env-3/.venv/bin/python",
+   "./scripts/baseline.py",
+   "../../cache/datasets/attributed-qa/ratings.csv",
+   "./results/rerun-baseline-dev-run3"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-3/baseline.log",
+  "exit_code": 0,
+  "seconds": 304.4
+ },
+ {
+  "step": "baseline-diag",
+  "cmd": [
+   "./rerun-env-3/.venv/bin/python",
+   "./scripts/baseline_diag.py",
+   "../../cache/datasets/attributed-qa/ratings.csv",
+   "./results/rerun-baseline-diag-run3"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-3/baseline-diag.log",
+  "exit_code": 0,
+  "seconds": 195.0
+ },
+ {
+  "step": "dev-check",
+  "cmd": [
+   "./rerun-env-3/.venv/bin/python",
+   "./scripts/dev_check.py",
+   "../../cache/datasets/attributed-qa/ratings.csv",
+   "./results/rerun-dev-check-run3"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-3/dev-check.log",
+  "exit_code": 0,
+  "seconds": 23.6
+ },
+ {
+  "step": "diag-control50",
+  "cmd": [
+   "./rerun-env-3/.venv/bin/python",
+   "./scripts/diag_control50.py",
+   "../../cache/datasets/attributed-qa/ratings.csv",
+   "./results/rerun-diag-control50-run3"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-3/diag-control50.log",
+  "exit_code": 0,
+  "seconds": 614.0
+ }
+]

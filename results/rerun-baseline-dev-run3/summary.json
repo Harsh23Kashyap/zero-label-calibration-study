@@ -1,0 +1,342 @@
+{
+ "n_labels": 300,
+ "trials_per_seed": 1000,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "systems": {
+  "RTR-10": {
+   "truth": 0.655,
+   "n_rows": 3610,
+   "n_unlabeled_pool": 3310,
+   "per_seed": [
+    {
+     "seed": 0,
+     "width": {
+      "classical_cp": 0.11037604673577212,
+      "wald": 0.10748214925294311,
+      "difference": 0.08924767958588677,
+      "ppi_pp": 0.08490603200471136,
+      "bayes_strat5": 0.08341029554876633,
+      "gauss_strat5": 0.08069449498619621,
+      "stratppi10": 0.08065901188887077
+     },
+     "coverage": {
+      "classical_cp": 0.978,
+      "wald": 0.968,
+      "difference": 0.983,
+      "ppi_pp": 0.98,
+      "bayes_strat5": 0.976,
+      "gauss_strat5": 0.971,
+      "stratppi10": 0.979
+     }
+    },
+    {
+     "seed": 1,
+     "width": {
+      "classical_cp": 0.11024356647024607,
+      "wald": 0.10734852501822109,
+      "difference": 0.08922292786106115,
+      "ppi_pp": 0.08487516000828908,
+      "bayes_strat5": 0.08349529258638853,
+      "gauss_strat5": 0.08083327162107448,
+      "stratppi10": 0.08089073068619564
+     },
+     "coverage": {
+      "classical_cp": 0.985,
+      "wald": 0.977,
+      "difference": 0.982,
+      "ppi_pp": 0.982,
+      "bayes_strat5": 0.983,
+      "gauss_strat5": 0.98,
+      "stratppi10": 0.978
+     }
+    },
+    {
+     "seed": 2,
+     "width": {
+      "classical_cp": 0.11034283888971083,
+      "wald": 0.10744865941242142,
+      "difference": 0.08927780209659326,
+      "ppi_pp": 0.08494051551503841,
+      "bayes_strat5": 0.08349326303206285,
+      "gauss_strat5": 0.0807856740352731,
+      "stratppi10": 0.08083201654228793
+     },
+     "coverage": {
+      "classical_cp": 0.985,
+      "wald": 0.982,
+      "difference": 0.98,
+      "ppi_pp": 0.978,
+      "bayes_strat5": 0.977,
+      "gauss_strat5": 0.973,
+      "stratppi10": 0.978
+     }
+    },
+    {
+     "seed": 3,
+     "width": {
+      "classical_cp": 0.1104276076019114,
+      "wald": 0.10753415727249663,
+      "difference": 0.08936448901923208,
+      "ppi_pp": 0.08503478292583015,
+      "bayes_strat5": 0.08374155322909735,
+      "gauss_strat5": 0.08100538243694669,
+      "stratppi10": 0.08099288807040947
+     },
+     "coverage": {
+      "classical_cp": 0.984,
+      "wald": 0.979,
+      "difference": 0.982,
+      "ppi_pp": 0.987,
+      "bayes_strat5": 0.977,
+      "gauss_strat5": 0.97,
+      "stratppi10": 0.974
+     }
+    },
+    {
+     "seed": 4,
+     "width": {
+      "classical_cp": 0.11025140891234318,
+      "wald": 0.10735643725840595,
+      "difference": 0.08906891339793944,
+      "ppi_pp": 0.08476419302766719,
+      "bayes_strat5": 0.0834331999839546,
+      "gauss_strat5": 0.08072358845095505,
+      "stratppi10": 0.08077559763434397
+     },
+     "coverage": {
+      "classical_cp": 0.978,
+      "wald": 0.97,
+      "difference": 0.982,
+      "ppi_pp": 0.983,
+      "bayes_strat5": 0.984,
+      "gauss_strat5": 0.983,
+      "stratppi10": 0.983
+     }
+    }
+   ],
+   "width_mean": {
+    "classical_cp": 0.11032829372199673,
+    "wald": 0.10743398564289763,
+    "difference": 0.08923636239214254,
+    "ppi_pp": 0.08490413669630724,
+    "bayes_strat5": 0.08351472087605394,
+    "gauss_strat5": 0.0808084823060891,
+    "stratppi10": 0.08083004896442154
+   },
+   "width_seed_range": {
+    "classical_cp": [
+     0.11024356647024607,
+     0.1104276076019114
+    ],
+    "wald": [
+     0.10734852501822109,
+     0.10753415727249663
+    ],
+    "difference": [
+     0.08906891339793944,
+     0.08936448901923208
+    ],
+    "ppi_pp": [
+     0.08476419302766719,
+     0.08503478292583015
+    ],
+    "bayes_strat5": [
+     0.08341029554876633,
+     0.08374155322909735
+    ],
+    "gauss_strat5": [
+     0.08069449498619621,
+     0.08100538243694669
+    ],
+    "stratppi10": [
+     0.08065901188887077,
+     0.08099288807040947
+    ]
+   },
+   "coverage_mean": {
+    "classical_cp": 0.982,
+    "wald": 0.9751999999999998,
+    "difference": 0.9818,
+    "ppi_pp": 0.982,
+    "bayes_strat5": 0.9794,
+    "gauss_strat5": 0.9753999999999999,
+    "stratppi10": 0.9783999999999999
+   },
+   "cross_check_max_abs_width_diff": {
+    "ppi_py_difference": 0.00015431003426824574,
+    "ppi_py_ppipp": 0.00014794458413835976
+   }
+  },
+  "Post-6": {
+   "truth": 0.556,
+   "n_rows": 3610,
+   "n_unlabeled_pool": 3310,
+   "per_seed": [
+    {
+     "seed": 0,
+     "width": {
+      "classical_cp": 0.11516459292500136,
+      "wald": 0.11231154260446853,
+      "difference": 0.08623991118987277,
+      "ppi_pp": 0.08275191668601353,
+      "bayes_strat5": 0.08492589939369664,
+      "gauss_strat5": 0.08139988629616718,
+      "stratppi10": 0.08028983520150548
+     },
+     "coverage": {
+      "classical_cp": 0.987,
+      "wald": 0.983,
+      "difference": 0.965,
+      "ppi_pp": 0.968,
+      "bayes_strat5": 0.954,
+      "gauss_strat5": 0.946,
+      "stratppi10": 0.951
+     }
+    },
+    {
+     "seed": 1,
+     "width": {
+      "classical_cp": 0.11517185221547609,
+      "wald": 0.11231886280648036,
+      "difference": 0.08624668584737875,
+      "ppi_pp": 0.08277599584913452,
+      "bayes_strat5": 0.08490600924999103,
+      "gauss_strat5": 0.08138490144803975,
+      "stratppi10": 0.08033500482996135
+     },
+     "coverage": {
+      "classical_cp": 0.981,
+      "wald": 0.978,
+      "difference": 0.97,
+      "ppi_pp": 0.973,
+      "bayes_strat5": 0.958,
+      "gauss_strat5": 0.945,
+      "stratppi10": 0.951
+     }
+    },
+    {
+     "seed": 2,
+     "width": {
+      "classical_cp": 0.1151967248502103,
+      "wald": 0.11234394443202937,
+      "difference": 0.08628164901571772,
+      "ppi_pp": 0.08280206922676296,
+      "bayes_strat5": 0.08482335019503223,
+      "gauss_strat5": 0.08137114706944856,
+      "stratppi10": 0.08028226186715648
+     },
+     "coverage": {
+      "classical_cp": 0.982,
+      "wald": 0.978,
+      "difference": 0.976,
+      "ppi_pp": 0.978,
+      "bayes_strat5": 0.967,
+      "gauss_strat5": 0.958,
+      "stratppi10": 0.959
+     }
+    },
+    {
+     "seed": 3,
+     "width": {
+      "classical_cp": 0.11518610760965393,
+      "wald": 0.11233323806024886,
+      "difference": 0.0862047981444604,
+      "ppi_pp": 0.082741503869048,
+      "bayes_strat5": 0.0847372782809221,
+      "gauss_strat5": 0.08123832340184692,
+      "stratppi10": 0.08019738226622511
+     },
+     "coverage": {
+      "classical_cp": 0.978,
+      "wald": 0.975,
+      "difference": 0.972,
+      "ppi_pp": 0.977,
+      "bayes_strat5": 0.963,
+      "gauss_strat5": 0.956,
+      "stratppi10": 0.955
+     }
+    },
+    {
+     "seed": 4,
+     "width": {
+      "classical_cp": 0.11515861671312341,
+      "wald": 0.11230551549397184,
+      "difference": 0.08620827569619442,
+      "ppi_pp": 0.08272284954909119,
+      "bayes_strat5": 0.08482449723258918,
+      "gauss_strat5": 0.08135101386137848,
+      "stratppi10": 0.08024602575470043
+     },
+     "coverage": {
+      "classical_cp": 0.989,
+      "wald": 0.985,
+      "difference": 0.966,
+      "ppi_pp": 0.971,
+      "bayes_strat5": 0.954,
+      "gauss_strat5": 0.948,
+      "stratppi10": 0.948
+     }
+    }
+   ],
+   "width_mean": {
+    "classical_cp": 0.11517557886269303,
+    "wald": 0.1123226206794398,
+    "difference": 0.08623626397872482,
+    "ppi_pp": 0.08275886703601004,
+    "bayes_strat5": 0.08484340687044624,
+    "gauss_strat5": 0.08134905441537618,
+    "stratppi10": 0.08027010198390976
+   },
+   "width_seed_range": {
+    "classical_cp": [
+     0.11515861671312341,
+     0.1151967248502103
+    ],
+    "wald": [
+     0.11230551549397184,
+     0.11234394443202937
+    ],
+    "difference": [
+     0.0862047981444604,
+     0.08628164901571772
+    ],
+    "ppi_pp": [
+     0.08272284954909119,
+     0.08280206922676296
+    ],
+    "bayes_strat5": [
+     0.0847372782809221,
+     0.08492589939369664
+    ],
+    "gauss_strat5": [
+     0.08123832340184692,
+     0.08139988629616718
+    ],
+    "stratppi10": [
+     0.08019738226622511,
+     0.08033500482996135
+    ]
+   },
+   "coverage_mean": {
+    "classical_cp": 0.9833999999999999,
+    "wald": 0.9798,
+    "difference": 0.9698,
+    "ppi_pp": 0.9733999999999998,
+    "bayes_strat5": 0.9592,
+    "gauss_strat5": 0.9506,
+    "stratppi10": 0.9527999999999999
+   },
+   "cross_check_max_abs_width_diff": {
+    "ppi_py_difference": 0.00014135128476544523,
+    "ppi_py_ppipp": 0.00014180511980965704
+   }
+  }
+ },
+ "elapsed_s": 276.6
+}

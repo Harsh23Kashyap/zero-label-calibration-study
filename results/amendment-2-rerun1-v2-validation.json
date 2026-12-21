@@ -1,0 +1,575 @@
+{
+ "validator": "validate/validate_amendment2.py",
+ "validator_version": 2,
+ "validator_sha256": "f69c3ccf7f0699712324a9efa10d10c6ba608c54fec2e9b9c51ade76fb03b2bc",
+ "changes_from_version_1": [
+  "version 1 (validate/superseded/validate_amendment2.v1.py) wrote amendment-2-validation.json and amendment-2-rerun1-validation.json, which failed 2 checks through two validator defects:",
+  "pool dependence: version 1 looked up the wrong summary.json block (evaluation_17 instead of non_reranked_15); version 2 reads both blocks by their exact keys",
+  "bootstrap mean counts: version 1's tolerance was 0 when this validator's own resamples never moved the count; version 2 floors the variance at 0.25 / n, the rule already used for per-target split coverage",
+  "corruption tests: a corruption now counts as rejected only through a check that passes on the clean outputs"
+ ],
+ "run_dir": "results/amendment-2-rerun1",
+ "inputs": {
+  "results/amendment-2-rerun1/exactness.json": "b82f9351264fe68b2ddf0cc022771c2a8105a3120da524ae48482e71423fd35b",
+  "results/amendment-2-rerun1/family_blocked.json": "8d436fffa979238b70a14bc5679e3484e1777767da68edfd33e296261cd1b655",
+  "results/amendment-2-rerun1/question_split.json": "573a1452b34e9c987a0ea03fcae3ee59a9a7f03da1c64ea62723e7300b3ca692",
+  "results/amendment-2-rerun1/stratppi_audit.json": "d4e9e5973ccb3c05591cac317fb79a6af36b2a369a5de5630d43394f64c4bea5",
+  "results/amendment-2-rerun1/cluster_bootstrap.json": "7d1aa8004afcb4ec7a32cf5857cca4ad4ccb52e0eda5749edf2a19772df2302d",
+  "results/amendment-2-rerun1/summary.json": "1af745959e04b517405f2c71272ff70ecc2f1a7f805216127463d4c4935f7339",
+  "results/amendment-2-rerun1.receipt.json.gz": "39987ee44a5b4eb7c8e5c2701a614f1ac61f0abdfbca71e61a9aa5e83995519c",
+  "ratings.csv (cache/datasets/attributed-qa)": "fc534f1c812ed11b689550714cf5f1481d2a5f4179e6960882a7aee02e9f6d56"
+ },
+ "missing_outputs": [],
+ "definitions_used": [
+  "families: Post = Post-1 to Post-8 and Post+auto_ais_reranking; RTR = the eight random-label RTR systems and RTR+auto_ais_reranking; LLM-as-retriever alone (AMENDMENT-2.md A2)",
+  "family-blocked: sources outside the target's family; calibration on the 18 non-target systems, each estimated from systems outside its own family with the target excluded; half-width t(0.975, df = number of calibration systems) x RMS",
+  "stratified estimate, bins, w_tk and Delta_k as in PROTOCOL.md Methods (equal-frequency K = 5 bins on the system's 3,610 scores, numpy linear quantiles, searchsorted side=right; mean f over the labeled rows)",
+  "question split: this validator's own halves (numpy default_rng seed 11); corrections from half A, the target's and calibration systems' shares, score means and truths from half B, then reversed; bins on all 3,610 scores",
+  "cluster bootstrap: this validator's own resamples (seed 12); labeled and unlabeled question IDs resampled separately with replacement, jointly for the 19 systems; bins rebuilt on each resample; percentile 2.5 and 97.5",
+  "third StratPPI: per-stratum PPI++ with lambda_k = cov(Y, f) / ((1 + n_k / N_k) var(f over the stratum)), no clipping; weights from the population; V1 population = 3,610 rows with truth the 1,000-label mean; V2 population = the 1,000 labeled rows; bins are quantiles of the population's scores; own draws (seed 13)",
+  "tolerances fixed before comparing: deterministic values 1e-9; Monte Carlo means 4 standard errors; medians 4 x 1.2533 standard errors; bootstrap count bounds 1; other bootstrap bounds max(0.01, 15% of the interval); third-implementation coverage 4 standard errors plus 0.02 against either run implementation, and the same below-nominal flag"
+ ],
+ "passed": true,
+ "checks": [
+  {
+   "name": "ratings.csv sha256 equals the environment/README value",
+   "ok": true,
+   "detail": "fc534f1c812ed11b689550714cf5f1481d2a5f4179e6960882a7aee02e9f6d56"
+  },
+  {
+   "name": "receipt input sha256 equals ratings.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "19 randomly labeled systems share one set of 1,000 labeled questions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "exactness.json: passed, every max_abs_diff <= 1e-9, 0 coverage flips",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "family_blocked.json primary: 19 targets in pool order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "family_blocked.json primary: every per-target value recomputed (1e-9)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "family_blocked.json primary: aggregates over 17, 15 and 2 targets recomputed",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "family_blocked.json no_reranked: 19 targets in pool order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "family_blocked.json no_reranked: every per-target value recomputed (1e-9)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "family_blocked.json no_reranked: aggregates over 17, 15 and 2 targets recomputed",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "family_blocked.json family_blocked: 19 targets in pool order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "family_blocked.json family_blocked: every per-target value recomputed (1e-9)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "family_blocked.json family_blocked: aggregates over 17, 15 and 2 targets recomputed",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "family_blocked.json family_blocked_no_reranked: 19 targets in pool order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "family_blocked.json family_blocked_no_reranked: every per-target value recomputed (1e-9)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "family_blocked.json family_blocked_no_reranked: aggregates over 17, 15 and 2 targets recomputed",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "family_blocked.json primary equals the sealed extension-run1 primary_all_sources_K5",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "family_blocked.json no_reranked equals the sealed extension-run1 no_judge_reranked_sources_K5",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "family-blocked sources never share the target's family",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "question split: identity, both halves = all 1,000 questions reproduce the full-data rules exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "question_split.json: 500 splits, 1,000 evaluations, halves of 500",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "question_split.json primary: summaries within Monte Carlo tolerance of the validator's own splits",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "question_split.json no_reranked: summaries within Monte Carlo tolerance of the validator's own splits",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "question_split.json family_blocked: summaries within Monte Carlo tolerance of the validator's own splits",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "question_split.json family_blocked_no_reranked: summaries within Monte Carlo tolerance of the validator's own splits",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "cluster_bootstrap.json present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cluster_bootstrap.json: B = 10,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cluster_bootstrap.json primary: percentile bounds within tolerance of the validator's own resamples",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "cluster_bootstrap.json no_reranked: percentile bounds within tolerance of the validator's own resamples",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "cluster_bootstrap.json family_blocked: percentile bounds within tolerance of the validator's own resamples",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "stratppi_audit.json present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "audit selection: label-free gaps and z values recomputed for 19 systems (1e-9)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "audit replay: first implementation reproduces the sealed n = 300 covered counts on 17 targets",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "audit replay Post-3: first implementation 4,426 of 5,000 (0.8852), the sealed 0.885",
+   "ok": true,
+   "detail": "4426"
+  },
+  {
+   "name": "audit new draws: 19 systems x 10,000 draws, coverage = covered / trials",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "audit simultaneous 95%: Bonferroni Clopper-Pearson bounds and below-nominal flags recomputed",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "audit verdict recomputed from the AMENDMENT-2.md rule: design_mismatch",
+   "ok": true,
+   "detail": "design_mismatch"
+  },
+  {
+   "name": "audit: third StratPPI implementation on fresh draws agrees with the run's coverage and below-nominal flags",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "summary.json present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "summary.json repeats family_blocked, question_split, cluster_bootstrap and the verdict unchanged",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "summary.json pool and evaluation cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "pool dependence (A5) on the 15 non-reranked targets recomputed from the sealed outputs",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal freeze.json: PROTOCOL.md",
+   "ok": true,
+   "detail": "ed0fb60245eb"
+  },
+  {
+   "name": "seal freeze.json: environment/pyproject.toml",
+   "ok": true,
+   "detail": "a988758ab6b0"
+  },
+  {
+   "name": "seal freeze.json: environment/uv.lock",
+   "ok": true,
+   "detail": "c4a76ca474dc"
+  },
+  {
+   "name": "seal freeze.json: scripts/extension.py",
+   "ok": true,
+   "detail": "aec8d3137f0d"
+  },
+  {
+   "name": "seal freeze.json: scripts/run_extension.py",
+   "ok": true,
+   "detail": "d60f80b51a83"
+  },
+  {
+   "name": "seal freeze.json: src/ppi_core.py",
+   "ok": true,
+   "detail": "961fcb8a37a9"
+  },
+  {
+   "name": "seal freeze.json: src/transfer_study.py",
+   "ok": true,
+   "detail": "3d8cabb48d27"
+  },
+  {
+   "name": "seal freeze.json: tests/test_estimators.py",
+   "ok": true,
+   "detail": "7748d2ec23ae"
+  },
+  {
+   "name": "seal amendment-2-freeze.json: AMENDMENT-2.md",
+   "ok": true,
+   "detail": "c4e83d75d817"
+  },
+  {
+   "name": "seal amendment-2-freeze.json: environment/uv.lock",
+   "ok": true,
+   "detail": "c4a76ca474dc"
+  },
+  {
+   "name": "seal amendment-2-freeze.json: scripts/amendment2.py",
+   "ok": true,
+   "detail": "fa3fbc8f9f2d"
+  },
+  {
+   "name": "seal amendment-2-freeze.json: scripts/run_amendment2.py",
+   "ok": true,
+   "detail": "e6360a056522"
+  },
+  {
+   "name": "seal amendment-2-freeze.json: src/amend2_fast.py",
+   "ok": true,
+   "detail": "db0f626760d2"
+  },
+  {
+   "name": "seal amendment-2-freeze.json: src/ppi_core.py",
+   "ok": true,
+   "detail": "961fcb8a37a9"
+  },
+  {
+   "name": "seal amendment-2-freeze.json: src/stratppi_indep.py",
+   "ok": true,
+   "detail": "ca1e05b8c419"
+  },
+  {
+   "name": "seal amendment-2-freeze.json: src/transfer_study.py",
+   "ok": true,
+   "detail": "3d8cabb48d27"
+  },
+  {
+   "name": "seal amendment-2-freeze.json: tests/test_amendment2.py",
+   "ok": true,
+   "detail": "29fb3c83db91"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the target names of two family-blocked records",
+   "rejected": true,
+   "failed_checks": [
+    "family_blocked.json family_blocked: 19 targets in pool order",
+    "family_blocked.json family_blocked: every per-target value recomputed (1e-9)"
+   ]
+  },
+  {
+   "name": "reorder: RTR-6 human labels shifted by one labeled row against their scores",
+   "rejected": true,
+   "failed_checks": [
+    "family_blocked.json primary: every per-target value recomputed (1e-9)",
+    "family_blocked.json primary: aggregates over 17, 15 and 2 targets recomputed",
+    "family_blocked.json no_reranked: every per-target value recomputed (1e-9)",
+    "family_blocked.json no_reranked: aggregates over 17, 15 and 2 targets recomputed"
+   ]
+  },
+  {
+   "name": "score change: one family-blocked stratified estimate +0.0001",
+   "rejected": true,
+   "failed_checks": [
+    "family_blocked.json family_blocked: every per-target value recomputed (1e-9)"
+   ]
+  },
+  {
+   "name": "score change: one LLM-as-retriever nli_score +0.3 in the data",
+   "rejected": true,
+   "failed_checks": [
+    "family_blocked.json primary: every per-target value recomputed (1e-9)",
+    "family_blocked.json primary: aggregates over 17, 15 and 2 targets recomputed",
+    "family_blocked.json no_reranked: every per-target value recomputed (1e-9)",
+    "family_blocked.json no_reranked: aggregates over 17, 15 and 2 targets recomputed"
+   ]
+  },
+  {
+   "name": "score change: question-split RTR-4 coverage 0.996 to 0.9",
+   "rejected": true,
+   "failed_checks": [
+    "question_split.json family_blocked: summaries within Monte Carlo tolerance of the validator's own splits"
+   ]
+  },
+  {
+   "name": "score change: bootstrap upper bound of the family-blocked RMS ratio +0.1",
+   "rejected": true,
+   "failed_checks": [
+    "cluster_bootstrap.json family_blocked: percentile bounds within tolerance of the validator's own resamples",
+    "summary.json repeats family_blocked, question_split, cluster_bootstrap and the verdict unchanged"
+   ]
+  },
+  {
+   "name": "score change: Post-3 V2 covered count -600 (second implementation)",
+   "rejected": true,
+   "failed_checks": [
+    "audit new draws: 19 systems x 10,000 draws, coverage = covered / trials",
+    "audit simultaneous 95%: Bonferroni Clopper-Pearson bounds and below-nominal flags recomputed"
+   ]
+  },
+  {
+   "name": "label flip: audit verdict code replaced",
+   "rejected": true,
+   "failed_checks": [
+    "audit verdict recomputed from the AMENDMENT-2.md rule: design_mismatch",
+    "summary.json repeats family_blocked, question_split, cluster_bootstrap and the verdict unchanged"
+   ]
+  },
+  {
+   "name": "membership change: a Post source added to the Post-3 family-blocked source list",
+   "rejected": true,
+   "failed_checks": [
+    "family_blocked.json family_blocked: every per-target value recomputed (1e-9)",
+    "family-blocked sources never share the target's family"
+   ]
+  },
+  {
+   "name": "membership change: one target dropped from the family-blocked records",
+   "rejected": true,
+   "failed_checks": [
+    "family_blocked.json family_blocked: 19 targets in pool order",
+    "family_blocked.json family_blocked: every per-target value recomputed (1e-9)"
+   ]
+  },
+  {
+   "name": "label flip: one Post-8 human label flipped in the data",
+   "rejected": true,
+   "failed_checks": [
+    "family_blocked.json primary: every per-target value recomputed (1e-9)",
+    "family_blocked.json primary: aggregates over 17, 15 and 2 targets recomputed",
+    "family_blocked.json no_reranked: every per-target value recomputed (1e-9)",
+    "family_blocked.json no_reranked: aggregates over 17, 15 and 2 targets recomputed"
+   ]
+  },
+  {
+   "name": "label flip: covers flag of Post+auto_ais_reranking family-blocked interval",
+   "rejected": true,
+   "failed_checks": [
+    "family_blocked.json family_blocked: every per-target value recomputed (1e-9)"
+   ]
+  },
+  {
+   "name": "count change: family-blocked count 16 to 17",
+   "rejected": true,
+   "failed_checks": [
+    "family_blocked.json family_blocked: aggregates over 17, 15 and 2 targets recomputed",
+    "summary.json repeats family_blocked, question_split, cluster_bootstrap and the verdict unchanged"
+   ]
+  }
+ ],
+ "recomputed": {
+  "family_blocked_count17": 16,
+  "family_blocked_mean_width17": 0.13509765039724841,
+  "family_blocked_rms_ratio17": 0.7132401972689072,
+  "family_blocked_no_reranked_count17": 15,
+  "primary_count17": 16,
+  "question_split_family_blocked_mean_count17": 15.984,
+  "bootstrap_count17_percentile95": {
+   "primary": [
+    16.0,
+    16.0
+   ],
+   "no_reranked": [
+    13.0,
+    15.0
+   ],
+   "family_blocked": [
+    15.0,
+    16.0
+   ]
+  },
+  "bootstrap_ratio17_percentile95": {
+   "primary": [
+    0.688529573645038,
+    0.7886065213546536
+   ],
+   "no_reranked": [
+    0.6978036918310059,
+    0.7948804527809303
+   ],
+   "family_blocked": [
+    0.6459596866129117,
+    0.8289470213880366
+   ]
+  },
+  "audit_third_implementation": {
+   "Post-3": {
+    "v1": {
+     "covered": 4547,
+     "trials": 5000,
+     "coverage": 0.9094,
+     "simultaneous_95": [
+      0.8965637510652159,
+      0.9211827438361792
+     ]
+    },
+    "v2": {
+     "covered": 4893,
+     "trials": 5000,
+     "coverage": 0.9786,
+     "simultaneous_95": [
+      0.9717088530884909,
+      0.984246684410952
+     ]
+    }
+   },
+   "Post-7": {
+    "v1": {
+     "covered": 4566,
+     "trials": 5000,
+     "coverage": 0.9132,
+     "simultaneous_95": [
+      0.9005922484294903,
+      0.924744240977079
+     ]
+    },
+    "v2": {
+     "covered": 4888,
+     "trials": 5000,
+     "coverage": 0.9776,
+     "simultaneous_95": [
+      0.9705719712177012,
+      0.9833867232191603
+     ]
+    }
+   },
+   "RTR-10": {
+    "v1": {
+     "covered": 4866,
+     "trials": 5000,
+     "coverage": 0.9732,
+     "simultaneous_95": [
+      0.9656056172730854,
+      0.9795665711473909
+     ]
+    },
+    "v2": {
+     "covered": 4871,
+     "trials": 5000,
+     "coverage": 0.9742,
+     "simultaneous_95": [
+      0.9667296328206069,
+      0.9804395376519605
+     ]
+    }
+   },
+   "Post-6": {
+    "v1": {
+     "covered": 4781,
+     "trials": 5000,
+     "coverage": 0.9562,
+     "simultaneous_95": [
+      0.9467992682236054,
+      0.9644216842684149
+     ]
+    },
+    "v2": {
+     "covered": 4890,
+     "trials": 5000,
+     "coverage": 0.978,
+     "simultaneous_95": [
+      0.9710263237020873,
+      0.983731112659712
+     ]
+    }
+   }
+  },
+  "post3_gap_z": -1.3832723166996923,
+  "audit_verdict_rule": "design_mismatch"
+ },
+ "monte_carlo": {
+  "question_splits": 250,
+  "evaluations": 500,
+  "bootstrap_resamples": 2000,
+  "audit_draws_per_system_and_design": 5000,
+  "seeds": {
+   "splits": 11,
+   "bootstrap": 12,
+   "audit": 13
+  }
+ },
+ "not_validated": [
+  "the run's own question halves, bootstrap resamples and audit draws (not recorded in the outputs); they are checked through this validator's own Monte Carlo against the run's summaries",
+  "the run's second StratPPI implementation itself; the third implementation here is compared with its coverage only",
+  "the V1-prop arm (proportional allocation draws) beyond its count and bound identities"
+ ]
+}

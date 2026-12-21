@@ -1,0 +1,184 @@
+{
+ "per_target": {
+  "LLM-as-retriever": {
+   "trials": 5000,
+   "sealed_nan_trials": 4,
+   "sealed_coverage_nan_as_miss": 0.9268,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.9274,
+   "fixed_mean_width": 0.17549143745031057,
+   "trials_with_a_sparse_bin": 4,
+   "trials_whose_interval_changed": 4
+  },
+  "Post+auto_ais_reranking": {
+   "trials": 5000,
+   "sealed_nan_trials": 5,
+   "sealed_coverage_nan_as_miss": 0.921,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.922,
+   "fixed_mean_width": 0.21620423286162876,
+   "trials_with_a_sparse_bin": 5,
+   "trials_whose_interval_changed": 5
+  },
+  "Post-1": {
+   "trials": 5000,
+   "sealed_nan_trials": 9,
+   "sealed_coverage_nan_as_miss": 0.9272,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.9288,
+   "fixed_mean_width": 0.1890061864119636,
+   "trials_with_a_sparse_bin": 9,
+   "trials_whose_interval_changed": 9
+  },
+  "Post-2": {
+   "trials": 5000,
+   "sealed_nan_trials": 5,
+   "sealed_coverage_nan_as_miss": 0.9258,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.9266,
+   "fixed_mean_width": 0.19400520923976664,
+   "trials_with_a_sparse_bin": 5,
+   "trials_whose_interval_changed": 5
+  },
+  "Post-3": {
+   "trials": 5000,
+   "sealed_nan_trials": 5,
+   "sealed_coverage_nan_as_miss": 0.902,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.9026,
+   "fixed_mean_width": 0.1806021129886348,
+   "trials_with_a_sparse_bin": 5,
+   "trials_whose_interval_changed": 5
+  },
+  "Post-4": {
+   "trials": 5000,
+   "sealed_nan_trials": 6,
+   "sealed_coverage_nan_as_miss": 0.9218,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.9228,
+   "fixed_mean_width": 0.1862995310703363,
+   "trials_with_a_sparse_bin": 6,
+   "trials_whose_interval_changed": 6
+  },
+  "Post-5": {
+   "trials": 5000,
+   "sealed_nan_trials": 4,
+   "sealed_coverage_nan_as_miss": 0.9258,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.9264,
+   "fixed_mean_width": 0.16476429559116149,
+   "trials_with_a_sparse_bin": 4,
+   "trials_whose_interval_changed": 4
+  },
+  "Post-7": {
+   "trials": 5000,
+   "sealed_nan_trials": 5,
+   "sealed_coverage_nan_as_miss": 0.9154,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.9164,
+   "fixed_mean_width": 0.16179345689328786,
+   "trials_with_a_sparse_bin": 5,
+   "trials_whose_interval_changed": 5
+  },
+  "Post-8": {
+   "trials": 5000,
+   "sealed_nan_trials": 6,
+   "sealed_coverage_nan_as_miss": 0.9322,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.9334,
+   "fixed_mean_width": 0.18625041465831801,
+   "trials_with_a_sparse_bin": 6,
+   "trials_whose_interval_changed": 6
+  },
+  "RTR+auto_ais_reranking": {
+   "trials": 5000,
+   "sealed_nan_trials": 10,
+   "sealed_coverage_nan_as_miss": 0.9288,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.9302,
+   "fixed_mean_width": 0.2072355255160161,
+   "trials_with_a_sparse_bin": 10,
+   "trials_whose_interval_changed": 10
+  },
+  "RTR-11": {
+   "trials": 5000,
+   "sealed_nan_trials": 4,
+   "sealed_coverage_nan_as_miss": 0.9172,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.918,
+   "fixed_mean_width": 0.1734298172981745,
+   "trials_with_a_sparse_bin": 4,
+   "trials_whose_interval_changed": 4
+  },
+  "RTR-12": {
+   "trials": 5000,
+   "sealed_nan_trials": 10,
+   "sealed_coverage_nan_as_miss": 0.9254,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.9272,
+   "fixed_mean_width": 0.19653788181305198,
+   "trials_with_a_sparse_bin": 10,
+   "trials_whose_interval_changed": 10
+  },
+  "RTR-2": {
+   "trials": 5000,
+   "sealed_nan_trials": 1,
+   "sealed_coverage_nan_as_miss": 0.922,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.922,
+   "fixed_mean_width": 0.1455951854721439,
+   "trials_with_a_sparse_bin": 1,
+   "trials_whose_interval_changed": 1
+  },
+  "RTR-4": {
+   "trials": 5000,
+   "sealed_nan_trials": 6,
+   "sealed_coverage_nan_as_miss": 0.929,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.9302,
+   "fixed_mean_width": 0.18902242626834723,
+   "trials_with_a_sparse_bin": 6,
+   "trials_whose_interval_changed": 6
+  },
+  "RTR-6": {
+   "trials": 5000,
+   "sealed_nan_trials": 6,
+   "sealed_coverage_nan_as_miss": 0.922,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.9232,
+   "fixed_mean_width": 0.18536476331201096,
+   "trials_with_a_sparse_bin": 6,
+   "trials_whose_interval_changed": 6
+  },
+  "RTR-8": {
+   "trials": 5000,
+   "sealed_nan_trials": 5,
+   "sealed_coverage_nan_as_miss": 0.9212,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.9222,
+   "fixed_mean_width": 0.19613445286801803,
+   "trials_with_a_sparse_bin": 5,
+   "trials_whose_interval_changed": 5
+  },
+  "RTR-9": {
+   "trials": 5000,
+   "sealed_nan_trials": 7,
+   "sealed_coverage_nan_as_miss": 0.923,
+   "fixed_nan_trials": 0,
+   "fixed_coverage": 0.9242,
+   "fixed_mean_width": 0.18497271271358215,
+   "trials_with_a_sparse_bin": 7,
+   "trials_whose_interval_changed": 7
+  }
+ },
+ "aggregate": {
+  "targets": 17,
+  "trials": 85000,
+  "sealed_nan_trials": 98,
+  "fixed_nan_trials": 0,
+  "sealed_mean_coverage_nan_as_miss": 0.9227411764705883,
+  "fixed_mean_coverage": 0.9237411764705883,
+  "fixed_mean_width": 0.184277037789809,
+  "trials_whose_interval_changed": 98
+ }
+}

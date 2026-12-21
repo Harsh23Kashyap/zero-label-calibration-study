@@ -1,0 +1,42 @@
+.............................                                            [100%]
+=============================== warnings summary ===============================
+tests/test_amendment1.py::test_empty_merged_stratum_is_finite
+tests/test_amendment4.py::test_jobs
+tests/test_amendment5.py::test_jobs
+  ./rerun-env-a5-1/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+    avg = a.mean(axis, **keepdims_kw)
+
+tests/test_amendment1.py::test_empty_merged_stratum_is_finite
+tests/test_amendment4.py::test_jobs
+tests/test_amendment5.py::test_jobs
+  ./tests/../src/ppi_core.py:85: RuntimeWarning: Degrees of freedom <= 0 for slice
+    cov = np.cov(y, f_lab, ddof=1)[0, 1]
+
+tests/test_amendment1.py::test_empty_merged_stratum_is_finite
+tests/test_amendment4.py::test_jobs
+tests/test_amendment5.py::test_jobs
+  ./tests/../src/ppi_core.py:132: RuntimeWarning: Mean of empty slice
+    est += w * (lam * fuk.mean() + (yk - lam * flk).mean())
+
+tests/test_amendment4.py::test_jobs
+tests/test_amendment5.py::test_jobs
+  ./rerun-env-a5-1/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+    c *= np.true_divide(1, fact)
+
+tests/test_amendment4.py::test_jobs
+tests/test_amendment5.py::test_jobs
+  ./rerun-env-a5-1/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+    c *= np.true_divide(1, fact)
+
+tests/test_amendment4.py::test_jobs
+tests/test_amendment5.py::test_jobs
+  ./rerun-env-a5-1/.venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+    ret = um.true_divide(
+
+tests/test_amendment4.py::test_jobs
+tests/test_amendment5.py::test_jobs
+  ./rerun-env-a5-1/.venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+    ret = ret.dtype.type(ret / rcount)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+29 passed, 17 warnings in 90.99s (0:01:30)

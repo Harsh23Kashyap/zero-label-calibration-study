@@ -1,0 +1,78 @@
+{
+ "label": "partial comparison of an interrupted clean rerun attempt; not the rerun record",
+ "attempt": "2",
+ "compared": [
+  {
+   "original": "results/extension-run1/summary.json",
+   "rerun": "results/rerun-extension-run2/summary.json",
+   "original_sha256": "fe535d346c95548168c8d5eba2e8cfbf66e6196a9502dfe2c8a4f2f6deffd6b0",
+   "rerun_sha256": "fdacc99900d44f59475647442d05ba98e10d63f962e951414a18c102a1d5b415",
+   "byte_identical": false,
+   "value_differences": 0
+  },
+  {
+   "original": "results/extension-run1/zero_label_per_target.json",
+   "rerun": "results/rerun-extension-run2/zero_label_per_target.json",
+   "original_sha256": "7e1b2166b2c12017a8d5e47d7a47ac6c183ffbdea7c8dd1a1ecb0287fc3f715d",
+   "rerun_sha256": "7e1b2166b2c12017a8d5e47d7a47ac6c183ffbdea7c8dd1a1ecb0287fc3f715d",
+   "byte_identical": true,
+   "value_differences": 0
+  },
+  {
+   "original": "results/extension-run1/labeled_per_target.json",
+   "rerun": "results/rerun-extension-run2/labeled_per_target.json",
+   "original_sha256": "578bd7454b8d9d11150176c046b43a7774fbd2661ca22323c8e972623643f669",
+   "rerun_sha256": "578bd7454b8d9d11150176c046b43a7774fbd2661ca22323c8e972623643f669",
+   "byte_identical": true,
+   "value_differences": 0
+  },
+  {
+   "original": "results/extension-run1/progress.jsonl",
+   "rerun": "results/rerun-extension-run2/progress.jsonl",
+   "original_sha256": "c6404d8d7c639dce645d51cf746bb6609e4a97b55dd498e3916fb1ed168748d3",
+   "rerun_sha256": "0fc06aabff36ccd02b92e33fdc3ba82923df7cb9b932e1b146e79aa824e532a4",
+   "byte_identical": false,
+   "value_differences": 0
+  },
+  {
+   "original": "results/baseline-dev-run1/summary.json",
+   "rerun": "results/rerun-baseline-dev-run2/summary.json",
+   "original_sha256": "38ac2690d51912e51f447035e22b98ba59a5d2e99fa870cc48ae159a3ae896ab",
+   "rerun_sha256": "191ab47ceac14eeedf27e4eb351027b457ffaaa4a1a1fbb85f75215d645f4411",
+   "byte_identical": false,
+   "value_differences": 0
+  },
+  {
+   "original": "results/baseline-dev-run1/progress.jsonl",
+   "rerun": "results/rerun-baseline-dev-run2/progress.jsonl",
+   "original_sha256": "1a10cb86bbd5c38bc5be052b7680e6b8615e7d35013b4a9fa01b72dafa3c4f44",
+   "rerun_sha256": "b5e9507b4016f5f82f81ed8aa9666c4056af366570cef0a6242dd41048a14fef",
+   "byte_identical": false,
+   "value_differences": 0
+  },
+  {
+   "original": "results/baseline-diag-run1/diag.json",
+   "rerun": "results/rerun-baseline-diag-run2/diag.json",
+   "original_sha256": "c1b1add1b0086d7807a202f4da7d59829bcd91d7e1e2e57225ecd4ccaeac136a",
+   "rerun_sha256": "c1b1add1b0086d7807a202f4da7d59829bcd91d7e1e2e57225ecd4ccaeac136a",
+   "byte_identical": true,
+   "value_differences": 0
+  },
+  {
+   "original": "results/dev-check-run1/dev_check.json",
+   "rerun": "results/rerun-dev-check-run2/dev_check.json",
+   "original_sha256": "392e0dd10fc8a877138e0661a5cb0ebf955d3a35835041408045c2b49b3b2cbf",
+   "rerun_sha256": "392e0dd10fc8a877138e0661a5cb0ebf955d3a35835041408045c2b49b3b2cbf",
+   "byte_identical": true,
+   "value_differences": 0
+  }
+ ],
+ "leaf_values_compared": 6080,
+ "differences": [
+  "rerun-diag-control50-run2/control50_nan.json: missing from the rerun"
+ ],
+ "excluded_fields": [
+  "elapsed_s",
+  "seconds"
+ ]
+}

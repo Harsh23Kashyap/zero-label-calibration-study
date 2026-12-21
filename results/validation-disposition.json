@@ -1,0 +1,46 @@
+{
+ "superseded": [
+  {
+   "record": "amendment-2-validation.json",
+   "superseded_by": "amendment-2-v2-validation.json",
+   "amendment": "AMENDMENT-2.md",
+   "validator_fixed": "validate/validate_amendment2.py version 2, sha256 f69c3ccf7f0699712324a9efa10d10c6ba608c54fec2e9b9c51ade76fb03b2bc",
+   "reason": "validator defects, not run defects: version 1 of validate/validate_amendment2.py (kept as validate/superseded/validate_amendment2.v1.py, sha256 9c5087d12e47cbc7331a0c9be45ef8ea3f06ae5d3f39cae436d30c2d71d3f8a1) failed 2 of 59 checks on both runs. (1) Pool dependence: it read the summary.json block pool_dependence 'primary_all_sources_K5/evaluation_17' where the 15-target block 'primary_all_sources_K5/non_reranked_15' was meant, so it compared 15-target numbers with 17-target numbers. (2) Bootstrap mean count over 15 targets, family-blocked rule: its tolerance was 4 SD x sqrt(1/n + 1/B) with SD = 0 because none of its own 2,000 resamples moved the count, so 15.0000 against the run's 14.9997 (3 of 10,000 resamples at 14) failed with tolerance 0. Version 2 reads the blocks by exact key, floors the variance at 0.25 / n as the split check already does, and counts a corruption as rejected only through a check that passes on the clean outputs. The run outputs were not changed."
+  },
+  {
+   "record": "amendment-2-rerun1-validation.json",
+   "superseded_by": "amendment-2-rerun1-v2-validation.json",
+   "amendment": "AMENDMENT-2.md",
+   "validator_fixed": "validate/validate_amendment2.py version 2, sha256 f69c3ccf7f0699712324a9efa10d10c6ba608c54fec2e9b9c51ade76fb03b2bc",
+   "reason": "validator defects, not run defects: version 1 of validate/validate_amendment2.py (kept as validate/superseded/validate_amendment2.v1.py, sha256 9c5087d12e47cbc7331a0c9be45ef8ea3f06ae5d3f39cae436d30c2d71d3f8a1) failed 2 of 59 checks on both runs. (1) Pool dependence: it read the summary.json block pool_dependence 'primary_all_sources_K5/evaluation_17' where the 15-target block 'primary_all_sources_K5/non_reranked_15' was meant, so it compared 15-target numbers with 17-target numbers. (2) Bootstrap mean count over 15 targets, family-blocked rule: its tolerance was 4 SD x sqrt(1/n + 1/B) with SD = 0 because none of its own 2,000 resamples moved the count, so 15.0000 against the run's 14.9997 (3 of 10,000 resamples at 14) failed with tolerance 0. Version 2 reads the blocks by exact key, floors the variance at 0.25 / n as the split check already does, and counts a corruption as rejected only through a check that passes on the clean outputs. The run outputs were not changed."
+  },
+  {
+   "record": "amendment-1-validation.json",
+   "superseded_by": "amendment-1-v2-validation.json",
+   "amendment": "AMENDMENT-1.md",
+   "validator_fixed": "validate/validate_amendment1.py version 2, sha256 02f58625bc6e30928e2bc46f9eaa1e0592a0e2557ec8f2b2b6fe0ab69958afd3",
+   "reason": "validator definition mismatch, not a run defect: version 1 of validate/validate_amendment1.py (kept as validate/superseded/validate_amendment1.v1.py, sha256 33e6c9c5870b76253e0313f8d46becd847284cdd3bdaa009e6dd66a48bfae5fe) did not clip lambda_k, while the package's documented estimator (BASELINE_FIDELITY.md Methods: 'lambda power-tuned and clipped to [0, 1], as in ppi_py') clips it. It passed 23 of 24 checks; the aggregate fresh-draw check failed (coverage 0.8977, width 0.1775 over 34,000 draws, against 0.9237 and 0.1843, tolerance 0.0168). Version 1's intervals equal GLIDE's StratifiedPPIMeanEstimator to 1.1e-14 (results/amendment-1-glide-crosscheck.json). On the same 10,200 fresh draws, clipping gives 0.9239 and 0.1839, not clipping 0.8986 and 0.1776 (results/amendment-1-clip-diagnostic.json). Version 2 clips and passes 24 of 24 checks with 7 of 7 corruptions rejected on both runs."
+  },
+  {
+   "record": "rerun-amendment-1-run1-validation.json",
+   "superseded_by": "rerun-amendment-1-run1-v2-validation.json",
+   "amendment": "AMENDMENT-1.md",
+   "validator_fixed": "validate/validate_amendment1.py version 2, sha256 02f58625bc6e30928e2bc46f9eaa1e0592a0e2557ec8f2b2b6fe0ab69958afd3",
+   "reason": "validator definition mismatch, not a run defect: version 1 of validate/validate_amendment1.py (kept as validate/superseded/validate_amendment1.v1.py, sha256 33e6c9c5870b76253e0313f8d46becd847284cdd3bdaa009e6dd66a48bfae5fe) did not clip lambda_k, while the package's documented estimator (BASELINE_FIDELITY.md Methods: 'lambda power-tuned and clipped to [0, 1], as in ppi_py') clips it. It passed 23 of 24 checks; the aggregate fresh-draw check failed (coverage 0.8977, width 0.1775 over 34,000 draws, against 0.9237 and 0.1843, tolerance 0.0168). Version 1's intervals equal GLIDE's StratifiedPPIMeanEstimator to 1.1e-14 (results/amendment-1-glide-crosscheck.json). On the same 10,200 fresh draws, clipping gives 0.9239 and 0.1839, not clipping 0.8986 and 0.1776 (results/amendment-1-clip-diagnostic.json). Version 2 clips and passes 24 of 24 checks with 7 of 7 corruptions rejected on both runs."
+  },
+  {
+   "record": "amendment-3-validation.json",
+   "superseded_by": "amendment-3-v2-validation.json",
+   "amendment": "AMENDMENT-3.md",
+   "validator_fixed": "validate/validate_amendment3.py version 2, sha256 d461db888d63415b6c2cd567ea226ccd877a303e0b17b34d2d7f5355324dfe02",
+   "reason": "validator defect, not a run defect: version 1 of validate/validate_amendment3.py (kept as validate/superseded/validate_amendment3.v1.py, sha256 e24eaa3b82b595048d5807ccd903000d97e6abf9ea461fb57ab69fccd49b8911) kept each system's rows in file order, while the sealed generator calls index rows sorted by question text (stable sort), so its replayed subsets and draws were different rows. It failed 4 of 35 checks, all replays: subset truths and z, its own per-subset coverage, the Post-3 ladder, and the first convention against the sealed control (it gave 0.8780 on Post-3 V1 where the sealed control is 0.8852). Version 2 sorts rows by question text and passes 35 of 35 checks with 13 of 13 corruptions rejected on results/amendment-3-run1 and on results/amendment-3-rerun1. The run outputs were not changed."
+  },
+  {
+   "record": "amendment-5-validation.json",
+   "superseded_by": "amendment-5-run1-v2-validation.json",
+   "amendment": "AMENDMENT-5.md",
+   "validator_fixed": "validate/validate_amendment5.py version 2, sha256 c41e1fe61387a1c67bf3e085364734529b6990c66d168de5cfa9c89cf782a6d1",
+   "reason": "validator tolerance defect, not a run defect: version 1 of validate/validate_amendment5.py (kept as validate/superseded/validate_amendment5.v1.py, sha256 ee5ba954d44e8656494c409e6ee3b2d747e158044298ba8934a4f20e92cd6e6b) bounded its fresh-draw widths by fixed amounts (P1 0.0008, P2 1%, P4 1.5%) and drew only 200 trials per P4 point. It passed 12 of 13 checks and rejected 14 of 14 corruptions; the P4 fresh-width check failed on Post-3 at n = 78 only (first 0.1431 against fresh 0.1461, paper 0.1397 against 0.1431, both about 2.1%). At n = 78 the per-draw width SD is about 0.018, 12% of the mean, so the Monte Carlo error of a 200-draw mean is about 0.0013 and the 1.5% bound (0.0021) is under 2 sigma. Version 2 bounds each fresh width by 4.5 sigma of the combined Monte Carlo error from its own per-draw width SD and draws 1,000 trials for P4; it passes 13 of 13 checks with 14 of 14 corruptions rejected on results/amendment-5-run1 and on results/amendment-5-rerun1. Every exact check passed in version 1 as in version 2. The run outputs were not changed."
+  }
+ ]
+}

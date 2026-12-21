@@ -1,0 +1,467 @@
+{
+ "validator": "validate/validate_extension.py",
+ "run_dir": "results/rerun-extension-run3",
+ "inputs": {
+  "results/rerun-extension-run3/summary.json": "e771daae939cc60c9a707658a484a4350eb115b6e6f00eb951568b0f71686b40",
+  "results/rerun-extension-run3/zero_label_per_target.json": "7e1b2166b2c12017a8d5e47d7a47ac6c183ffbdea7c8dd1a1ecb0287fc3f715d",
+  "results/rerun-extension-run3/labeled_per_target.json": "578bd7454b8d9d11150176c046b43a7774fbd2661ca22323c8e972623643f669",
+  "results/rerun-extension-run3.receipt.json.gz": "7a63dbe46231126ba5507fcc72e9a5ba65a8c36a223cd4a8bf648310115c61e4",
+  "ratings.csv (cache/datasets/attributed-qa)": "fc534f1c812ed11b689550714cf5f1481d2a5f4179e6960882a7aee02e9f6d56"
+ },
+ "definitions_used": [
+  "f = nli_score; Y = 1 for human 'Y', 0 for 'N'; theta_t = mean Y over the target's 1,000 labeled rows (PROTOCOL Evaluation cohort)",
+  "bin edges = numpy default (linear) quantiles at k/K of the target's nli_score over its 3,610 rows; a row goes to bin searchsorted(edges, f, side=right)",
+  "mean f_t is taken over the target's labeled rows, matching the estimand; the protocol text does not name the rows, and the all-row reading misses by about 0.003",
+  "naive interval: estimate +/- 1.96 x sqrt(sum_k w_k^2 var_k / n_k) (stratified) or 1.96 x sd/sqrt(N) of pooled source residuals (unstratified), ddof = 1",
+  "between-system t: t(0.975, df = number of sources) x RMS of leave-one-out errors among the sources; rank: max absolute inner error",
+  "accept rate: fresh draws with this validator's own RNG, m rows without replacement from the 1,000 labeled rows, |mean r / (sd r / sqrt m)| <= 1.96, ddof = 1",
+  "bootstrap bounds (RMS ratio, mean coverage, labels-equivalent) are recomputed with this validator's own seeds and compared with a tolerance, not exactly"
+ ],
+ "passed": true,
+ "checks": [
+  {
+   "name": "ratings.csv sha256 equals environment/README.md",
+   "ok": true,
+   "detail": "fc534f1c812ed11b689550714cf5f1481d2a5f4179e6960882a7aee02e9f6d56"
+  },
+  {
+   "name": "receipt input hash equals ratings.csv",
+   "ok": true,
+   "detail": "fc534f1c812ed11b689550714cf5f1481d2a5f4179e6960882a7aee02e9f6d56"
+  },
+  {
+   "name": "23 systems x 3,610 rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "21,189 human labels in total",
+   "ok": true,
+   "detail": "21189"
+  },
+  {
+   "name": "19 randomly labeled systems have exactly 1,000 labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "4 excluded systems are the ones with other label counts",
+   "ok": true,
+   "detail": "{'RTR-1': 301, 'RTR-3': 573, 'RTR-5': 606, 'RTR-7': 709}"
+  },
+  {
+   "name": "19 systems share one labeled question set",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "AutoAIS equals nli_score > 0.5 on every row of the 19 systems",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "summary pool is the 19 systems",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "evaluation cohort is the pool minus RTR-10 and Post-6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "trials, seeds, bootstrap size as sealed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary_all_sources_K5: one record per pool system",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary_all_sources_K5: every estimate, error, inner RMS and interval recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary_all_sources_K5: no source bin without labeled rows",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "primary_all_sources_K5: coverage counts, Wilson bounds, widths, RMS and signed errors match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no_judge_reranked_sources_K5: one record per pool system",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no_judge_reranked_sources_K5: every estimate, error, inner RMS and interval recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no_judge_reranked_sources_K5: no source bin without labeled rows",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "no_judge_reranked_sources_K5: coverage counts, Wilson bounds, widths, RMS and signed errors match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all_sources_K10: one record per pool system",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all_sources_K10: every estimate, error, inner RMS and interval recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all_sources_K10: no source bin without labeled rows",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "all_sources_K10: coverage counts, Wilson bounds, widths, RMS and signed errors match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary endpoint: stratified between-system t interval covers 16 of 17",
+   "ok": true,
+   "detail": "16"
+  },
+  {
+   "name": "H-goodhart: the two judge-reranked systems have the two largest signed stratified errors, both positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control aggregates match their per-seed values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control NaN widths only at n = 50 (AMENDMENT-1)",
+   "ok": true,
+   "detail": "n=50 targets with NaN mean width: 17; n=300: 0"
+  },
+  {
+   "name": "check-then-act per-seed identities, aggregates and summary match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "accept rates reproduced from fresh raw draws (all 17 targets, m = 50 and 100, 4-sigma tolerance)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Post+auto_ais_reranking m = 50 accept rate from raw draws",
+   "ok": true,
+   "detail": "reported 0.3468, fresh 0.3396"
+  },
+  {
+   "name": "labels-equivalent per target and mean recomputed",
+   "ok": true,
+   "detail": "mean 95.74; own bootstrap 71.2 to 139.0; mismatched []"
+  },
+  {
+   "name": "seal hash PROTOCOL.md",
+   "ok": true,
+   "detail": "ed0fb60245eb64b58df6d4fa08226e942fe3253c94817b49142f3bf5c7c85c76"
+  },
+  {
+   "name": "seal hash environment/pyproject.toml",
+   "ok": true,
+   "detail": "a988758ab6b07c8805e44f0f01a5037edb3e5a6c3d40851e48721d71aef5876f"
+  },
+  {
+   "name": "seal hash environment/uv.lock",
+   "ok": true,
+   "detail": "c4a76ca474dc7229f17b3857a9ea5cd560300e7bd40b019d52ee35a5b886fbe7"
+  },
+  {
+   "name": "seal hash scripts/extension.py",
+   "ok": true,
+   "detail": "aec8d3137f0d73be5734f646beafd3bab72c13178141bc2f43c803ad2816e90d"
+  },
+  {
+   "name": "seal hash scripts/run_extension.py",
+   "ok": true,
+   "detail": "d60f80b51a8389b4a3c60b4f401c3a18b2fff4604f0113b313c4ff8df15c2ad0"
+  },
+  {
+   "name": "seal hash src/ppi_core.py",
+   "ok": true,
+   "detail": "961fcb8a37a9c7270f2c8d9903a1cfed50147ff686d5cec15fcbfc16e732fe2a"
+  },
+  {
+   "name": "seal hash src/transfer_study.py",
+   "ok": true,
+   "detail": "3d8cabb48d2761de18fd171304dca010e68514509a68b2376f8128ec3aa6ff61"
+  },
+  {
+   "name": "seal hash tests/test_estimators.py",
+   "ok": true,
+   "detail": "7748d2ec23ae425b2192107f1b2fcc7bb0e3cb62a4dd8d246c7ea8c45e66d544"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the target names of two primary records",
+   "rejected": true,
+   "failed_checks": [
+    "primary_all_sources_K5: every estimate, error, inner RMS and interval recomputed exactly"
+   ]
+  },
+  {
+   "name": "reorder: ratings.csv rows reversed",
+   "rejected": true,
+   "failed_checks": [
+    "ratings.csv sha256 equals environment/README.md",
+    "receipt input hash equals ratings.csv"
+   ]
+  },
+  {
+   "name": "reorder: Post-3 human labels shifted by one labeled row against their scores",
+   "rejected": true,
+   "failed_checks": [
+    "primary_all_sources_K5: every estimate, error, inner RMS and interval recomputed exactly",
+    "primary_all_sources_K5: coverage counts, Wilson bounds, widths, RMS and signed errors match",
+    "no_judge_reranked_sources_K5: every estimate, error, inner RMS and interval recomputed exactly",
+    "no_judge_reranked_sources_K5: coverage counts, Wilson bounds, widths, RMS and signed errors match"
+   ]
+  },
+  {
+   "name": "score change: one stratified estimate +0.0001",
+   "rejected": true,
+   "failed_checks": [
+    "primary_all_sources_K5: every estimate, error, inner RMS and interval recomputed exactly"
+   ]
+  },
+  {
+   "name": "score change: one RTR-4 nli_score +0.3 in the data",
+   "rejected": true,
+   "failed_checks": [
+    "primary_all_sources_K5: every estimate, error, inner RMS and interval recomputed exactly",
+    "primary_all_sources_K5: coverage counts, Wilson bounds, widths, RMS and signed errors match",
+    "no_judge_reranked_sources_K5: every estimate, error, inner RMS and interval recomputed exactly",
+    "no_judge_reranked_sources_K5: coverage counts, Wilson bounds, widths, RMS and signed errors match"
+   ]
+  },
+  {
+   "name": "score change: Post+auto_ais_reranking m = 50 accept rate 0.3468 to 0.30",
+   "rejected": true,
+   "failed_checks": [
+    "check-then-act per-seed identities, aggregates and summary match",
+    "accept rates reproduced from fresh raw draws (all 17 targets, m = 50 and 100, 4-sigma tolerance)",
+    "Post+auto_ais_reranking m = 50 accept rate from raw draws"
+   ]
+  },
+  {
+   "name": "membership change: RTR-10 added to the evaluation cohort",
+   "rejected": true,
+   "failed_checks": [
+    "evaluation cohort is the pool minus RTR-10 and Post-6"
+   ]
+  },
+  {
+   "name": "membership change: one source dropped from a target's source list",
+   "rejected": true,
+   "failed_checks": [
+    "primary_all_sources_K5: every estimate, error, inner RMS and interval recomputed exactly"
+   ]
+  },
+  {
+   "name": "label flip: one Post-7 human label flipped in the data",
+   "rejected": true,
+   "failed_checks": [
+    "primary_all_sources_K5: every estimate, error, inner RMS and interval recomputed exactly",
+    "primary_all_sources_K5: coverage counts, Wilson bounds, widths, RMS and signed errors match",
+    "no_judge_reranked_sources_K5: every estimate, error, inner RMS and interval recomputed exactly",
+    "no_judge_reranked_sources_K5: coverage counts, Wilson bounds, widths, RMS and signed errors match"
+   ]
+  },
+  {
+   "name": "label flip: covers flag of Post+auto_ais_reranking primary interval",
+   "rejected": true,
+   "failed_checks": [
+    "primary_all_sources_K5: every estimate, error, inner RMS and interval recomputed exactly"
+   ]
+  },
+  {
+   "name": "count change: primary count 16 to 17 in summary.json",
+   "rejected": true,
+   "failed_checks": [
+    "primary_all_sources_K5: coverage counts, Wilson bounds, widths, RMS and signed errors match",
+    "primary endpoint: stratified between-system t interval covers 16 of 17"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_all_sources_K5": {
+   "strat_naive": {
+    "covered": 3,
+    "of": 17,
+    "mean_width": 0.009849876406259717
+   },
+   "strat_between_t": {
+    "covered": 16,
+    "of": 17,
+    "mean_width": 0.14399886248788676
+   },
+   "strat_rank_max": {
+    "covered": 16,
+    "of": 17,
+    "mean_width": 0.24734739474707876
+   },
+   "unstrat_naive": {
+    "covered": 4,
+    "of": 17,
+    "mean_width": 0.010263679338723523
+   },
+   "unstrat_between_t": {
+    "covered": 15,
+    "of": 17,
+    "mean_width": 0.19852149582493406
+   },
+   "unstrat_rank_max": {
+    "covered": 16,
+    "of": 17,
+    "mean_width": 0.3097074760276678
+   },
+   "rms_ratio_point": 0.7279294123600529,
+   "rms_ratio_own_bootstrap_seed0": [
+    0.5232129279924014,
+    0.8149423236393817
+   ]
+  },
+  "h_goodhart_top2": [
+   "Post+auto_ais_reranking",
+   "RTR+auto_ais_reranking"
+  ],
+  "strat_errors_top3": {
+   "Post+auto_ais_reranking": 0.12780948997481012,
+   "RTR+auto_ais_reranking": 0.046489842981979,
+   "Post-8": 0.007377245866419857
+  },
+  "no_judge_reranked_sources_K5": {
+   "strat_naive": {
+    "covered": 4,
+    "of": 17,
+    "mean_width": 0.010165047937801926
+   },
+   "strat_between_t": {
+    "covered": 14,
+    "of": 17,
+    "mean_width": 0.04606155088552238
+   },
+   "strat_rank_max": {
+    "covered": 14,
+    "of": 17,
+    "mean_width": 0.04855515561347051
+   },
+   "unstrat_naive": {
+    "covered": 4,
+    "of": 17,
+    "mean_width": 0.01062306400527315
+   },
+   "unstrat_between_t": {
+    "covered": 15,
+    "of": 17,
+    "mean_width": 0.07254748686345666
+   },
+   "unstrat_rank_max": {
+    "covered": 15,
+    "of": 17,
+    "mean_width": 0.05987991049454064
+   },
+   "rms_ratio_point": 0.7368750661168051,
+   "rms_ratio_own_bootstrap_seed0": [
+    0.5295486201481205,
+    0.8189923140472983
+   ]
+  },
+  "all_sources_K10": {
+   "strat_naive": {
+    "covered": 3,
+    "of": 17,
+    "mean_width": 0.009871151442284768
+   },
+   "strat_between_t": {
+    "covered": 16,
+    "of": 17,
+    "mean_width": 0.15114845295730972
+   },
+   "strat_rank_max": {
+    "covered": 16,
+    "of": 17,
+    "mean_width": 0.26057671052533254
+   },
+   "unstrat_naive": {
+    "covered": 4,
+    "of": 17,
+    "mean_width": 0.010263679338723523
+   },
+   "unstrat_between_t": {
+    "covered": 15,
+    "of": 17,
+    "mean_width": 0.19852149582493406
+   },
+   "unstrat_rank_max": {
+    "covered": 16,
+    "of": 17,
+    "mean_width": 0.3097074760276678
+   },
+   "rms_ratio_point": 0.765887507858435,
+   "rms_ratio_own_bootstrap_seed0": [
+    0.5560400595207671,
+    0.8546063302932614
+   ]
+  },
+  "check_then_act_50": {
+   "mean_coverage": 0.9742705882352941,
+   "min_target": "Post+auto_ais_reranking",
+   "min_coverage": 0.6348,
+   "own_bootstrap": [
+    0.9315882352941177,
+    0.9958941176470588
+   ]
+  },
+  "check_then_act_100": {
+   "mean_coverage": 0.9888588235294118,
+   "min_target": "Post+auto_ais_reranking",
+   "min_coverage": 0.9076,
+   "own_bootstrap": [
+    0.9778938235294117,
+    0.9951058823529411
+   ]
+  },
+  "accept_rate_fresh_draws": {
+   "Post+auto_ais_reranking_m50": 0.33955,
+   "Post+auto_ais_reranking_m100": 0.0635
+  },
+  "labels_equivalent_mean": 95.7435126193726,
+  "primary_endpoint": 16
+ },
+ "monte_carlo": {
+  "draws_per_target": 20000,
+  "seeds": {
+   "m50": 7,
+   "m100": 8
+  }
+ },
+ "not_validated": [
+  "the within-system StratPPI fallback intervals and control coverage values themselves (only their aggregation, identities and k/1000 form)",
+  "per-trial NaN counts of the n = 50 control (AMENDMENT-1 diagnostic); only the NaN pattern of the seed means is checked"
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "validator": "validate/validate_amendment3.py",
+ "validator_sha256": "d461db888d63415b6c2cd567ea226ccd877a303e0b17b34d2d7f5355324dfe02",
+ "run_dir": "results/amendment-3-run1",
+ "ratings_sha256": "fc534f1c812ed11b689550714cf5f1481d2a5f4179e6960882a7aee02e9f6d56",
+ "passed": true,
+ "checks_passed": 35,
+ "checks_total": 35,
+ "checks": [
+  {
+   "name": "ratings.csv sha256 equals the environment/README value",
+   "ok": true,
+   "detail": "fc534f1c812ed11b689550714cf5f1481d2a5f4179e6960882a7aee02e9f6d56"
+  },
+  {
+   "name": "receipt input sha256 equals ratings.csv",
+   "ok": true,
+   "detail": "fc534f1c812ed11b689550714cf5f1481d2a5f4179e6960882a7aee02e9f6d56"
+  },
+  {
+   "name": "receipt return code 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "all four seals pass",
+   "ok": true,
+   "detail": "{'results/freeze.json': [], 'results/amendment-1-freeze.json': [], 'results/amendment-2-freeze.json': [], 'results/amendment-3-freeze.json': []}"
+  },
+  {
+   "name": "the amendment-3 seal covers AMENDMENT-3.md, scripts/amendment3.py and environment/uv.lock",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "19 randomly labeled systems with 1,000 labels each",
+   "ok": true,
+   "detail": "{'LLM-as-retriever': 1000, 'Post+auto_ais_reranking': 1000, 'Post-1': 1000, 'Post-2': 1000, 'Post-3': 1000, 'Post-4': 1000, 'Post-5': 1000, 'Post-6': 1000, 'Post-7': 1000, 'Post-8': 1000, 'RTR+auto_ais_reranking': 1000, 'RTR-10': 1000, 'RTR-11': 1000, 'RTR-12': 1000, 'RTR-2': 1000, 'RTR-4': 1000, 'RTR-6': 1000, 'RTR-8': 1000, 'RTR-9': 1000}"
+  },
+  {
+   "name": "summary pool is the 19 systems",
+   "ok": true,
+   "detail": "['LLM-as-retriever', 'Post+auto_ais_reranking', 'Post-1', 'Post-2', 'Post-3', 'Post-4', 'Post-5', 'Post-6', 'Post-7', 'Post-8', 'RTR+auto_ais_reranking', 'RTR-10', 'RTR-11', 'RTR-12', 'RTR-2', 'RTR-4', 'RTR-6', 'RTR-8', 'RTR-9']"
+  },
+  {
+   "name": "evaluation cohort is the pool minus RTR-10 and Post-6 (17)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "200 subsets, 50 draws, 10,000 resamples",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "nested raw has every config x system (38 blocks), 200 subsets each",
+   "ok": true,
+   "detail": "['matched_fractions/LLM-as-retriever', 'matched_fractions/Post+auto_ais_reranking', 'matched_fractions/Post-1']"
+  },
+  {
+   "name": "N1: sizes, population truths, every subset truth and score-gap z replayed exactly",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "N1: pooled, per-system, z-bin and Post-3 numbers recomputed from the raw per-subset values",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "N1: verdicts follow the AMENDMENT-3 decision rule (and summary repeats them)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "N1: headline verdicts are shortfall_with_matched_truth (matched fractions) and truth_mismatch_lowers_coverage (n300) for all three implementations",
+   "ok": true,
+   "detail": "{'matched_fractions': {'first': 'shortfall_with_matched_truth', 'second': 'shortfall_with_matched_truth', 'reference_glide': 'shortfall_with_matched_truth'}, 'n300': {'first': 'truth_mismatch_lowers_coverage', 'second': 'truth_mismatch_lowers_coverage', 'reference_glide': 'truth_mismatch_lowers_coverage'}}"
+  },
+  {
+   "name": "N1: GLIDE skipped no sparse draw; GLIDE equals the second implementation within 1e-12",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N1: this validator's own three conventions on subsets 0 to 39 of both configs (19 systems x 50 draws) give the same per-subset coverage and width",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "N1: GLIDE itself equals this validator's reference convention on the sampled draws (1e-12)",
+   "ok": true,
+   "detail": "3.3306690738754696e-16"
+  },
+  {
+   "name": "N2: ladder covers the 17 evaluation targets, 5,000 trials each, no merge",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N2: run's own exactness flags and corner differences under 1e-12",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N2: truths, corners, gaps, toggles, shares, main effects, attribution and the sealed replay recomputed",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "N2: cross-target counts as reported (V2 weights largest on 17 of 17; V1 weights 8, clip 8, edges 1; V1 mean gap 0.0015)",
+   "ok": true,
+   "detail": "17 {'edges': 1, 'weights': 8, 'clip': 8} 0.0015058823529411805"
+  },
+  {
+   "name": "N2: summary ladder_post3 repeats factor_ladder Post-3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N2: Post-3 replayed with this validator's StratPPI: all 8 settings x V1, V2 coverage, width and discordant draws exact",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "N2: this validator's first convention on the replayed draws equals the sealed control coverage on 17 of 17",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "N2: Post-3 V1 headline (first 0.8852, second 0.9036, weights +0.0200, clip -0.0002, edges +0.0060, 160 discordant)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N3: B = 10,000; sealed K = 10 count 16 equals extension-run1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N3: labels-equivalent median 78.0 and mean 95.7 are the median and mean of the 17 sealed values",
+   "ok": true,
+   "detail": "77.97309162327285 95.74351261937241"
+  },
+  {
+   "name": "N3: this validator's unresampled K = 10 estimates and widths equal the sealed run (1e-9)",
+   "ok": true,
+   "detail": "8.604228440844963e-16"
+  },
+  {
+   "name": "N3: this validator's unresampled labels-equivalent values equal the sealed per-target values (1e-6)",
+   "ok": true,
+   "detail": "3.808509063674137e-12"
+  },
+  {
+   "name": "N3: exactness block passed and is repeated in summary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N3: percentile bounds ordered; counts within 0 to 17 and 0 to 15; share in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N3: this validator's own 1000 question-level resamples give the run's percentile bounds within tolerance",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "N4: check-then-act mean coverage and Monte Carlo interval recomputed from the sealed per-target coverages",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "summary repeats nested pooled, Post-3, paper systems, bootstrap and check-then-act blocks unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "progress.jsonl: exactness passed, 17 ladder and 38 nested records, files written in order",
+   "ok": true,
+   "detail": "['factor_ladder.json', 'nested_audit.json', 'bootstrap_recompute.json', 'summary.json']"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "corruption": "reorder: swap subsets 0 and 1 of Post-3 in the nested raw records",
+   "rejected": true,
+   "failed_checks": [
+    "N1: sizes, population truths, every subset truth and score-gap z replayed exactly",
+    "N1: pooled, per-system, z-bin and Post-3 numbers recomputed from the raw per-subset values",
+    "N1: this validator's own three conventions on subsets 0 to 39 of both configs (19 systems x 50 draws) give the same per-subset coverage and width"
+   ]
+  },
+  {
+   "corruption": "score change: Post-3 V1 weights-toggle coverage +0.001",
+   "rejected": true,
+   "failed_checks": [
+    "N2: truths, corners, gaps, toggles, shares, main effects, attribution and the sealed replay recomputed",
+    "N2: summary ladder_post3 repeats factor_ladder Post-3",
+    "N2: Post-3 replayed with this validator's StratPPI: all 8 settings x V1, V2 coverage, width and discordant draws exact"
+   ]
+  },
+  {
+   "corruption": "score change: reference population-truth upper bound +0.02 (matched fractions)",
+   "rejected": true,
+   "failed_checks": [
+    "N1: pooled, per-system, z-bin and Post-3 numbers recomputed from the raw per-subset values",
+    "N1: verdicts follow the AMENDMENT-3 decision rule (and summary repeats them)",
+    "summary repeats nested pooled, Post-3, paper systems, bootstrap and check-then-act blocks unchanged"
+   ]
+  },
+  {
+   "corruption": "score change: one raw per-subset coverage -0.02",
+   "rejected": true,
+   "failed_checks": [
+    "N1: pooled, per-system, z-bin and Post-3 numbers recomputed from the raw per-subset values",
+    "N1: this validator's own three conventions on subsets 0 to 39 of both configs (19 systems x 50 draws) give the same per-subset coverage and width"
+   ]
+  },
+  {
+   "corruption": "membership change: Post-3 replaced by RTR-1 in the evaluation cohort",
+   "rejected": true,
+   "failed_checks": [
+    "evaluation cohort is the pool minus RTR-10 and Post-6 (17)"
+   ]
+  },
+  {
+   "corruption": "membership change: one system's nested raw block removed",
+   "rejected": true,
+   "failed_checks": [
+    "nested raw has every config x system (38 blocks), 200 subsets each",
+    "N1: pooled, per-system, z-bin and Post-3 numbers recomputed from the raw per-subset values",
+    "N1: this validator's own three conventions on subsets 0 to 39 of both configs (19 systems x 50 draws) give the same per-subset coverage and width"
+   ]
+  },
+  {
+   "corruption": "label flip: one human label of Post-3",
+   "rejected": true,
+   "failed_checks": [
+    "N1: sizes, population truths, every subset truth and score-gap z replayed exactly",
+    "N2: truths, corners, gaps, toggles, shares, main effects, attribution and the sealed replay recomputed"
+   ]
+  },
+  {
+   "corruption": "count change: GLIDE sparse skips 0 to 1",
+   "rejected": true,
+   "failed_checks": [
+    "N1: GLIDE skipped no sparse draw; GLIDE equals the second implementation within 1e-12"
+   ]
+  },
+  {
+   "corruption": "count change: Post-3 V1 discordant draws +1",
+   "rejected": true,
+   "failed_checks": [
+    "N2: summary ladder_post3 repeats factor_ladder Post-3",
+    "N2: Post-3 replayed with this validator's StratPPI: all 8 settings x V1, V2 coverage, width and discordant draws exact",
+    "N2: Post-3 V1 headline (first 0.8852, second 0.9036, weights +0.0200, clip -0.0002, edges +0.0060, 160 discordant)"
+   ]
+  },
+  {
+   "corruption": "verdict change: first implementation, matched fractions",
+   "rejected": true,
+   "failed_checks": [
+    "N1: verdicts follow the AMENDMENT-3 decision rule (and summary repeats them)"
+   ]
+  },
+  {
+   "corruption": "score change: labels-equivalent headline swapped to the mean",
+   "rejected": true,
+   "failed_checks": [
+    "N3: labels-equivalent median 78.0 and mean 95.7 are the median and mean of the 17 sealed values",
+    "summary repeats nested pooled, Post-3, paper systems, bootstrap and check-then-act blocks unchanged"
+   ]
+  },
+  {
+   "corruption": "score change: K = 10 ratio upper bound +0.1",
+   "rejected": true,
+   "failed_checks": [
+    "N3: this validator's own 1000 question-level resamples give the run's percentile bounds within tolerance",
+    "summary repeats nested pooled, Post-3, paper systems, bootstrap and check-then-act blocks unchanged"
+   ]
+  },
+  {
+   "corruption": "hash change: ratings.csv bytes altered",
+   "rejected": true,
+   "failed_checks": [
+    "ratings.csv sha256 equals the environment/README value",
+    "receipt input sha256 equals ratings.csv"
+   ]
+  }
+ ],
+ "corruptions_rejected": 13,
+ "corruptions_total": 13,
+ "own_monte_carlo": {
+  "nested_subsets_rescored_per_config": 40,
+  "nested_draws_rescored": 228000,
+  "first_convention_draws_with_a_merge": 0,
+  "ladder_post3_intervals": 80000,
+  "ladder_first_convention_targets": 17,
+  "own_bootstrap_resamples": 1000,
+  "own_bootstrap_seed": "[14, b]",
+  "glide_sample_max_abs_diff": 3.3306690738754696e-16,
+  "unresampled_k10_max_abs_diff": 8.604228440844963e-16,
+  "unresampled_labels_equivalent_max_abs_diff": 3.808509063674137e-12
+ },
+ "tolerances": {
+  "replayed truths, z, pooled and per-system means, verdict inputs": "1e-9",
+  "own StratPPI per-subset coverage": "1e-12 (counts of 50 draws); width 1e-10",
+  "own bootstrap percentile bounds": "counts 1; ratios and width max(0.01, 15% of the run's interval); labels-equivalent max(1 label, 15% of the run's interval); share 0.02"
+ },
+ "independence_note": "No producer module is imported. The validator's StratPPI is its own code; the generator seeds, row order (each system's rows sorted by question text) and the four conventions are taken from AMENDMENT-3.md and the run's setting names, so a convention both sides share by construction is not tested independently. Its own bootstrap uses different resamples (seed [14, b]) than the run ([b, 2026, 12, 4]), so the percentile bounds are compared by tolerance, not exactly; the clean rerun compares them exactly."
+}

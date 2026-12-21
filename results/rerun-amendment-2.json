@@ -1,0 +1,177 @@
+{
+ "label": "clean rerun of AMENDMENT-1 and AMENDMENT-2",
+ "attempt": "1",
+ "environment": "fresh uv venv from environment/uv.lock (uv sync --frozen --no-cache), UV_NO_CACHE=1, PYTHONDONTWRITEBYTECODE=1, PYTHONPYCACHEPREFIX in the new env dir",
+ "python": "rerun-env-a2-1/.venv/bin/python",
+ "packages": [
+  "beautifulsoup4==4.15.0",
+  "certifi==2026.11.20",
+  "charset-normalizer==3.5.3",
+  "cloudpickle==3.1.3",
+  "filelock==4.3.3",
+  "formulaic==1.2.2",
+  "gdown==6.5.2",
+  "glide-py==0.13.0",
+  "idna==3.21",
+  "iniconfig==2.3.1",
+  "interface-meta==2.0.1",
+  "joblib==1.6.0",
+  "llvmlite==0.50.0",
+  "narwhals==2.31.0",
+  "numba==0.68.1",
+  "numpy==2.5.5",
+  "packaging==26.4",
+  "pandas==3.1.2",
+  "patsy==1.0.3",
+  "pluggy==1.7.0",
+  "ppi-python==0.2.3",
+  "pygments==2.21.0",
+  "pysocks==1.7.1",
+  "pytest==8.4.2",
+  "python-dateutil==4.0.0",
+  "requests==2.34.2",
+  "scikit-learn==1.9.1",
+  "scipy==1.18.1",
+  "soupsieve==4.1.4",
+  "statsmodels==0.15.0",
+  "threadpoolctl==3.8.0",
+  "tqdm==4.70.1",
+  "typing-extensions==4.16.0",
+  "tzdata==2026.6",
+  "urllib3==2.8.0",
+  "wrapt==2.5.2"
+ ],
+ "commands": [
+  {
+   "step": "uv sync",
+   "cmd": "uv sync --frozen --no-cache -p 3.13",
+   "exit_code": 0,
+   "seconds": 175.9,
+   "log": "results/rerun-logs-a2-1/uv-sync.log"
+  },
+  {
+   "step": "tests",
+   "cmd": "rerun-env-a2-1/.venv/bin/python -m pytest -q -p no:cacheprovider tests",
+   "exit_code": 0,
+   "seconds": 236.8,
+   "log": "results/rerun-logs-a2-1/tests.log"
+  },
+  {
+   "step": "amendment-1",
+   "cmd": "rerun-env-a2-1/.venv/bin/python scripts/amendment1.py ../../cache/datasets/attributed-qa/ratings.csv results/rerun-amendment-1-run1",
+   "exit_code": 0,
+   "seconds": 417.2,
+   "log": "results/rerun-amendment-1-run1.receipt.json.gz"
+  },
+  {
+   "step": "amendment-2",
+   "cmd": "rerun-env-a2-1/.venv/bin/python scripts/run_amendment2.py ../../cache/datasets/attributed-qa/ratings.csv amendment-2-rerun1",
+   "exit_code": 0,
+   "seconds": 3352.0,
+   "log": "results/rerun-logs-a2-1/amendment-2.log"
+  }
+ ],
+ "launched_with": "cd ../../toolkit && python3 -m prt heavy -- python3 ./validate/clean_rerun_a2.py ../../cache/datasets/attributed-qa/ratings.csv 1",
+ "compared": [
+  {
+   "original": "results/amendment-1-run1/control50_fixed.json",
+   "rerun": "results/rerun-amendment-1-run1/control50_fixed.json",
+   "original_sha256": "e5127173bdcae413bcf3f91b1c86efd5cc8b39ba37ef378f1dde63d27d9f9049",
+   "rerun_sha256": "e5127173bdcae413bcf3f91b1c86efd5cc8b39ba37ef378f1dde63d27d9f9049",
+   "byte_identical": true,
+   "value_differences": 0
+  },
+  {
+   "original": "results/amendment-1-run1/progress.jsonl",
+   "rerun": "results/rerun-amendment-1-run1/progress.jsonl",
+   "original_sha256": "7cdc5d218f809201df2b1427bf43182f4bd713f748f6497bbc2b1df491ee0898",
+   "rerun_sha256": "7cdc5d218f809201df2b1427bf43182f4bd713f748f6497bbc2b1df491ee0898",
+   "byte_identical": true,
+   "value_differences": 0
+  },
+  {
+   "original": "results/amendment-2-run1/summary.json",
+   "rerun": "results/amendment-2-rerun1/summary.json",
+   "original_sha256": "09c5820da2acb67b7c708c59e2d54677d3b752a98465cdee2e34f402a97d7d74",
+   "rerun_sha256": "1af745959e04b517405f2c71272ff70ecc2f1a7f805216127463d4c4935f7339",
+   "byte_identical": false,
+   "value_differences": 0
+  },
+  {
+   "original": "results/amendment-2-run1/exactness.json",
+   "rerun": "results/amendment-2-rerun1/exactness.json",
+   "original_sha256": "b82f9351264fe68b2ddf0cc022771c2a8105a3120da524ae48482e71423fd35b",
+   "rerun_sha256": "b82f9351264fe68b2ddf0cc022771c2a8105a3120da524ae48482e71423fd35b",
+   "byte_identical": true,
+   "value_differences": 0
+  },
+  {
+   "original": "results/amendment-2-run1/family_blocked.json",
+   "rerun": "results/amendment-2-rerun1/family_blocked.json",
+   "original_sha256": "8d436fffa979238b70a14bc5679e3484e1777767da68edfd33e296261cd1b655",
+   "rerun_sha256": "8d436fffa979238b70a14bc5679e3484e1777767da68edfd33e296261cd1b655",
+   "byte_identical": true,
+   "value_differences": 0
+  },
+  {
+   "original": "results/amendment-2-run1/question_split.json",
+   "rerun": "results/amendment-2-rerun1/question_split.json",
+   "original_sha256": "573a1452b34e9c987a0ea03fcae3ee59a9a7f03da1c64ea62723e7300b3ca692",
+   "rerun_sha256": "573a1452b34e9c987a0ea03fcae3ee59a9a7f03da1c64ea62723e7300b3ca692",
+   "byte_identical": true,
+   "value_differences": 0
+  },
+  {
+   "original": "results/amendment-2-run1/stratppi_audit.json",
+   "rerun": "results/amendment-2-rerun1/stratppi_audit.json",
+   "original_sha256": "d4e9e5973ccb3c05591cac317fb79a6af36b2a369a5de5630d43394f64c4bea5",
+   "rerun_sha256": "d4e9e5973ccb3c05591cac317fb79a6af36b2a369a5de5630d43394f64c4bea5",
+   "byte_identical": true,
+   "value_differences": 0
+  },
+  {
+   "original": "results/amendment-2-run1/cluster_bootstrap.json",
+   "rerun": "results/amendment-2-rerun1/cluster_bootstrap.json",
+   "original_sha256": "7d1aa8004afcb4ec7a32cf5857cca4ad4ccb52e0eda5749edf2a19772df2302d",
+   "rerun_sha256": "7d1aa8004afcb4ec7a32cf5857cca4ad4ccb52e0eda5749edf2a19772df2302d",
+   "byte_identical": true,
+   "value_differences": 0
+  },
+  {
+   "original": "results/amendment-2-run1/progress.jsonl",
+   "rerun": "results/amendment-2-rerun1/progress.jsonl",
+   "original_sha256": "8addefbd0235bc23a6f42da26ac1656104b6d108c4c576ef03ea87b4f1af5c90",
+   "rerun_sha256": "3becc578537867408fdc4eb775f3417fe895c3769a35d23c19f77ccf2c457b48",
+   "byte_identical": false,
+   "value_differences": 0
+  }
+ ],
+ "receipts_compared": [
+  {
+   "original": "results/amendment-1-run1.receipt.json.gz",
+   "rerun": "results/rerun-amendment-1-run1.receipt.json.gz",
+   "returncode_equal": true,
+   "stdout_equal": true,
+   "input_sha256_equal": true
+  },
+  {
+   "original": "results/amendment-2-run1.receipt.json.gz",
+   "rerun": "results/amendment-2-rerun1.receipt.json.gz",
+   "returncode_equal": true,
+   "stdout_equal": true,
+   "input_sha256_equal": true
+  }
+ ],
+ "leaf_values_compared": 6434,
+ "excluded_fields": [
+  "elapsed_s",
+  "seconds",
+  "receipt seconds and stderr",
+  "run record started, finished, command"
+ ],
+ "tolerances": {
+  "all compared values": "exact (same lockfile, fixed seeds); NaN equals NaN; types must match"
+ },
+ "matched": true,
+ "differences": []
+}

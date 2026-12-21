@@ -1,0 +1,20 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/run_extension.py ../../cache/datasets/attributed-qa/ratings.csv extension-run1",
+ "started": "2026-12-08T19:56:04Z",
+ "finished": "2026-12-08T20:16:53Z",
+ "timing_note": "started/finished bracket the prt heavy call, including about 16 minutes queued behind other heavy jobs; the sealed run itself took 293.2 s (receipt)",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension-run1/summary.json",
+  "results/extension-run1/zero_label_per_target.json",
+  "results/extension-run1/labeled_per_target.json",
+  "results/extension-run1/progress.jsonl"
+ ],
+ "receipts": 1,
+ "receipt": "results/extension-run1.receipt.json.gz",
+ "seconds": 293.179,
+ "failure_kept": false,
+ "runner_record": "results/extension-run1.runner-record.json",
+ "stdout_tail": "primary: covered 16/17 (Wilson 0.73 to 0.99), mean width 0.1440\n"
+}

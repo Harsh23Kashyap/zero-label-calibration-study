@@ -1,0 +1,17 @@
+[
+ {
+  "cmd": [
+   "uv",
+   "sync",
+   "--frozen",
+   "--no-cache",
+   "-p",
+   "3.13"
+  ],
+  "cwd": "./rerun-env",
+  "log": "results/rerun-logs/uv-sync.log",
+  "exit_code": -15,
+  "seconds": 457.7
+ }
+]
+exit=1

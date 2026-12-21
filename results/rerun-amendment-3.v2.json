@@ -1,0 +1,50 @@
+{
+ "label": "clean rerun of AMENDMENT-3",
+ "environment": "fresh uv venv from environment/uv.lock (uv sync --frozen --no-cache), UV_NO_CACHE=1, PYTHONDONTWRITEBYTECODE=1, PYTHONPYCACHEPREFIX in the new env dir",
+ "python": "rerun-env-a3-1/.venv/bin/python",
+ "commands": [
+  {
+   "step": "uv sync",
+   "cmd": "uv sync --frozen --no-cache -p 3.13",
+   "exit_code": 0,
+   "seconds": 13.5,
+   "log": "results/rerun-logs-a3-1/uv-sync.log"
+  },
+  {
+   "step": "tests",
+   "cmd": "rerun-env-a3-1/.venv/bin/python -m pytest -q -p no:cacheprovider tests",
+   "exit_code": 0,
+   "seconds": 89.5,
+   "log": "results/rerun-logs-a3-1/tests.log"
+  },
+  {
+   "step": "amendment-3",
+   "cmd": "rerun-env-a3-1/.venv/bin/python scripts/run_amendment3.py ../../cache/datasets/attributed-qa/ratings.csv amendment-3-rerun1",
+   "exit_code": 0,
+   "seconds": 279.6,
+   "log": "results/rerun-logs-a3-1/amendment-3.log"
+  }
+ ],
+ "launched_with": "cd ../../toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- python3 ./validate/clean_rerun_a3.py ../../cache/datasets/attributed-qa/ratings.csv 1",
+ "compared": [
+  "results/amendment-3-rerun1/summary.json",
+  "results/amendment-3-rerun1/factor_ladder.json",
+  "results/amendment-3-rerun1/nested_audit.json",
+  "results/amendment-3-rerun1/bootstrap_recompute.json",
+  "results/amendment-3-rerun1/progress.jsonl",
+  "receipt return code and input hash",
+  "run record outputs"
+ ],
+ "against": "results/amendment-3-run1/",
+ "leaf_values_compared": 88054,
+ "excluded_fields": [
+  "elapsed_s",
+  "receipt seconds, stdout and stderr",
+  "run record started, finished, command, seconds"
+ ],
+ "tolerances": {
+  "all compared values": "exact (same lockfile, fixed seeds, AMENDMENT-3.md Failure handling); NaN equals NaN; types must match"
+ },
+ "matched": true,
+ "differences": []
+}

@@ -1,0 +1,183 @@
+{
+ "splits": 500,
+ "evaluations": 1000,
+ "half_size": 500,
+ "primary": {
+  "mean_count17": 15.982,
+  "share_count17_ge15": 1.0,
+  "mean_count15": 15.0,
+  "mean_unstrat_count17": 15.44,
+  "mean_coverage17": 0.9401176470588235,
+  "mean_coverage15": 1.0,
+  "median_ratio17": 0.7461908808300106,
+  "ratio17_central95": {
+   "lo": 0.6951548991656742,
+   "hi": 0.8080616913146306
+  },
+  "median_ratio15": 0.7669119906558888,
+  "ratio15_central95": {
+   "lo": 0.5891107687740991,
+   "hi": 0.9863307882905064
+  },
+  "mean_width17": 0.15536541774600585,
+  "mean_width15": 0.15961442323087785,
+  "per_target_coverage": {
+   "LLM-as-retriever": 1.0,
+   "Post+auto_ais_reranking": 0.0,
+   "Post-1": 1.0,
+   "Post-2": 1.0,
+   "Post-3": 1.0,
+   "Post-4": 1.0,
+   "Post-5": 1.0,
+   "Post-7": 1.0,
+   "Post-8": 1.0,
+   "RTR+auto_ais_reranking": 0.982,
+   "RTR-11": 1.0,
+   "RTR-12": 1.0,
+   "RTR-2": 1.0,
+   "RTR-4": 1.0,
+   "RTR-6": 1.0,
+   "RTR-8": 1.0,
+   "RTR-9": 1.0
+  },
+  "count17_distribution": {
+   "15": 18,
+   "16": 982
+  }
+ },
+ "no_reranked": {
+  "mean_count17": 14.476,
+  "share_count17_ge15": 0.481,
+  "mean_count15": 14.345,
+  "mean_unstrat_count17": 14.579,
+  "mean_coverage17": 0.851529411764706,
+  "mean_coverage15": 0.9563333333333334,
+  "median_ratio17": 0.7538838695295068,
+  "ratio17_central95": {
+   "lo": 0.7002278436319473,
+   "hi": 0.8146000292323038
+  },
+  "median_ratio15": 0.7926776584589077,
+  "ratio15_central95": {
+   "lo": 0.6187745885721068,
+   "hi": 1.044761653257387
+  },
+  "mean_width17": 0.07271822692981714,
+  "mean_width15": 0.07276062516096155,
+  "per_target_coverage": {
+   "LLM-as-retriever": 0.941,
+   "Post+auto_ais_reranking": 0.0,
+   "Post-1": 0.999,
+   "Post-2": 0.977,
+   "Post-3": 0.966,
+   "Post-4": 0.994,
+   "Post-5": 0.992,
+   "Post-7": 0.998,
+   "Post-8": 0.813,
+   "RTR+auto_ais_reranking": 0.131,
+   "RTR-11": 0.989,
+   "RTR-12": 0.986,
+   "RTR-2": 0.988,
+   "RTR-4": 0.725,
+   "RTR-6": 0.997,
+   "RTR-8": 0.995,
+   "RTR-9": 0.985
+  },
+  "count17_distribution": {
+   "12": 1,
+   "13": 73,
+   "14": 445,
+   "15": 411,
+   "16": 70
+  }
+ },
+ "family_blocked": {
+  "mean_count17": 15.979,
+  "share_count17_ge15": 1.0,
+  "mean_count15": 14.996,
+  "mean_unstrat_count17": 15.338,
+  "mean_coverage17": 0.9399411764705882,
+  "mean_coverage15": 0.9997333333333334,
+  "median_ratio17": 0.7339982809816181,
+  "ratio17_central95": {
+   "lo": 0.6820708077954466,
+   "hi": 0.7960871965737276
+  },
+  "median_ratio15": 0.7506739630115742,
+  "ratio15_central95": {
+   "lo": 0.579341106285043,
+   "hi": 0.980113214610582
+  },
+  "mean_width17": 0.1467531349349077,
+  "mean_width15": 0.14983800576147924,
+  "per_target_coverage": {
+   "LLM-as-retriever": 1.0,
+   "Post+auto_ais_reranking": 0.0,
+   "Post-1": 1.0,
+   "Post-2": 1.0,
+   "Post-3": 1.0,
+   "Post-4": 1.0,
+   "Post-5": 1.0,
+   "Post-7": 1.0,
+   "Post-8": 1.0,
+   "RTR+auto_ais_reranking": 0.983,
+   "RTR-11": 1.0,
+   "RTR-12": 1.0,
+   "RTR-2": 1.0,
+   "RTR-4": 0.996,
+   "RTR-6": 1.0,
+   "RTR-8": 1.0,
+   "RTR-9": 1.0
+  },
+  "count17_distribution": {
+   "15": 21,
+   "16": 979
+  }
+ },
+ "family_blocked_no_reranked": {
+  "mean_count17": 14.484,
+  "share_count17_ge15": 0.507,
+  "mean_count15": 14.44,
+  "mean_unstrat_count17": 14.535,
+  "mean_coverage17": 0.852,
+  "mean_coverage15": 0.9626666666666667,
+  "median_ratio17": 0.7351715586906623,
+  "ratio17_central95": {
+   "lo": 0.678259883751709,
+   "hi": 0.808321607666362
+  },
+  "median_ratio15": 0.7023205764209537,
+  "ratio15_central95": {
+   "lo": 0.5356655388255354,
+   "hi": 0.9360076516354564
+  },
+  "mean_width17": 0.0720453968931495,
+  "mean_width15": 0.07210696869175515,
+  "per_target_coverage": {
+   "LLM-as-retriever": 0.92,
+   "Post+auto_ais_reranking": 0.0,
+   "Post-1": 0.998,
+   "Post-2": 0.988,
+   "Post-3": 0.982,
+   "Post-4": 0.997,
+   "Post-5": 0.991,
+   "Post-7": 0.999,
+   "Post-8": 0.85,
+   "RTR+auto_ais_reranking": 0.044,
+   "RTR-11": 0.994,
+   "RTR-12": 0.979,
+   "RTR-2": 0.98,
+   "RTR-4": 0.788,
+   "RTR-6": 0.997,
+   "RTR-8": 0.995,
+   "RTR-9": 0.982
+  },
+  "count17_distribution": {
+   "12": 2,
+   "13": 46,
+   "14": 445,
+   "15": 480,
+   "16": 27
+  }
+ }
+}

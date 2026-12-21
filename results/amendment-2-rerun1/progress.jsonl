@@ -1,0 +1,75 @@
+{"stage": "exactness", "replicate": 0, "elapsed_s": 2.2}
+{"stage": "exactness", "replicate": 1, "elapsed_s": 2.5}
+{"stage": "exactness", "replicate": 2, "elapsed_s": 2.8}
+{"stage": "wrote", "file": "exactness.json", "elapsed_s": 2.8}
+{"stage": "wrote", "file": "family_blocked.json", "elapsed_s": 2.9}
+{"stage": "question_split", "split": 0, "elapsed_s": 3.2}
+{"stage": "question_split", "split": 50, "elapsed_s": 13.1}
+{"stage": "question_split", "split": 100, "elapsed_s": 22.5}
+{"stage": "question_split", "split": 150, "elapsed_s": 34.5}
+{"stage": "question_split", "split": 200, "elapsed_s": 53.3}
+{"stage": "question_split", "split": 250, "elapsed_s": 66.8}
+{"stage": "question_split", "split": 300, "elapsed_s": 79.8}
+{"stage": "question_split", "split": 350, "elapsed_s": 91.4}
+{"stage": "question_split", "split": 400, "elapsed_s": 111.8}
+{"stage": "question_split", "split": 450, "elapsed_s": 124.1}
+{"stage": "wrote", "file": "question_split.json", "elapsed_s": 138.0}
+{"stage": "audit_replay", "target": "LLM-as-retriever", "prod": 0.9766, "indep": 0.9752, "elapsed_s": 155.6}
+{"stage": "audit_replay", "target": "Post+auto_ais_reranking", "prod": 0.9656, "indep": 0.9648, "elapsed_s": 188.5}
+{"stage": "audit_replay", "target": "Post-1", "prod": 0.959, "indep": 0.9622, "elapsed_s": 219.8}
+{"stage": "audit_replay", "target": "Post-2", "prod": 0.972, "indep": 0.9706, "elapsed_s": 245.0}
+{"stage": "audit_replay", "target": "Post-3", "prod": 0.8852, "indep": 0.9036, "elapsed_s": 273.1}
+{"stage": "audit_replay", "target": "Post-4", "prod": 0.953, "indep": 0.9574, "elapsed_s": 290.2}
+{"stage": "audit_replay", "target": "Post-5", "prod": 0.9784, "indep": 0.9748, "elapsed_s": 322.2}
+{"stage": "audit_replay", "target": "Post-7", "prod": 0.9034, "indep": 0.9172, "elapsed_s": 363.6}
+{"stage": "audit_replay", "target": "Post-8", "prod": 0.9758, "indep": 0.9714, "elapsed_s": 390.9}
+{"stage": "audit_replay", "target": "RTR+auto_ais_reranking", "prod": 0.9774, "indep": 0.9776, "elapsed_s": 420.5}
+{"stage": "audit_replay", "target": "RTR-11", "prod": 0.9676, "indep": 0.9668, "elapsed_s": 459.9}
+{"stage": "audit_replay", "target": "RTR-12", "prod": 0.9752, "indep": 0.9708, "elapsed_s": 485.7}
+{"stage": "audit_replay", "target": "RTR-2", "prod": 0.9586, "indep": 0.9586, "elapsed_s": 507.7}
+{"stage": "audit_replay", "target": "RTR-4", "prod": 0.9724, "indep": 0.971, "elapsed_s": 531.9}
+{"stage": "audit_replay", "target": "RTR-6", "prod": 0.9686, "indep": 0.9666, "elapsed_s": 567.0}
+{"stage": "audit_replay", "target": "RTR-8", "prod": 0.963, "indep": 0.9652, "elapsed_s": 605.9}
+{"stage": "audit_replay", "target": "RTR-9", "prod": 0.963, "indep": 0.9666, "elapsed_s": 640.8}
+{"stage": "audit_new_draws", "target": "LLM-as-retriever", "v1": 0.9777, "v2": 0.9795, "elapsed_s": 749.2}
+{"stage": "audit_new_draws", "target": "Post+auto_ais_reranking", "v1": 0.9677, "v2": 0.9776, "elapsed_s": 881.4}
+{"stage": "audit_new_draws", "target": "Post-1", "v1": 0.9595, "v2": 0.9779, "elapsed_s": 1018.7}
+{"stage": "audit_new_draws", "target": "Post-2", "v1": 0.9722, "v2": 0.9794, "elapsed_s": 1121.5}
+{"stage": "audit_new_draws", "target": "Post-3", "v1": 0.9054, "v2": 0.9802, "elapsed_s": 1226.4}
+{"stage": "audit_new_draws", "target": "Post-4", "v1": 0.9455, "v2": 0.9763, "elapsed_s": 1349.4}
+{"stage": "audit_new_draws", "target": "Post-5", "v1": 0.9739, "v2": 0.9806, "elapsed_s": 1464.9}
+{"stage": "audit_new_draws", "target": "Post-6", "v1": 0.9526, "v2": 0.9766, "elapsed_s": 1559.6}
+{"stage": "audit_new_draws", "target": "Post-7", "v1": 0.9176, "v2": 0.977, "elapsed_s": 1649.1}
+{"stage": "audit_new_draws", "target": "Post-8", "v1": 0.9741, "v2": 0.9783, "elapsed_s": 1765.6}
+{"stage": "audit_new_draws", "target": "RTR+auto_ais_reranking", "v1": 0.9749, "v2": 0.9774, "elapsed_s": 1853.3}
+{"stage": "audit_new_draws", "target": "RTR-10", "v1": 0.9771, "v2": 0.9799, "elapsed_s": 1928.4}
+{"stage": "audit_new_draws", "target": "RTR-11", "v1": 0.9701, "v2": 0.978, "elapsed_s": 2004.4}
+{"stage": "audit_new_draws", "target": "RTR-12", "v1": 0.9695, "v2": 0.978, "elapsed_s": 2089.4}
+{"stage": "audit_new_draws", "target": "RTR-2", "v1": 0.9567, "v2": 0.9771, "elapsed_s": 2174.9}
+{"stage": "audit_new_draws", "target": "RTR-4", "v1": 0.9703, "v2": 0.9795, "elapsed_s": 2252.6}
+{"stage": "audit_new_draws", "target": "RTR-6", "v1": 0.97, "v2": 0.9792, "elapsed_s": 2321.8}
+{"stage": "audit_new_draws", "target": "RTR-8", "v1": 0.9642, "v2": 0.9775, "elapsed_s": 2389.5}
+{"stage": "audit_new_draws", "target": "RTR-9", "v1": 0.9636, "v2": 0.9775, "elapsed_s": 2460.5}
+{"stage": "wrote", "file": "stratppi_audit.json", "elapsed_s": 2460.6}
+{"stage": "cluster_bootstrap", "replicate": 0, "elapsed_s": 2460.7}
+{"stage": "cluster_bootstrap", "replicate": 500, "elapsed_s": 2504.1}
+{"stage": "cluster_bootstrap", "replicate": 1000, "elapsed_s": 2545.6}
+{"stage": "cluster_bootstrap", "replicate": 1500, "elapsed_s": 2586.2}
+{"stage": "cluster_bootstrap", "replicate": 2000, "elapsed_s": 2636.1}
+{"stage": "cluster_bootstrap", "replicate": 2500, "elapsed_s": 2682.2}
+{"stage": "cluster_bootstrap", "replicate": 3000, "elapsed_s": 2724.1}
+{"stage": "cluster_bootstrap", "replicate": 3500, "elapsed_s": 2773.3}
+{"stage": "cluster_bootstrap", "replicate": 4000, "elapsed_s": 2832.1}
+{"stage": "cluster_bootstrap", "replicate": 4500, "elapsed_s": 2923.9}
+{"stage": "cluster_bootstrap", "replicate": 5000, "elapsed_s": 2961.8}
+{"stage": "cluster_bootstrap", "replicate": 5500, "elapsed_s": 3004.7}
+{"stage": "cluster_bootstrap", "replicate": 6000, "elapsed_s": 3039.3}
+{"stage": "cluster_bootstrap", "replicate": 6500, "elapsed_s": 3074.8}
+{"stage": "cluster_bootstrap", "replicate": 7000, "elapsed_s": 3107.7}
+{"stage": "cluster_bootstrap", "replicate": 7500, "elapsed_s": 3146.6}
+{"stage": "cluster_bootstrap", "replicate": 8000, "elapsed_s": 3184.7}
+{"stage": "cluster_bootstrap", "replicate": 8500, "elapsed_s": 3224.8}
+{"stage": "cluster_bootstrap", "replicate": 9000, "elapsed_s": 3260.4}
+{"stage": "cluster_bootstrap", "replicate": 9500, "elapsed_s": 3302.7}
+{"stage": "wrote", "file": "cluster_bootstrap.json", "elapsed_s": 3338.5}
+{"stage": "wrote", "file": "summary.json", "elapsed_s": 3338.5}

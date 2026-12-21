@@ -1,0 +1,4 @@
+Big Shoulders and Literata: original SIL Open Font License texts are included in this folder.
+Lucide 1.68.0: original ISC and Feather-derived MIT notice is included.
+Statement animation MIT license: ../kit/moments/LICENSE.txt.
+Research and component attribution: THIRD_PARTY_NOTICES.md in the source repository.

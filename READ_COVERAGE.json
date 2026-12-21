@@ -1,0 +1,68 @@
+{
+  "paper": {
+    "title": "Stratified Prediction-Powered Inference for Hybrid Language Model Evaluation",
+    "version": "arXiv 2406.04291v2 (3 Dec 2024), NeurIPS 2024",
+    "url": "https://arxiv.org/abs/2406.04291",
+    "pdf_sha256": "9fab73121e60b8c2635a123c82189f52c7f3d4b5f282dc457c2939ad84e4955d"
+  },
+  "pages_total": 20,
+  "pages_read": 20,
+  "figures_total": 3,
+  "figures_inspected": [
+    "Figure 1 (page 8): simulation coverage, CI width and RMSE, K = 2, alpha = 0.1, viewed as a rendered page image",
+    "Figure 2 (page 9): real-data CI width, percent reduction and effective sample size for Seahorse, AttributedQA and Galaxy, K = 10, alpha = 0.05; the AttributedQA row was cropped from the source PNG figures/real_data_results.png and read at full resolution",
+    "Figure 3 (page 20): Chatbot Arena win-rate, viewed as a rendered page image",
+    "Algorithm 1 (page 6): checked as a rendered page image because text extraction scrambled the subscripts"
+  ],
+  "companion_paper": {
+    "title": "Bayesian Prediction-Powered Inference",
+    "version": "arXiv 2405.06034v1 (9 May 2024)",
+    "url": "https://arxiv.org/abs/2405.06034",
+    "pdf_sha256": "26d883d3f8beda0236176c3c63bb70c56728bbdbec15e4fd8bbdfba7501470f3",
+    "pages_total": 19,
+    "pages_read": 19,
+    "figures_inspected": [
+      "Figure 3 (page 10): CI width against n for Seahorse and AttributedQA, rendered page image",
+      "Figure 5 (page 14): paired-test separability, rendered page image",
+      "Figure 6 (page 18): varying K on AttributedQA retrieve-and-read, rendered page image",
+      "Tables 2, 3, 5, 6, 7, 9 read from text extraction"
+    ],
+    "figures_not_viewed_as_images": [
+      "Figure 1 (page 1) and Figure 2 (page 4): illustrations of PPI and Monte Carlo integration; captions read",
+      "Figure 4 (page 12): open-book QA intervals; caption and Table 5 read"
+    ]
+  },
+  "code": {
+    "repo": "https://github.com/EmertonData/glide (StratifiedPPIMeanEstimator) and https://github.com/aangelopoulos/ppi_py (PPI and PPI++ mean)",
+    "commit": "glide 36db64f75e60faa837117f81c7a6d97b1c7bafbb; ppi_py 3d1f0c668444907b39bd045cb9dd38e479ce7dd6",
+    "license": "glide Apache-2.0; ppi_py MIT",
+    "files_read": [
+      {"path": "glide/glide/estimators/stratified_ppi.py", "lines": 149},
+      {"path": "glide/glide/estimators/ppi.py", "lines": 140},
+      {"path": "glide/glide/engines/stratified_ppi.py", "lines": 49},
+      {"path": "glide/glide/engines/ppi.py", "lines": 29},
+      {"path": "glide/glide/engines/ppi_core.py", "lines": 56},
+      {"path": "glide/glide/engines/stratified_core.py", "lines": 27},
+      {"path": "glide/glide/core/utils.py", "lines": 10},
+      {"path": "glide/glide/confidence_intervals/clt.py (first 70 non-blank lines of 103; the rest is a z-test helper)", "lines": 70},
+      {"path": "ppi_py/ppi_py/ppi.py lines 1-230 (imports, rectified_p_value, ppi_mean_pointestimate, ppi_mean_ci)", "lines": 230},
+      {"path": "ppi_py/ppi_py/ppi.py lines 1754-1836 (_calc_lam_glm)", "lines": 83},
+      {"path": "ppi_py/ppi_py/utils/statistics_utils.py", "lines": 154}
+    ]
+  },
+  "excluded": [
+    {"path": "ppi_py/ppi_py/ppi.py lines 231-1753 and 1837-1905", "reason": "quantile, OLS, logistic, Poisson, bootstrap and label-shift estimators; only mean estimation is reproduced"},
+    {"path": "ppi_py/ppi_py/cross_ppi.py, baselines.py, ppi_power_analysis.py, ptd.py", "reason": "cross-PPI, baselines and power analysis are not used by the mean CI"},
+    {"path": "glide/glide/estimators (all other files), monitors/, samplers/, simulators/, confidence_sequences/", "reason": "clustered, IPW, multi-proxy, active and monitoring estimators are outside the reproduced component"},
+    {"path": "glide/glide/estimators/stratified_classical.py", "reason": "only used for GLIDE's effective-sample-size field, which the study recomputes itself"},
+    {"path": "glide/glide/core/validation.py", "reason": "input validation only; behaviour inferred from the error messages listed in the estimator docstrings"},
+    {"path": "Attributed-QA/evaluation.py (269 lines)", "reason": "recomputes AutoAIS from a Wikipedia corpus with a T5 model; the study uses the released nli_score and auto_ais columns instead"}
+  ],
+  "open_questions": [
+    "Which 3,000 autorater-only rows the papers used: the release has 2,610 unlabeled rows per 1,000-label system (3,610 total), not 3,000.",
+    "BayesPPI Table 2 calls its classical interval Clopper-Pearson; whether the difference estimate used ppi_py with lam = 1 and alpha = 0.05 is not stated beyond 'implemented as in (Angelopoulos et al., 2023a)'.",
+    "Whether the trial-level human-label sample was drawn from the 1,000 labeled rows only (the papers say the remaining labeled rows join the unlabeled pool with labels removed).",
+    "StratPPI Figure 2 uses K = 10 strata on the NLI score and alpha = 0.05; BayesPPI Table 2 uses K = 5 equal-frequency bins. The study must state which one each reproduced number targets.",
+    "Four systems (RTR-1, RTR-3, RTR-5, RTR-7) have fewer than 1,000 labels and their labeled rows have far higher NLI scores than their unlabeled rows, so labels there are not a random subset; neither paper uses these systems."
+  ]
+}

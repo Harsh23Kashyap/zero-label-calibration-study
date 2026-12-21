@@ -1,0 +1,340 @@
+{
+ "pairs": [
+  {
+   "name": "light body text on paper",
+   "fg": "#17130f",
+   "bg": "#fcfaf8",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on paper",
+   "fg": "#4a443e",
+   "bg": "#fcfaf8",
+   "kind": "text"
+  },
+  {
+   "name": "light link on paper",
+   "fg": "#5d6b61",
+   "bg": "#fcfaf8",
+   "kind": "text"
+  },
+  {
+   "name": "light missed label on paper",
+   "fg": "#914841",
+   "bg": "#fcfaf8",
+   "kind": "text"
+  },
+  {
+   "name": "light per-bin interval bar on paper",
+   "fg": "#1f6ea3",
+   "bg": "#fcfaf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light single-number interval bar on paper",
+   "fg": "#b4602a",
+   "bg": "#fcfaf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light control and toggle border on paper",
+   "fg": "#4a443e",
+   "bg": "#fcfaf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light focus ring on paper",
+   "fg": "#748478",
+   "bg": "#fcfaf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light body text on surface",
+   "fg": "#17130f",
+   "bg": "#fffefd",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on surface",
+   "fg": "#4a443e",
+   "bg": "#fffefd",
+   "kind": "text"
+  },
+  {
+   "name": "light link on surface",
+   "fg": "#5d6b61",
+   "bg": "#fffefd",
+   "kind": "text"
+  },
+  {
+   "name": "light missed label on surface",
+   "fg": "#914841",
+   "bg": "#fffefd",
+   "kind": "text"
+  },
+  {
+   "name": "light per-bin interval bar on surface",
+   "fg": "#1f6ea3",
+   "bg": "#fffefd",
+   "kind": "ui"
+  },
+  {
+   "name": "light single-number interval bar on surface",
+   "fg": "#b4602a",
+   "bg": "#fffefd",
+   "kind": "ui"
+  },
+  {
+   "name": "light control and toggle border on surface",
+   "fg": "#4a443e",
+   "bg": "#fffefd",
+   "kind": "ui"
+  },
+  {
+   "name": "light focus ring on surface",
+   "fg": "#748478",
+   "bg": "#fffefd",
+   "kind": "ui"
+  },
+  {
+   "name": "light body text on band",
+   "fg": "#17130f",
+   "bg": "#f6f3f0",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on band",
+   "fg": "#4a443e",
+   "bg": "#f6f3f0",
+   "kind": "text"
+  },
+  {
+   "name": "light link on band",
+   "fg": "#5d6b61",
+   "bg": "#f6f3f0",
+   "kind": "text"
+  },
+  {
+   "name": "light missed label on band",
+   "fg": "#914841",
+   "bg": "#f6f3f0",
+   "kind": "text"
+  },
+  {
+   "name": "light per-bin interval bar on band",
+   "fg": "#1f6ea3",
+   "bg": "#f6f3f0",
+   "kind": "ui"
+  },
+  {
+   "name": "light single-number interval bar on band",
+   "fg": "#b4602a",
+   "bg": "#f6f3f0",
+   "kind": "ui"
+  },
+  {
+   "name": "light control and toggle border on band",
+   "fg": "#4a443e",
+   "bg": "#f6f3f0",
+   "kind": "ui"
+  },
+  {
+   "name": "light focus ring on band",
+   "fg": "#748478",
+   "bg": "#f6f3f0",
+   "kind": "ui"
+  },
+  {
+   "name": "light primary button label",
+   "fg": "#17130f",
+   "bg": "#748478",
+   "kind": "text"
+  },
+  {
+   "name": "light pressed toggle label",
+   "fg": "#17130f",
+   "bg": "#748478",
+   "kind": "text"
+  },
+  {
+   "name": "light statement accent word",
+   "fg": "#748478",
+   "bg": "#fcfaf8",
+   "kind": "large-text"
+  },
+  {
+   "name": "light body text on hovered row",
+   "fg": "#17130f",
+   "bg": "#ebeeec",
+   "kind": "text"
+  },
+  {
+   "name": "dark body text on paper",
+   "fg": "#fcfaf8",
+   "bg": "#17130f",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on paper",
+   "fg": "#d8d3ce",
+   "bg": "#17130f",
+   "kind": "text"
+  },
+  {
+   "name": "dark link on paper",
+   "fg": "#a7b5aa",
+   "bg": "#17130f",
+   "kind": "text"
+  },
+  {
+   "name": "dark missed label on paper",
+   "fg": "#efb5ae",
+   "bg": "#17130f",
+   "kind": "text"
+  },
+  {
+   "name": "dark per-bin interval bar on paper",
+   "fg": "#4d98cc",
+   "bg": "#17130f",
+   "kind": "ui"
+  },
+  {
+   "name": "dark single-number interval bar on paper",
+   "fg": "#c97a3e",
+   "bg": "#17130f",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control and toggle border on paper",
+   "fg": "#d8d3ce",
+   "bg": "#17130f",
+   "kind": "ui"
+  },
+  {
+   "name": "dark focus ring on paper",
+   "fg": "#a7b5aa",
+   "bg": "#17130f",
+   "kind": "ui"
+  },
+  {
+   "name": "dark body text on surface",
+   "fg": "#fcfaf8",
+   "bg": "#24201b",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on surface",
+   "fg": "#d8d3ce",
+   "bg": "#24201b",
+   "kind": "text"
+  },
+  {
+   "name": "dark link on surface",
+   "fg": "#a7b5aa",
+   "bg": "#24201b",
+   "kind": "text"
+  },
+  {
+   "name": "dark missed label on surface",
+   "fg": "#efb5ae",
+   "bg": "#24201b",
+   "kind": "text"
+  },
+  {
+   "name": "dark per-bin interval bar on surface",
+   "fg": "#4d98cc",
+   "bg": "#24201b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark single-number interval bar on surface",
+   "fg": "#c97a3e",
+   "bg": "#24201b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control and toggle border on surface",
+   "fg": "#d8d3ce",
+   "bg": "#24201b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark focus ring on surface",
+   "fg": "#a7b5aa",
+   "bg": "#24201b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark body text on band",
+   "fg": "#fcfaf8",
+   "bg": "#24201b",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on band",
+   "fg": "#d8d3ce",
+   "bg": "#24201b",
+   "kind": "text"
+  },
+  {
+   "name": "dark link on band",
+   "fg": "#a7b5aa",
+   "bg": "#24201b",
+   "kind": "text"
+  },
+  {
+   "name": "dark missed label on band",
+   "fg": "#efb5ae",
+   "bg": "#24201b",
+   "kind": "text"
+  },
+  {
+   "name": "dark per-bin interval bar on band",
+   "fg": "#4d98cc",
+   "bg": "#24201b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark single-number interval bar on band",
+   "fg": "#c97a3e",
+   "bg": "#24201b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control and toggle border on band",
+   "fg": "#d8d3ce",
+   "bg": "#24201b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark focus ring on band",
+   "fg": "#a7b5aa",
+   "bg": "#24201b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark primary button label",
+   "fg": "#17130f",
+   "bg": "#a7b5aa",
+   "kind": "text"
+  },
+  {
+   "name": "dark pressed toggle label",
+   "fg": "#17130f",
+   "bg": "#a7b5aa",
+   "kind": "text"
+  },
+  {
+   "name": "dark statement accent word",
+   "fg": "#a7b5aa",
+   "bg": "#17130f",
+   "kind": "large-text"
+  },
+  {
+   "name": "dark body text on hovered row",
+   "fg": "#fcfaf8",
+   "bg": "#39423c",
+   "kind": "text"
+  }
+ ]
+}

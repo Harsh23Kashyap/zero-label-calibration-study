@@ -1,0 +1,105 @@
+[
+ {
+  "cmd": [
+   "uv",
+   "sync",
+   "--frozen",
+   "--no-cache",
+   "-p",
+   "3.13"
+  ],
+  "cwd": "./rerun-env-a2-1",
+  "log": "results/rerun-logs-a2-1/uv-sync.log",
+  "exit_code": 0,
+  "seconds": 175.9
+ },
+ {
+  "step": "tests",
+  "cmd": [
+   "./rerun-env-a2-1/.venv/bin/python",
+   "-m",
+   "pytest",
+   "-q",
+   "-p",
+   "no:cacheprovider",
+   "./tests"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-a2-1/tests.log",
+  "exit_code": 0,
+  "seconds": 236.8
+ },
+ {
+  "step": "amendment-1",
+  "cmd": [
+   "./rerun-env-a2-1/.venv/bin/python",
+   "./scripts/amendment1.py",
+   "../../cache/datasets/attributed-qa/ratings.csv",
+   "./results/rerun-amendment-1-run1"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "seconds": 417.2,
+  "log": "results/rerun-amendment-1-run1.receipt.json.gz"
+ },
+ {
+  "step": "amendment-2",
+  "cmd": [
+   "./rerun-env-a2-1/.venv/bin/python",
+   "./scripts/run_amendment2.py",
+   "../../cache/datasets/attributed-qa/ratings.csv",
+   "amendment-2-rerun1"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-a2-1/amendment-2.log",
+  "exit_code": 0,
+  "seconds": 3352.0
+ }
+]
+[
+ {
+  "step": "wait for sealed run record",
+  "found": true,
+  "seconds": 0.0
+ },
+ {
+  "step": "compare",
+  "cmd": [
+   "/opt/homebrew/opt/python@3.14/bin/python3.14",
+   "./validate/compare_rerun_a2.py",
+   "1"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-a2-1/compare.log",
+  "exit_code": 0,
+  "seconds": 0.7
+ },
+ {
+  "step": "validate amendment-2-run1",
+  "cmd": [
+   "./rerun-env-a2-1/.venv/bin/python",
+   "./validate/validate_amendment2.py",
+   "../../cache/datasets/attributed-qa/ratings.csv",
+   "./results/amendment-2-run1",
+   "./results/amendment-2-validation.json"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-a2-1/validate-amendment-2-run1.log",
+  "exit_code": 0,
+  "seconds": 226.4
+ },
+ {
+  "step": "validate amendment-2-rerun1",
+  "cmd": [
+   "./rerun-env-a2-1/.venv/bin/python",
+   "./validate/validate_amendment2.py",
+   "../../cache/datasets/attributed-qa/ratings.csv",
+   "./results/amendment-2-rerun1",
+   "./results/amendment-2-rerun1-validation.json"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-a2-1/validate-amendment-2-rerun1.log",
+  "exit_code": 0,
+  "seconds": 286.2
+ }
+]

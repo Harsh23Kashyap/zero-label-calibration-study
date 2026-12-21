@@ -1,0 +1,18 @@
+{
+ "ran": true,
+ "run": "amendment-4-run1",
+ "amendment": "AMENDMENT-4.md",
+ "command": "./environment/.venv/bin/python ./scripts/run_amendment4.py ../../cache/datasets/attributed-qa/ratings.csv amendment-4-run1",
+ "started": "2026-12-11T19:42:00Z",
+ "finished": "2026-12-11T19:43:20Z",
+ "exit_code": 1,
+ "seconds": 79.5,
+ "failure_kept": true,
+ "outputs": [
+  "results/amendment-4-run1/prop_rerun.json",
+  "results/amendment-4-run1/progress.jsonl"
+ ],
+ "receipts": 1,
+ "receipt": "results/amendment-4-run1.receipt.json.gz",
+ "stdout_tail": ""
+}

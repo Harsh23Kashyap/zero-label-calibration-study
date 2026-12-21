@@ -1,0 +1,68 @@
+{
+ "label": "clean rerun of AMENDMENT-3",
+ "environment": "fresh uv venv from environment/uv.lock (uv sync --frozen --no-cache), UV_NO_CACHE=1, PYTHONDONTWRITEBYTECODE=1, PYTHONPYCACHEPREFIX in the new env dir",
+ "python": "rerun-env-a3-1/.venv/bin/python",
+ "commands": [
+  {
+   "step": "uv sync",
+   "cmd": "uv sync --frozen --no-cache -p 3.13",
+   "exit_code": 0,
+   "seconds": 13.5,
+   "log": "results/rerun-logs-a3-1/uv-sync.log"
+  },
+  {
+   "step": "tests",
+   "cmd": "rerun-env-a3-1/.venv/bin/python -m pytest -q -p no:cacheprovider tests",
+   "exit_code": 0,
+   "seconds": 89.5,
+   "log": "results/rerun-logs-a3-1/tests.log"
+  },
+  {
+   "step": "amendment-3",
+   "cmd": "rerun-env-a3-1/.venv/bin/python scripts/run_amendment3.py ../../cache/datasets/attributed-qa/ratings.csv amendment-3-rerun1",
+   "exit_code": 0,
+   "seconds": 279.6,
+   "log": "results/rerun-logs-a3-1/amendment-3.log"
+  }
+ ],
+ "launched_with": "cd ../../toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- python3 ./validate/clean_rerun_a3.py ../../cache/datasets/attributed-qa/ratings.csv 1",
+ "compared": [
+  "results/amendment-3-rerun1/summary.json",
+  "results/amendment-3-rerun1/factor_ladder.json",
+  "results/amendment-3-rerun1/nested_audit.json",
+  "results/amendment-3-rerun1/bootstrap_recompute.json",
+  "results/amendment-3-rerun1/progress.jsonl",
+  "receipt return code and input hash",
+  "run record outputs"
+ ],
+ "against": "results/amendment-3-run1/",
+ "leaf_values_compared": 88062,
+ "excluded_fields": [
+  "elapsed_s",
+  "receipt seconds, stdout and stderr",
+  "run record started, finished, command, seconds"
+ ],
+ "tolerances": {
+  "all compared values": "exact (same lockfile, fixed seeds, AMENDMENT-3.md Failure handling); NaN equals NaN; types must match"
+ },
+ "matched": false,
+ "differences": [
+  "progress.jsonl[3].target: 'Post-2' vs 'Post-3'",
+  "progress.jsonl[6].target: 'Post-3' vs 'Post-2'",
+  "progress.jsonl[8].target: 'Post-8' vs 'Post-7'",
+  "progress.jsonl[9].target: 'RTR-11' vs 'Post-8'",
+  "progress.jsonl[10].target: 'Post-7' vs 'RTR+auto_ais_reranking'",
+  "progress.jsonl[11].target: 'RTR+auto_ais_reranking' vs 'RTR-11'",
+  "progress.jsonl[15].target: 'RTR-9' vs 'RTR-6'",
+  "progress.jsonl[16].target: 'RTR-6' vs 'RTR-8'",
+  "progress.jsonl[17].target: 'RTR-8' vs 'RTR-9'",
+  "progress.jsonl[20].target: 'Post-2' vs 'Post-3'",
+  "progress.jsonl[22].target: 'Post-3' vs 'Post-2'",
+  "progress.jsonl[23].target: 'Post-4' vs 'LLM-as-retriever'",
+  "progress.jsonl[24].target: 'LLM-as-retriever' vs 'Post-4'",
+  "progress.jsonl[34].target: 'RTR-4' vs 'RTR-6'",
+  "progress.jsonl[35].target: 'RTR-6' vs 'RTR-4'",
+  "progress.jsonl[46].target: 'Post-8' vs 'Post-7'",
+  "progress.jsonl[47].target: 'Post-7' vs 'Post-8'"
+ ]
+}

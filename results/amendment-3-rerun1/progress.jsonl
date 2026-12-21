@@ -1,0 +1,85 @@
+{"stage": "exactness", "k10_max_abs_diff": 3.3306690738754696e-16, "labels_equivalent_max_abs_diff": 3.353761712787673e-12, "passed": true, "elapsed_s": 0.4}
+{"stage": "ladder", "target": "Post+auto_ais_reranking", "elapsed_s": 38.0}
+{"stage": "ladder", "target": "Post-4", "elapsed_s": 38.1}
+{"stage": "ladder", "target": "Post-3", "elapsed_s": 38.2}
+{"stage": "ladder", "target": "LLM-as-retriever", "elapsed_s": 38.3}
+{"stage": "ladder", "target": "Post-1", "elapsed_s": 38.3}
+{"stage": "ladder", "target": "Post-2", "elapsed_s": 38.3}
+{"stage": "ladder", "target": "Post-5", "elapsed_s": 74.3}
+{"stage": "ladder", "target": "Post-7", "elapsed_s": 74.4}
+{"stage": "ladder", "target": "Post-8", "elapsed_s": 74.7}
+{"stage": "ladder", "target": "RTR+auto_ais_reranking", "elapsed_s": 74.7}
+{"stage": "ladder", "target": "RTR-11", "elapsed_s": 74.7}
+{"stage": "ladder", "target": "RTR-12", "elapsed_s": 74.7}
+{"stage": "ladder", "target": "RTR-2", "elapsed_s": 114.6}
+{"stage": "ladder", "target": "RTR-4", "elapsed_s": 115.0}
+{"stage": "ladder", "target": "RTR-6", "elapsed_s": 115.3}
+{"stage": "ladder", "target": "RTR-8", "elapsed_s": 115.5}
+{"stage": "ladder", "target": "RTR-9", "elapsed_s": 115.6}
+{"stage": "wrote", "file": "factor_ladder.json", "elapsed_s": 115.6}
+{"stage": "nested", "target": "Post+auto_ais_reranking", "config": "matched_fractions", "elapsed_s": 129.1}
+{"stage": "nested", "target": "Post-3", "config": "matched_fractions", "elapsed_s": 129.1}
+{"stage": "nested", "target": "Post-1", "config": "matched_fractions", "elapsed_s": 129.2}
+{"stage": "nested", "target": "Post-2", "config": "matched_fractions", "elapsed_s": 129.2}
+{"stage": "nested", "target": "LLM-as-retriever", "config": "matched_fractions", "elapsed_s": 129.2}
+{"stage": "nested", "target": "Post-4", "config": "matched_fractions", "elapsed_s": 129.2}
+{"stage": "nested", "target": "Post-5", "config": "matched_fractions", "elapsed_s": 140.4}
+{"stage": "nested", "target": "Post-6", "config": "matched_fractions", "elapsed_s": 140.5}
+{"stage": "nested", "target": "Post-7", "config": "matched_fractions", "elapsed_s": 140.5}
+{"stage": "nested", "target": "RTR+auto_ais_reranking", "config": "matched_fractions", "elapsed_s": 140.6}
+{"stage": "nested", "target": "Post-8", "config": "matched_fractions", "elapsed_s": 140.6}
+{"stage": "nested", "target": "RTR-10", "config": "matched_fractions", "elapsed_s": 140.6}
+{"stage": "nested", "target": "RTR-11", "config": "matched_fractions", "elapsed_s": 151.6}
+{"stage": "nested", "target": "RTR-2", "config": "matched_fractions", "elapsed_s": 151.6}
+{"stage": "nested", "target": "RTR-12", "config": "matched_fractions", "elapsed_s": 151.7}
+{"stage": "nested", "target": "RTR-6", "config": "matched_fractions", "elapsed_s": 151.8}
+{"stage": "nested", "target": "RTR-4", "config": "matched_fractions", "elapsed_s": 151.8}
+{"stage": "nested", "target": "RTR-8", "config": "matched_fractions", "elapsed_s": 151.9}
+{"stage": "nested", "target": "RTR-9", "config": "matched_fractions", "elapsed_s": 163.5}
+{"stage": "nested", "target": "LLM-as-retriever", "config": "n300", "elapsed_s": 163.8}
+{"stage": "nested", "target": "Post+auto_ais_reranking", "config": "n300", "elapsed_s": 163.9}
+{"stage": "nested", "target": "Post-1", "config": "n300", "elapsed_s": 164.0}
+{"stage": "nested", "target": "Post-2", "config": "n300", "elapsed_s": 164.1}
+{"stage": "nested", "target": "Post-3", "config": "n300", "elapsed_s": 164.1}
+{"stage": "nested", "target": "Post-4", "config": "n300", "elapsed_s": 176.2}
+{"stage": "nested", "target": "Post-5", "config": "n300", "elapsed_s": 176.5}
+{"stage": "nested", "target": "Post-6", "config": "n300", "elapsed_s": 176.6}
+{"stage": "nested", "target": "Post-7", "config": "n300", "elapsed_s": 176.8}
+{"stage": "nested", "target": "Post-8", "config": "n300", "elapsed_s": 176.9}
+{"stage": "nested", "target": "RTR+auto_ais_reranking", "config": "n300", "elapsed_s": 176.9}
+{"stage": "nested", "target": "RTR-10", "config": "n300", "elapsed_s": 190.7}
+{"stage": "nested", "target": "RTR-11", "config": "n300", "elapsed_s": 191.1}
+{"stage": "nested", "target": "RTR-12", "config": "n300", "elapsed_s": 191.3}
+{"stage": "nested", "target": "RTR-2", "config": "n300", "elapsed_s": 191.5}
+{"stage": "nested", "target": "RTR-4", "config": "n300", "elapsed_s": 191.5}
+{"stage": "nested", "target": "RTR-6", "config": "n300", "elapsed_s": 191.6}
+{"stage": "nested", "target": "RTR-8", "config": "n300", "elapsed_s": 200.6}
+{"stage": "nested", "target": "RTR-9", "config": "n300", "elapsed_s": 200.8}
+{"stage": "wrote", "file": "nested_audit.json", "elapsed_s": 200.9}
+{"stage": "bootstrap", "chunk": 0, "of": 25, "elapsed_s": 218.9}
+{"stage": "bootstrap", "chunk": 1, "of": 25, "elapsed_s": 218.9}
+{"stage": "bootstrap", "chunk": 2, "of": 25, "elapsed_s": 218.9}
+{"stage": "bootstrap", "chunk": 3, "of": 25, "elapsed_s": 218.9}
+{"stage": "bootstrap", "chunk": 4, "of": 25, "elapsed_s": 218.9}
+{"stage": "bootstrap", "chunk": 5, "of": 25, "elapsed_s": 218.9}
+{"stage": "bootstrap", "chunk": 6, "of": 25, "elapsed_s": 237.4}
+{"stage": "bootstrap", "chunk": 7, "of": 25, "elapsed_s": 237.5}
+{"stage": "bootstrap", "chunk": 8, "of": 25, "elapsed_s": 237.5}
+{"stage": "bootstrap", "chunk": 9, "of": 25, "elapsed_s": 237.5}
+{"stage": "bootstrap", "chunk": 10, "of": 25, "elapsed_s": 237.6}
+{"stage": "bootstrap", "chunk": 11, "of": 25, "elapsed_s": 237.6}
+{"stage": "bootstrap", "chunk": 12, "of": 25, "elapsed_s": 256.7}
+{"stage": "bootstrap", "chunk": 13, "of": 25, "elapsed_s": 256.9}
+{"stage": "bootstrap", "chunk": 14, "of": 25, "elapsed_s": 256.9}
+{"stage": "bootstrap", "chunk": 15, "of": 25, "elapsed_s": 257.0}
+{"stage": "bootstrap", "chunk": 16, "of": 25, "elapsed_s": 257.0}
+{"stage": "bootstrap", "chunk": 17, "of": 25, "elapsed_s": 257.1}
+{"stage": "bootstrap", "chunk": 18, "of": 25, "elapsed_s": 277.1}
+{"stage": "bootstrap", "chunk": 19, "of": 25, "elapsed_s": 277.3}
+{"stage": "bootstrap", "chunk": 20, "of": 25, "elapsed_s": 277.3}
+{"stage": "bootstrap", "chunk": 21, "of": 25, "elapsed_s": 277.4}
+{"stage": "bootstrap", "chunk": 22, "of": 25, "elapsed_s": 277.5}
+{"stage": "bootstrap", "chunk": 23, "of": 25, "elapsed_s": 277.5}
+{"stage": "bootstrap", "chunk": 24, "of": 25, "elapsed_s": 277.8}
+{"stage": "wrote", "file": "bootstrap_recompute.json", "elapsed_s": 277.8}
+{"stage": "wrote", "file": "summary.json", "elapsed_s": 277.8}

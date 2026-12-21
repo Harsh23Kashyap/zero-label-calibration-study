@@ -1,0 +1,47 @@
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+[
+ {
+  "step": "uv sync",
+  "cmd": [
+   "uv",
+   "sync",
+   "--frozen",
+   "--no-cache",
+   "-p",
+   "3.13"
+  ],
+  "cwd": "./rerun-env-a3-1",
+  "log": "results/rerun-logs-a3-1/uv-sync.log",
+  "exit_code": 0,
+  "seconds": 13.5
+ },
+ {
+  "step": "tests",
+  "cmd": [
+   "./rerun-env-a3-1/.venv/bin/python",
+   "-m",
+   "pytest",
+   "-q",
+   "-p",
+   "no:cacheprovider",
+   "./tests"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-a3-1/tests.log",
+  "exit_code": 0,
+  "seconds": 89.5
+ },
+ {
+  "step": "amendment-3",
+  "cmd": [
+   "./rerun-env-a3-1/.venv/bin/python",
+   "./scripts/run_amendment3.py",
+   "../../cache/datasets/attributed-qa/ratings.csv",
+   "amendment-3-rerun1"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-a3-1/amendment-3.log",
+  "exit_code": 0,
+  "seconds": 279.6
+ }
+]

@@ -1,0 +1,28 @@
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+{
+ "ran": true,
+ "run": "amendment-3-run1",
+ "amendment": "AMENDMENT-3.md",
+ "command": "./environment/.venv/bin/python ./scripts/run_amendment3.py ../../cache/datasets/attributed-qa/ratings.csv amendment-3-run1",
+ "started": "2026-12-11T05:16:33Z",
+ "finished": "2026-12-11T05:21:18Z",
+ "exit_code": 0,
+ "seconds": 285.27,
+ "failure_kept": false,
+ "outputs": [
+  "results/amendment-3-run1/summary.json",
+  "results/amendment-3-run1/factor_ladder.json",
+  "results/amendment-3-run1/nested_audit.json",
+  "results/amendment-3-run1/bootstrap_recompute.json",
+  "results/amendment-3-run1/progress.jsonl"
+ ],
+ "receipts": 1,
+ "receipt": "results/amendment-3-run1.receipt.json.gz",
+ "stdout_tail": "nested (matched fractions, reference): shortfall_with_matched_truth; subset truth 0.9300, population truth 0.9371, diff {'mean': -0.007089473684210526, 'lo': -0.010779760995105376, 'hi': -0.0033991863733156763, 'clusters': 200}\nPost-3 V1 ladder: first 0.8852, second 0.9036, attribution {'largest_single_toggle': 'weights', 'share': 1.086956521739133, 'isolated': True}\nK=10 ratio17 {'lo': 0.7190650374436369, 'hi': 0.8235152197992643}; labels-equivalent median 78.0 {'lo': 54.7498473950248, 'hi': 99.70370165432769}\n"
+}
+exit=0

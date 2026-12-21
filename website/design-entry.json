@@ -1,0 +1,9 @@
+{
+ "slug": "zero-label-judge-transfer",
+ "institution": "Carnegie Mellon University",
+ "area": "LLM evaluation: prediction-powered inference for judge-rated attribution",
+ "accent": "#748478",
+ "type_pairing": "Big Shoulders Display headings and figures / Literata text and controls",
+ "archetype": "statement hero over a full-width interval rail: question and finding on the left line, then the held-out rail across the wrap",
+ "signature": "held-out interval rail: 17 zero-label intervals under two source pools, drawn against each system's 1,000-label human rate, with every miss marked in clay"
+}

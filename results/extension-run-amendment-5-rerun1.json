@@ -1,0 +1,22 @@
+{
+ "ran": true,
+ "run": "amendment-5-rerun1",
+ "amendment": "AMENDMENT-5.md",
+ "command": "./rerun-env-a5-1/.venv/bin/python ./scripts/run_amendment5.py ../../cache/datasets/attributed-qa/ratings.csv amendment-5-rerun1",
+ "started": "2026-12-11T19:51:47Z",
+ "finished": "2026-12-11T19:54:50Z",
+ "exit_code": 0,
+ "seconds": 183.102,
+ "failure_kept": false,
+ "outputs": [
+  "results/amendment-5-rerun1/summary.json",
+  "results/amendment-5-rerun1/prop_rerun.json",
+  "results/amendment-5-rerun1/budget_matched.json",
+  "results/amendment-5-rerun1/coverage_sweep.json",
+  "results/amendment-5-rerun1/width_scaling.json",
+  "results/amendment-5-rerun1/progress.jsonl"
+ ],
+ "receipts": 1,
+ "receipt": "results/amendment-5-rerun1.receipt.json.gz",
+ "stdout_tail": "P1 prop_within_tolerance RTR-10 prop paper width 0.0785\nP2 m=50 fallback_better 0.9743 0.9383 0.1397 0.1491\nP2 m=100 trade_off 0.9889 0.9468 0.1393 0.1156\nP3 first None None\nP3 paper 126 126\nP3 glide 126 126\nP4 first scaling_holds -0.497 78.93390430607883\nP4 paper scaling_holds -0.492 75.58248038713685\n"
+}

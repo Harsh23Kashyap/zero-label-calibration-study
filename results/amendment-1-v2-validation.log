@@ -1,0 +1,36 @@
+{
+ "passed": true,
+ "failed": [],
+ "corruptions_rejected": 7,
+ "of": 7,
+ "recomputed": {
+  "repaired_trials_that_cover": {
+   "LLM-as-retriever": 3,
+   "Post+auto_ais_reranking": 5,
+   "Post-1": 8,
+   "Post-2": 4,
+   "Post-3": 3,
+   "Post-4": 5,
+   "Post-5": 3,
+   "Post-7": 5,
+   "Post-8": 6,
+   "RTR+auto_ais_reranking": 7,
+   "RTR-11": 4,
+   "RTR-12": 9,
+   "RTR-2": 0,
+   "RTR-4": 6,
+   "RTR-6": 6,
+   "RTR-8": 5,
+   "RTR-9": 6
+  },
+  "repaired_trials_that_cover_total": 85,
+  "fresh_draw_mean_coverage": 0.9227058823529412,
+  "fresh_draw_mean_width": 0.1838685191754944,
+  "fresh_draw_sparse_trials": 33,
+  "run_fixed_mean_coverage": 0.9237411764705883,
+  "run_fixed_mean_width": 0.184277037789809
+ }
+}
+real 41.32
+user 21.26
+sys 1.36

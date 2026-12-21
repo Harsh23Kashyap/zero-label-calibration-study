@@ -1,0 +1,129 @@
+{
+ "passed": true,
+ "failed": [],
+ "corruptions_rejected": 13,
+ "of": 13,
+ "recomputed": {
+  "family_blocked_count17": 16,
+  "family_blocked_mean_width17": 0.13509765039724841,
+  "family_blocked_rms_ratio17": 0.7132401972689072,
+  "family_blocked_no_reranked_count17": 15,
+  "primary_count17": 16,
+  "question_split_family_blocked_mean_count17": 15.984,
+  "bootstrap_count17_percentile95": {
+   "primary": [
+    16.0,
+    16.0
+   ],
+   "no_reranked": [
+    13.0,
+    15.0
+   ],
+   "family_blocked": [
+    15.0,
+    16.0
+   ]
+  },
+  "bootstrap_ratio17_percentile95": {
+   "primary": [
+    0.688529573645038,
+    0.7886065213546536
+   ],
+   "no_reranked": [
+    0.6978036918310059,
+    0.7948804527809303
+   ],
+   "family_blocked": [
+    0.6459596866129117,
+    0.8289470213880366
+   ]
+  },
+  "post3_gap_z": -1.3832723166996923,
+  "audit_verdict_rule": "design_mismatch"
+ },
+ "third": {
+  "Post-3": {
+   "v1": {
+    "covered": 4547,
+    "trials": 5000,
+    "coverage": 0.9094,
+    "simultaneous_95": [
+     0.8965637510652159,
+     0.9211827438361792
+    ]
+   },
+   "v2": {
+    "covered": 4893,
+    "trials": 5000,
+    "coverage": 0.9786,
+    "simultaneous_95": [
+     0.9717088530884909,
+     0.984246684410952
+    ]
+   }
+  },
+  "Post-7": {
+   "v1": {
+    "covered": 4566,
+    "trials": 5000,
+    "coverage": 0.9132,
+    "simultaneous_95": [
+     0.9005922484294903,
+     0.924744240977079
+    ]
+   },
+   "v2": {
+    "covered": 4888,
+    "trials": 5000,
+    "coverage": 0.9776,
+    "simultaneous_95": [
+     0.9705719712177012,
+     0.9833867232191603
+    ]
+   }
+  },
+  "RTR-10": {
+   "v1": {
+    "covered": 4866,
+    "trials": 5000,
+    "coverage": 0.9732,
+    "simultaneous_95": [
+     0.9656056172730854,
+     0.9795665711473909
+    ]
+   },
+   "v2": {
+    "covered": 4871,
+    "trials": 5000,
+    "coverage": 0.9742,
+    "simultaneous_95": [
+     0.9667296328206069,
+     0.9804395376519605
+    ]
+   }
+  },
+  "Post-6": {
+   "v1": {
+    "covered": 4781,
+    "trials": 5000,
+    "coverage": 0.9562,
+    "simultaneous_95": [
+     0.9467992682236054,
+     0.9644216842684149
+    ]
+   },
+   "v2": {
+    "covered": 4890,
+    "trials": 5000,
+    "coverage": 0.978,
+    "simultaneous_95": [
+     0.9710263237020873,
+     0.983731112659712
+    ]
+   }
+  }
+ }
+}
+real 326.74
+user 143.11
+sys 5.27

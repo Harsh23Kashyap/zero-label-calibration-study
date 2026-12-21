@@ -1,0 +1,7 @@
+{
+ "exit_code": 0,
+ "seconds": 237.418,
+ "stdout_tail": "{\"targets\": 17, \"trials\": 85000, \"sealed_nan_trials\": 98, \"fixed_nan_trials\": 0, \"sealed_mean_coverage_nan_as_miss\": 0.9227411764705883, \"fixed_mean_coverage\": 0.9237411764705883, \"fixed_mean_width\": 0.184277037789809, \"trials_whose_interval_changed\": 98}\n",
+ "stderr_tail": "./src/ppi_core.py:85: RuntimeWarning: Degrees of freedom <= 0 for slice\n  cov = np.cov(y, f_lab, ddof=1)[0, 1]\n./rerun-env-3/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice\n  avg = a.mean(axis, **keepdims_kw)\n./src/ppi_core.py:132: RuntimeWarning: Mean of empty slice\n  est += w * (lam * fuk.mean() + (yk - lam * flk).mean())\n"
+}
+rerun-env-3/.venv/bin/python scripts/run_amendment1.py   207.45s user 5.24s system 89% cpu 3:57.64 total

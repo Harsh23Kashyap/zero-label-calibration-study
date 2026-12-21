@@ -1,0 +1,70 @@
+{
+  "files": {
+    "results/amendment-1-run1.receipt.json.gz": {
+      "decoded_original_sha256": "f1acd8c61f54236542a4c01e58f997104923d4a8463cff249593f30719df0747",
+      "decoded_release_sha256": "cb152f2f230a722ca43d08287c7b06f4d40170e020e0290567f62de5b0b001f3",
+      "original_sha256": "6007526e37f00a7b99fe0a29c27be2c699fe2b4630d1aaf7f46904d6f1c2c8ee",
+      "release_sha256": "b72332c8aaaae5da4f3ccb6111daa7c9ef31bbdcfeeb373fc4c6b9927936c7b2",
+      "status_timing_input_hashes_unchanged": true,
+      "stdout_unchanged": true,
+      "transform": "literal workstation-root replacements only; no lines removed"
+    },
+    "results/amendment-2-rerun1.receipt.json.gz": {
+      "decoded_original_sha256": "7df443fd2f8ba2068d1d2a56fcd565093e98fe59e35e6d267086704830a1230b",
+      "decoded_release_sha256": "f3f66691e4ee160155fdfb4d90d87438fccb7e46af5d2ee1dfde37e7d6aaa868",
+      "original_sha256": "39987ee44a5b4eb7c8e5c2701a614f1ac61f0abdfbca71e61a9aa5e83995519c",
+      "release_sha256": "76fea1ba7bdfd3fee97916d2c978cf4ca496b7ed458d1de0db4ff80b40161da7",
+      "status_timing_input_hashes_unchanged": true,
+      "stdout_unchanged": true,
+      "transform": "literal workstation-root replacements only; no lines removed"
+    },
+    "results/amendment-2-run1.receipt.json.gz": {
+      "decoded_original_sha256": "77c3e59f979631b93426cc59aca023412f9490b2677102086518f02ea3af6459",
+      "decoded_release_sha256": "9fde8a57b0d5d00ed3705629c75ed03b8ed4ead544b74832bce260cd28fe2698",
+      "original_sha256": "4a08abb61d6ccdf08b8a25a393c17a049025d88a0b44506dac389faff8cc8347",
+      "release_sha256": "6cd4df9e9ed2afe716b4559bfff666121eea266602b540bc5a5894b05f1814ce",
+      "status_timing_input_hashes_unchanged": true,
+      "stdout_unchanged": true,
+      "transform": "literal workstation-root replacements only; no lines removed"
+    },
+    "results/extension-run1.receipt.json.gz": {
+      "decoded_original_sha256": "ea09e3c6d6b58510eb724b5913045cfad7b37ebfd083a1ca95533b9ce5dd31f5",
+      "decoded_release_sha256": "dbcb688466abc3c6310bb245d29404f2754e67eb283198d193fb987f5ea57b30",
+      "original_sha256": "70c60293876c6d5f8689ce7e24f08ff40b2d276920ca072d282d457acca25cde",
+      "release_sha256": "13b5bcbeecdcf35acd9aca336acb64c47cbb08ab9d6eedb933a6626d22f2d58a",
+      "status_timing_input_hashes_unchanged": true,
+      "stdout_unchanged": true,
+      "transform": "literal workstation-root replacements only; no lines removed"
+    },
+    "results/rerun-amendment-1-run1.receipt.json.gz": {
+      "decoded_original_sha256": "0f87d59ab7906a4fe2f926fe0e3b9613aedd2ce8d8d25c8d07a3ae977eb37ba8",
+      "decoded_release_sha256": "ed6c8d6a1e4a44381ce7058f10d9b85fbe1a2b4d4276575561c5eb92d2a229ff",
+      "original_sha256": "5552466d0afaf8717878018e08bd5ccd5becb1c9f62f2d5d0cb54f3e91d8df4c",
+      "release_sha256": "442bc60d38e1d055dae3732a8043c78060a42d217765e14fa404cadd331b5882",
+      "status_timing_input_hashes_unchanged": true,
+      "stdout_unchanged": true,
+      "transform": "literal workstation-root replacements only; no lines removed"
+    },
+    "results/rerun-extension-run2.receipt.json.gz": {
+      "decoded_original_sha256": "11797a063c30f196212e21362f502134641dec4c133595e3563c59e747b8fadd",
+      "decoded_release_sha256": "9686e5c631ac2b64cdbe7ac8eedcd6fbcee62559c9056219db707eb3c322c354",
+      "original_sha256": "502fed42ae5ed76553bbb9182b68bc89c32d3f49beef52c3d6b7e9f30c1ef45b",
+      "release_sha256": "db33abca9126833b259e039c03a09ab48eece4b82869a1aa81d86d0a7e3d89ea",
+      "status_timing_input_hashes_unchanged": true,
+      "stdout_unchanged": true,
+      "transform": "literal workstation-root replacements only; no lines removed"
+    },
+    "results/rerun-extension-run3.receipt.json.gz": {
+      "decoded_original_sha256": "022f7cb3b9d4e98553b316c053240b8c45398600b5425d9401105c98b9b820f7",
+      "decoded_release_sha256": "b1b2ab48ef958fc7a3d8eb939fe4ca73d6c522e1b4761a594baef61e62494610",
+      "original_sha256": "7a63dbe46231126ba5507fcc72e9a5ba65a8c36a223cd4a8bf648310115c61e4",
+      "release_sha256": "9b444e1b340d4897b463698e0de2d352b3f23566d8e9fa711b1aff991ac46d2f",
+      "status_timing_input_hashes_unchanged": true,
+      "stdout_unchanged": true,
+      "transform": "literal workstation-root replacements only; no lines removed"
+    }
+  },
+  "notice": "These are redacted publication copies of historical receipts. Hash pairs identify the originals but do not authenticate the original execution seals. The private archive preserves original bytes. No new execution is represented by these copies.",
+  "schema": 1,
+  "scope": "publication-receipt-path-substitutions"
+}

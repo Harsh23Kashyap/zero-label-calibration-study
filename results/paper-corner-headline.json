@@ -1,0 +1,792 @@
+{
+ "source": "results/amendment-3-run1/factor_ladder.json",
+ "targets": 17,
+ "design": {
+  "V1": {
+   "summary": {
+    "first_impl": {
+     "mean_coverage": 0.9596941176470587,
+     "mean_width": 0.07485106620502315,
+     "below_nominal_simultaneous": [
+      "Post-3",
+      "Post-7"
+     ]
+    },
+    "second_impl": {
+     "mean_coverage": 0.9611999999999999,
+     "mean_width": 0.0741839517773653,
+     "below_nominal_simultaneous": [
+      "Post-3",
+      "Post-7"
+     ]
+    }
+   },
+   "per_target": {
+    "LLM-as-retriever": {
+     "first_impl": {
+      "coverage": 0.9766,
+      "covered": 4883,
+      "trials": 5000,
+      "mean_width": 0.07174240676532194,
+      "simultaneous_cp": [
+       0.9695243235779102,
+       0.9824635356025857
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9752,
+      "covered": 4876,
+      "trials": 5000,
+      "mean_width": 0.07088580702625288,
+      "simultaneous_cp": [
+       0.9679443101464924,
+       0.9812477789598273
+      ]
+     }
+    },
+    "Post+auto_ais_reranking": {
+     "first_impl": {
+      "coverage": 0.9656,
+      "covered": 4828,
+      "trials": 5000,
+      "mean_width": 0.08671009184245934,
+      "simultaneous_cp": [
+       0.9572368658524641,
+       0.9727830047062507
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9648,
+      "covered": 4824,
+      "trials": 5000,
+      "mean_width": 0.08561492648668022,
+      "simultaneous_cp": [
+       0.9563528022122041,
+       0.9720693140489378
+      ]
+     }
+    },
+    "Post-1": {
+     "first_impl": {
+      "coverage": 0.959,
+      "covered": 4795,
+      "trials": 5000,
+      "mean_width": 0.07682529711066918,
+      "simultaneous_cp": [
+       0.9499732332621241,
+       0.9668649507283914
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9622,
+      "covered": 4811,
+      "trials": 5000,
+      "mean_width": 0.07617256053248707,
+      "simultaneous_cp": [
+       0.9534867808270725,
+       0.9697425812488073
+      ]
+     }
+    },
+    "Post-2": {
+     "first_impl": {
+      "coverage": 0.972,
+      "covered": 4860,
+      "trials": 5000,
+      "mean_width": 0.07879705830100188,
+      "simultaneous_cp": [
+       0.9643525184321163,
+       0.9784490369348555
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9706,
+      "covered": 4853,
+      "trials": 5000,
+      "mean_width": 0.07840898944586343,
+      "simultaneous_cp": [
+       0.9627888176408324,
+       0.9772168056107503
+      ]
+     }
+    },
+    "Post-3": {
+     "first_impl": {
+      "coverage": 0.8852,
+      "covered": 4426,
+      "trials": 5000,
+      "mean_width": 0.07301182654144163,
+      "simultaneous_cp": [
+       0.8712107268299348,
+       0.8982200792460229
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9036,
+      "covered": 4518,
+      "trials": 5000,
+      "mean_width": 0.07265481542898931,
+      "simultaneous_cp": [
+       0.8905800738990524,
+       0.9156036221627268
+      ]
+     }
+    },
+    "Post-4": {
+     "first_impl": {
+      "coverage": 0.953,
+      "covered": 4765,
+      "trials": 5000,
+      "mean_width": 0.07544002973743279,
+      "simultaneous_cp": [
+       0.9434212144894512,
+       0.9614332847275419
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9574,
+      "covered": 4787,
+      "trials": 5000,
+      "mean_width": 0.07512964996954474,
+      "simultaneous_cp": [
+       0.9482216990299999,
+       0.9654208618598461
+      ]
+     }
+    },
+    "Post-5": {
+     "first_impl": {
+      "coverage": 0.9784,
+      "covered": 4892,
+      "trials": 5000,
+      "mean_width": 0.0673460601257309,
+      "simultaneous_cp": [
+       0.9715644996927759,
+       0.984017823530102
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9748,
+      "covered": 4874,
+      "trials": 5000,
+      "mean_width": 0.06659273522137694,
+      "simultaneous_cp": [
+       0.9674938912596224,
+       0.9808993956266956
+      ]
+     }
+    },
+    "Post-7": {
+     "first_impl": {
+      "coverage": 0.9034,
+      "covered": 4517,
+      "trials": 5000,
+      "mean_width": 0.06659361766720936,
+      "simultaneous_cp": [
+       0.8903688530201873,
+       0.9154153567934146
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9172,
+      "covered": 4586,
+      "trials": 5000,
+      "mean_width": 0.06600654073702487,
+      "simultaneous_cp": [
+       0.9049839286568492,
+       0.9283647188462322
+      ]
+     }
+    },
+    "Post-8": {
+     "first_impl": {
+      "coverage": 0.9758,
+      "covered": 4879,
+      "trials": 5000,
+      "mean_width": 0.07547404151268383,
+      "simultaneous_cp": [
+       0.9686207696387865,
+       0.9817695140604268
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9714,
+      "covered": 4857,
+      "trials": 5000,
+      "mean_width": 0.07505091888318532,
+      "simultaneous_cp": [
+       0.9636818238809765,
+       0.9779214797602847
+      ]
+     }
+    },
+    "RTR+auto_ais_reranking": {
+     "first_impl": {
+      "coverage": 0.9774,
+      "covered": 4887,
+      "trials": 5000,
+      "mean_width": 0.0837561955193002,
+      "simultaneous_cp": [
+       0.9704297994854355,
+       0.983155613862521
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9776,
+      "covered": 4888,
+      "trials": 5000,
+      "mean_width": 0.08263443436385769,
+      "simultaneous_cp": [
+       0.9706564802481829,
+       0.9833283180978574
+      ]
+     }
+    },
+    "RTR-11": {
+     "first_impl": {
+      "coverage": 0.9676,
+      "covered": 4838,
+      "trials": 5000,
+      "mean_width": 0.07077900189318884,
+      "simultaneous_cp": [
+       0.9594519261392462,
+       0.9745622923376619
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9668,
+      "covered": 4834,
+      "trials": 5000,
+      "mean_width": 0.06983540640367189,
+      "simultaneous_cp": [
+       0.9585650377734842,
+       0.9738514483348477
+      ]
+     }
+    },
+    "RTR-12": {
+     "first_impl": {
+      "coverage": 0.9752,
+      "covered": 4876,
+      "trials": 5000,
+      "mean_width": 0.07980604177661058,
+      "simultaneous_cp": [
+       0.9679443101464924,
+       0.9812477789598273
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9708,
+      "covered": 4854,
+      "trials": 5000,
+      "mean_width": 0.07862521225734286,
+      "simultaneous_cp": [
+       0.9630119376102642,
+       0.9773931069219003
+      ]
+     }
+    },
+    "RTR-2": {
+     "first_impl": {
+      "coverage": 0.9586,
+      "covered": 4793,
+      "trials": 5000,
+      "mean_width": 0.060158409214134165,
+      "simultaneous_cp": [
+       0.9495350359215998,
+       0.9665042442721584
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9586,
+      "covered": 4793,
+      "trials": 5000,
+      "mean_width": 0.06007140623334293,
+      "simultaneous_cp": [
+       0.9495350359215998,
+       0.9665042442721584
+      ]
+     }
+    },
+    "RTR-4": {
+     "first_impl": {
+      "coverage": 0.9724,
+      "covered": 4862,
+      "trials": 5000,
+      "mean_width": 0.07672326173917882,
+      "simultaneous_cp": [
+       0.9648001095466711,
+       0.978800276011679
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.971,
+      "covered": 4855,
+      "trials": 5000,
+      "mean_width": 0.07512648241026881,
+      "simultaneous_cp": [
+       0.9632351447246364,
+       0.9775693203080988
+      ]
+     }
+    },
+    "RTR-6": {
+     "first_impl": {
+      "coverage": 0.9686,
+      "covered": 4843,
+      "trials": 5000,
+      "mean_width": 0.07531722029143689,
+      "simultaneous_cp": [
+       0.960562229641841,
+       0.9754491405738849
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9666,
+      "covered": 4833,
+      "trials": 5000,
+      "mean_width": 0.07482046009296969,
+      "simultaneous_cp": [
+       0.9583434983223866,
+       0.9736735532431643
+      ]
+     }
+    },
+    "RTR-8": {
+     "first_impl": {
+      "coverage": 0.963,
+      "covered": 4815,
+      "trials": 5000,
+      "mean_width": 0.07946795749702742,
+      "simultaneous_cp": [
+       0.9543675029505844,
+       0.970459637741549
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9652,
+      "covered": 4826,
+      "trials": 5000,
+      "mean_width": 0.07897986947503799,
+      "simultaneous_cp": [
+       0.9567946986702023,
+       0.9724262957600769
+      ]
+     }
+    },
+    "RTR-9": {
+     "first_impl": {
+      "coverage": 0.963,
+      "covered": 4815,
+      "trials": 5000,
+      "mean_width": 0.07451960795056582,
+      "simultaneous_cp": [
+       0.9543675029505844,
+       0.970459637741549
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9666,
+      "covered": 4833,
+      "trials": 5000,
+      "mean_width": 0.07451696524731333,
+      "simultaneous_cp": [
+       0.9583434983223866,
+       0.9736735532431643
+      ]
+     }
+    }
+   }
+  },
+  "V2": {
+   "summary": {
+    "first_impl": {
+     "mean_coverage": 0.9629882352941176,
+     "mean_width": 0.07581099777324896,
+     "below_nominal_simultaneous": []
+    },
+    "second_impl": {
+     "mean_coverage": 0.9790000000000001,
+     "mean_width": 0.07504008664930893,
+     "below_nominal_simultaneous": []
+    }
+   },
+   "per_target": {
+    "LLM-as-retriever": {
+     "first_impl": {
+      "coverage": 0.9596,
+      "covered": 4798,
+      "trials": 5000,
+      "mean_width": 0.07287202618912701,
+      "simultaneous_cp": [
+       0.9506309315434488,
+       0.9674056055607486
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.977,
+      "covered": 4885,
+      "trials": 5000,
+      "mean_width": 0.07219906045971138,
+      "simultaneous_cp": [
+       0.9699768152621983,
+       0.9828098237776042
+      ]
+     }
+    },
+    "Post+auto_ais_reranking": {
+     "first_impl": {
+      "coverage": 0.9698,
+      "covered": 4849,
+      "trials": 5000,
+      "mean_width": 0.08678088952651056,
+      "simultaneous_cp": [
+       0.9618971923266275,
+       0.976510738253525
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9812,
+      "covered": 4906,
+      "trials": 5000,
+      "mean_width": 0.08574824163754606,
+      "simultaneous_cp": [
+       0.9747603990462715,
+       0.9864130407126757
+      ]
+     }
+    },
+    "Post-1": {
+     "first_impl": {
+      "coverage": 0.965,
+      "covered": 4825,
+      "trials": 5000,
+      "mean_width": 0.07609410570239418,
+      "simultaneous_cp": [
+       0.9565737168791644,
+       0.9722478387180995
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.981,
+      "covered": 4905,
+      "trials": 5000,
+      "mean_width": 0.07551221039185457,
+      "simultaneous_cp": [
+       0.9745311237801233,
+       0.9862429634963145
+      ]
+     }
+    },
+    "Post-2": {
+     "first_impl": {
+      "coverage": 0.9638,
+      "covered": 4819,
+      "trials": 5000,
+      "mean_width": 0.07907450780737979,
+      "simultaneous_cp": [
+       0.9552492168494916,
+       0.9711756954212937
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9806,
+      "covered": 4903,
+      "trials": 5000,
+      "mean_width": 0.07848669107415897,
+      "simultaneous_cp": [
+       0.9740730583947359,
+       0.9859023173813994
+      ]
+     }
+    },
+    "Post-3": {
+     "first_impl": {
+      "coverage": 0.967,
+      "covered": 4835,
+      "trials": 5000,
+      "mean_width": 0.07569511286735026,
+      "simultaneous_cp": [
+       0.9587866496433691,
+       0.9740292704360036
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9826,
+      "covered": 4913,
+      "trials": 5000,
+      "mean_width": 0.07496050670934819,
+      "simultaneous_cp": [
+       0.9763700975190324,
+       0.9875987430947226
+      ]
+     }
+    },
+    "Post-4": {
+     "first_impl": {
+      "coverage": 0.9634,
+      "covered": 4817,
+      "trials": 5000,
+      "mean_width": 0.0774545555234215,
+      "simultaneous_cp": [
+       0.954808233993208,
+       0.9708177933912205
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9776,
+      "covered": 4888,
+      "trials": 5000,
+      "mean_width": 0.07686206560209534,
+      "simultaneous_cp": [
+       0.9706564802481829,
+       0.9833283180978574
+      ]
+     }
+    },
+    "Post-5": {
+     "first_impl": {
+      "coverage": 0.9586,
+      "covered": 4793,
+      "trials": 5000,
+      "mean_width": 0.06784966735597486,
+      "simultaneous_cp": [
+       0.9495350359215998,
+       0.9665042442721584
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.981,
+      "covered": 4905,
+      "trials": 5000,
+      "mean_width": 0.06694507600780382,
+      "simultaneous_cp": [
+       0.9745311237801233,
+       0.9862429634963145
+      ]
+     }
+    },
+    "Post-7": {
+     "first_impl": {
+      "coverage": 0.9554,
+      "covered": 4777,
+      "trials": 5000,
+      "mean_width": 0.06731185799749675,
+      "simultaneous_cp": [
+       0.9460368231189291,
+       0.9636111809580623
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.982,
+      "covered": 4910,
+      "trials": 5000,
+      "mean_width": 0.06654603558429192,
+      "simultaneous_cp": [
+       0.9756791769229304,
+       0.9870916496387774
+      ]
+     }
+    },
+    "Post-8": {
+     "first_impl": {
+      "coverage": 0.9604,
+      "covered": 4802,
+      "trials": 5000,
+      "mean_width": 0.07619866527117254,
+      "simultaneous_cp": [
+       0.9515086295357309,
+       0.9681257067250404
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9798,
+      "covered": 4899,
+      "trials": 5000,
+      "mean_width": 0.07565487383423547,
+      "simultaneous_cp": [
+       0.9731588015352645,
+       0.9852191265612077
+      ]
+     }
+    },
+    "RTR+auto_ais_reranking": {
+     "first_impl": {
+      "coverage": 0.971,
+      "covered": 4855,
+      "trials": 5000,
+      "mean_width": 0.0856651803623533,
+      "simultaneous_cp": [
+       0.9632351447246364,
+       0.9775693203080988
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9762,
+      "covered": 4881,
+      "trials": 5000,
+      "mean_width": 0.08474073540428885,
+      "simultaneous_cp": [
+       0.9690723122599882,
+       0.9821167617359275
+      ]
+     }
+    },
+    "RTR-11": {
+     "first_impl": {
+      "coverage": 0.954,
+      "covered": 4770,
+      "trials": 5000,
+      "mean_width": 0.07102590500734889,
+      "simultaneous_cp": [
+       0.9445102531489804,
+       0.9623415443310208
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.977,
+      "covered": 4885,
+      "trials": 5000,
+      "mean_width": 0.06986356366647771,
+      "simultaneous_cp": [
+       0.9699768152621983,
+       0.9828098237776042
+      ]
+     }
+    },
+    "RTR-12": {
+     "first_impl": {
+      "coverage": 0.9736,
+      "covered": 4868,
+      "trials": 5000,
+      "mean_width": 0.08091225159664352,
+      "simultaneous_cp": [
+       0.9661451845407361,
+       0.9798516696180096
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.98,
+      "covered": 4900,
+      "trials": 5000,
+      "mean_width": 0.0799654954688936,
+      "simultaneous_cp": [
+       0.9733871372420597,
+       0.9853901557353123
+      ]
+     }
+    },
+    "RTR-2": {
+     "first_impl": {
+      "coverage": 0.9596,
+      "covered": 4798,
+      "trials": 5000,
+      "mean_width": 0.060759634673295544,
+      "simultaneous_cp": [
+       0.9506309315434488,
+       0.9674056055607486
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9808,
+      "covered": 4904,
+      "trials": 5000,
+      "mean_width": 0.06029071079496596,
+      "simultaneous_cp": [
+       0.9743020110487985,
+       0.9860727215485313
+      ]
+     }
+    },
+    "RTR-4": {
+     "first_impl": {
+      "coverage": 0.9612,
+      "covered": 4806,
+      "trials": 5000,
+      "mean_width": 0.07702324687674043,
+      "simultaneous_cp": [
+       0.9523872273701983,
+       0.9688449020783085
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9778,
+      "covered": 4889,
+      "trials": 5000,
+      "mean_width": 0.0757619970250068,
+      "simultaneous_cp": [
+       0.9708832889541015,
+       0.9835008929112518
+      ]
+     }
+    },
+    "RTR-6": {
+     "first_impl": {
+      "coverage": 0.9614,
+      "covered": 4807,
+      "trials": 5000,
+      "mean_width": 0.07569783049835481,
+      "simultaneous_cp": [
+       0.9526070205246389,
+       0.9690245562531383
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9772,
+      "covered": 4886,
+      "trials": 5000,
+      "mean_width": 0.07508988571176947,
+      "simultaneous_cp": [
+       0.9702032450251857,
+       0.9829827818772291
+      ]
+     }
+    },
+    "RTR-8": {
+     "first_impl": {
+      "coverage": 0.9626,
+      "covered": 4813,
+      "trials": 5000,
+      "mean_width": 0.08086616158880738,
+      "simultaneous_cp": [
+       0.9539270198261456,
+       0.9701012324147176
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.976,
+      "covered": 4880,
+      "trials": 5000,
+      "mean_width": 0.08011197307262952,
+      "simultaneous_cp": [
+       0.9688464830728033,
+       0.9819431964009264
+      ]
+     }
+    },
+    "RTR-9": {
+     "first_impl": {
+      "coverage": 0.9644,
+      "covered": 4822,
+      "trials": 5000,
+      "mean_width": 0.07750536330086102,
+      "simultaneous_cp": [
+       0.9559111720692386,
+       0.9717120640377973
+      ]
+     },
+     "second_impl": {
+      "coverage": 0.9752,
+      "covered": 4876,
+      "trials": 5000,
+      "mean_width": 0.07694235059317418,
+      "simultaneous_cp": [
+       0.9679443101464924,
+       0.9812477789598273
+      ]
+     }
+    }
+   }
+  }
+ }
+}

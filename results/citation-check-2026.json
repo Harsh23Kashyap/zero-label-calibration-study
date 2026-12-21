@@ -1,0 +1,111 @@
+{
+ "checked": "2026-12-11",
+ "source": "https://export.arxiv.org/api/query (id_list of the 9 2026 arXiv IDs in GAP.md, IDEAS.md and SOURCES.md)",
+ "entries": [
+  {
+   "arxiv": "2609.34156v1",
+   "published": "2026-09-28",
+   "title": "Transfer Calibrated Prediction Powered Inference",
+   "authors": [
+    "Aditya T. Vadlamani",
+    "Jae Ho Chang",
+    "Srinivasan Parthasarathy",
+    "Subhadeep Paul"
+   ]
+  },
+  {
+   "arxiv": "2607.05046v1",
+   "published": "2026-07-06",
+   "title": "CollabEval: Statistically Efficient Collaborative Model Evaluation via Matrix Completion",
+   "authors": [
+    "Adam Fisch",
+    "Daniel Deutsch",
+    "Joshua Maynez",
+    "Alekh Agarwal",
+    "Jonathan Berant",
+    "William Cohen",
+    "Amir Globerson",
+    "Jacob Eisenstein"
+   ]
+  },
+  {
+   "arxiv": "2610.14006v1",
+   "published": "2026-09-28",
+   "title": "Coding LLMs Can Be Harnessed to Learn Interpretable Models from Data",
+   "authors": [
+    "Aditya Kumar",
+    "Cassandra A. Cohen",
+    "William W. Cohen"
+   ]
+  },
+  {
+   "arxiv": "2606.21232v1",
+   "published": "2026-06-19",
+   "title": "Multi-Source Prediction-Powered Inference",
+   "authors": [
+    "Wenhui Li",
+    "Fen Jiang",
+    "Xinyu Zhang"
+   ]
+  },
+  {
+   "arxiv": "2608.20316v2",
+   "published": "2026-08-20",
+   "title": "Pandora's AI Model Routing Box: Efficient Allocation with Costly Value Estimation",
+   "authors": [
+    "Adam Fisch",
+    "Shubhendu Trivedi",
+    "Fantine Huot",
+    "William W. Cohen",
+    "Michael Kaisers",
+    "Mirella Lapata",
+    "Kate Larson",
+    "Jacob Eisenstein"
+   ]
+  },
+  {
+   "arxiv": "2602.00276v3",
+   "published": "2026-01-30",
+   "title": "Localizing and Correcting Errors for LLM-based Planners",
+   "authors": [
+    "Aditya Kumar",
+    "William W. Cohen"
+   ]
+  },
+  {
+   "arxiv": "2605.06484v1",
+   "published": "2026-05-07",
+   "title": "Estimate Level Adjustment For Inference With Proxies Under Random Distribution Shifts",
+   "authors": [
+    "Steven Wilkins-Reeves",
+    "Alexandra N. M. Darmon",
+    "Deeksha Sinha"
+   ]
+  },
+  {
+   "arxiv": "2603.27414v1",
+   "published": "2026-03-28",
+   "title": "Multiple-Prediction-Powered Inference",
+   "authors": [
+    "Charlie Cowen-Breen",
+    "Alekh Agarwal",
+    "Stephen Bates",
+    "William W. Cohen",
+    "Jacob Eisenstein",
+    "Amir Globerson",
+    "Adam Fisch"
+   ]
+  },
+  {
+   "arxiv": "2605.29249v2",
+   "published": "2026-05-28",
+   "title": "Prediction-Powered Inference Across Many Tasks for AI Evaluation & Social Science Research",
+   "authors": [
+    "Nicolas Emmenegger",
+    "Ellery Stahler",
+    "Chara Podimata"
+   ]
+  }
+ ],
+ "all_found": true
+}

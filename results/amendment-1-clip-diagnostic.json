@@ -1,0 +1,18 @@
+{
+ "what": "diagnostic, not a validation record: the validator's n = 50 StratPPI with and without clipping lambda_k to [0, 1], same fresh draws (seed 23)",
+ "ratings_sha256": "fc534f1c812ed11b689550714cf5f1481d2a5f4179e6960882a7aee02e9f6d56",
+ "draws": 10200,
+ "draws_per_target": 600,
+ "coverage": {
+  "unclipped": 0.8986274509803922,
+  "clipped_0_1": 0.923921568627451
+ },
+ "mean_width": {
+  "unclipped": 0.17759520192614328,
+  "clipped_0_1": 0.18385897350201977
+ },
+ "fixed_arm_of_amendment_1": {
+  "coverage": 0.9237411764705883,
+  "mean_width": 0.184277037789809
+ }
+}

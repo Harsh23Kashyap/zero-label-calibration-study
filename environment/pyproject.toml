@@ -1,0 +1,15 @@
+[project]
+name = "study-stratppi-transfer"
+version = "0.1.0"
+description = "Reproduction of BayesPPI/StratPPI AttributedQA intervals and a leave-one-system-out transfer study"
+requires-python = "==3.13.*"
+dependencies = [
+    "numpy",
+    "scipy",
+    "pytest==8.4.2",
+    "ppi-python==0.2.3",
+    "glide-py==0.13.0",
+]
+
+[tool.uv]
+package = false

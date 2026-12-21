@@ -1,0 +1,1902 @@
+{
+ "validator": "validate/validate_amendment5.py",
+ "validator_sha256": "c41e1fe61387a1c67bf3e085364734529b6990c66d168de5cfa9c89cf782a6d1",
+ "run_dir": "results/amendment-5-run1",
+ "ratings_sha256": "fc534f1c812ed11b689550714cf5f1481d2a5f4179e6960882a7aee02e9f6d56",
+ "passed": true,
+ "checks_passed": 13,
+ "checks_total": 13,
+ "checks": [
+  {
+   "name": "ratings.csv sha256 equals the environment/README value",
+   "ok": true,
+   "detail": "fc534f1c812ed11b689550714cf5f1481d2a5f4179e6960882a7aee02e9f6d56"
+  },
+  {
+   "name": "receipt: exit 0 and the input hash is ratings.csv",
+   "ok": true,
+   "detail": "rc=0"
+  },
+  {
+   "name": "seals: protocol and amendment-1 to amendment-5 intact",
+   "ok": true,
+   "detail": "{\"results/freeze.json\": [], \"results/amendment-1-freeze.json\": [], \"results/amendment-2-freeze.json\": [], \"results/amendment-3-freeze.json\": [], \"results/amendment-4-freeze.json\": [], \"results/amendment-5-freeze.json\": []}"
+  },
+  {
+   "name": "19 randomly labeled systems: 3,610 rows and 1,000 labels each",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "P1: 20 runs, every tally, pooled numbers, seed ranges and the decision rule recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "P2: replay equals the sealed per-seed check-then-act values (max abs diff 0), budgets, paired identities, per-target and aggregate numbers, interval, worst targets, GLIDE counts and verdicts recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "P3: 190 runs, truths from the 1,000 labels, every tally, pooled and per-system numbers and the three smallest-n rules recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "P4: transfer widths from the sealed zero-label file, formula n_eq (sealed and this run), predicted over observed, slopes, empirical n_eq, medians and verdicts recomputed exactly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "summary.json equals the detail files; not a smoke run; all four stages done",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "P1 fresh draws: RTR-10 proportional and SRS mean width and coverage within 4.5 sigma (first and paper)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "P2 fresh draws: budget-matched StratPPI at 76 and 126 labels, mean coverage over 17 targets within 4.5 sigma and mean width within 4.5 sigma (first and paper)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "P3 fresh draws: pooled matched-truth coverage at n = 76, 126 and 500 on all 19 systems within 5 sigma (first and paper)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "P4 fresh draws: mean width at n = 78 and 300 on all 17 targets within 4.5 sigma (first and paper)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "corruption": "reorder: swap the n = 78 and n = 100 widths of Post-3 in the P4 curve",
+   "rejected": true,
+   "failed_checks": [
+    "P4: transfer widths from the sealed zero-label file, formula n_eq (sealed and this run), predicted over observed, slopes, empirical n_eq, medians and verdicts recomputed exactly"
+   ]
+  },
+  {
+   "corruption": "reorder: swap the budget-matched blocks of two P2 runs",
+   "rejected": true,
+   "failed_checks": [
+    "P2: replay equals the sealed per-seed check-then-act values (max abs diff 0), budgets, paired identities, per-target and aggregate numbers, interval, worst targets, GLIDE counts and verdicts recomputed exactly"
+   ]
+  },
+  {
+   "corruption": "score change: one P1 run's paper-corner covered count -3 (tally kept consistent)",
+   "rejected": true,
+   "failed_checks": [
+    "P1: 20 runs, every tally, pooled numbers, seed ranges and the decision rule recomputed exactly"
+   ]
+  },
+  {
+   "corruption": "score change: P2 m = 50 paired difference +0.002",
+   "rejected": true,
+   "failed_checks": [
+    "P2: replay equals the sealed per-seed check-then-act values (max abs diff 0), budgets, paired identities, per-target and aggregate numbers, interval, worst targets, GLIDE counts and verdicts recomputed exactly",
+    "summary.json equals the detail files; not a smoke run; all four stages done"
+   ]
+  },
+  {
+   "corruption": "score change: P3 paper n = 126 pooled coverage -0.002",
+   "rejected": true,
+   "failed_checks": [
+    "P3: 190 runs, truths from the 1,000 labels, every tally, pooled and per-system numbers and the three smallest-n rules recomputed exactly"
+   ]
+  },
+  {
+   "corruption": "score change: P4 empirical labels-equivalent median 78.93 to 78.0",
+   "rejected": true,
+   "failed_checks": [
+    "P4: transfer widths from the sealed zero-label file, formula n_eq (sealed and this run), predicted over observed, slopes, empirical n_eq, medians and verdicts recomputed exactly",
+    "summary.json equals the detail files; not a smoke run; all four stages done"
+   ]
+  },
+  {
+   "corruption": "membership change: Post-3 n = 126 removed from the P3 runs",
+   "rejected": true,
+   "failed_checks": [
+    "P3: 190 runs, truths from the 1,000 labels, every tally, pooled and per-system numbers and the three smallest-n rules recomputed exactly"
+   ]
+  },
+  {
+   "corruption": "membership change: Post-3 relabelled RTR-1 in the P2 runs",
+   "rejected": true,
+   "failed_checks": [
+    "validator stopped on the corrupted record: ZeroDivisionError division by zero"
+   ]
+  },
+  {
+   "corruption": "label flip: one human label of Post-3",
+   "rejected": true,
+   "failed_checks": [
+    "P3: 190 runs, truths from the 1,000 labels, every tally, pooled and per-system numbers and the three smallest-n rules recomputed exactly"
+   ]
+  },
+  {
+   "corruption": "score change: one replayed fallback coverage +0.001",
+   "rejected": true,
+   "failed_checks": [
+    "P2: replay equals the sealed per-seed check-then-act values (max abs diff 0), budgets, paired identities, per-target and aggregate numbers, interval, worst targets, GLIDE counts and verdicts recomputed exactly"
+   ]
+  },
+  {
+   "corruption": "count change: P3 GLIDE failures at n = 25 set to 0",
+   "rejected": true,
+   "failed_checks": [
+    "P3: 190 runs, truths from the 1,000 labels, every tally, pooled and per-system numbers and the three smallest-n rules recomputed exactly"
+   ]
+  },
+  {
+   "corruption": "verdict change: P2 m = 100 first implementation",
+   "rejected": true,
+   "failed_checks": [
+    "P2: replay equals the sealed per-seed check-then-act values (max abs diff 0), budgets, paired identities, per-target and aggregate numbers, interval, worst targets, GLIDE counts and verdicts recomputed exactly",
+    "summary.json equals the detail files; not a smoke run; all four stages done"
+   ]
+  },
+  {
+   "corruption": "verdict change: first implementation said to reach nominal at n = 126",
+   "rejected": true,
+   "failed_checks": [
+    "P3: 190 runs, truths from the 1,000 labels, every tally, pooled and per-system numbers and the three smallest-n rules recomputed exactly",
+    "summary.json equals the detail files; not a smoke run; all four stages done"
+   ]
+  },
+  {
+   "corruption": "hash change: ratings.csv bytes altered",
+   "rejected": true,
+   "failed_checks": [
+    "ratings.csv sha256 equals the environment/README value"
+   ]
+  }
+ ],
+ "corruptions_rejected": 14,
+ "corruptions_total": 14,
+ "own_monte_carlo": {
+  "trials": 1000,
+  "p1": {
+   "prop": {
+    "first": {
+     "coverage": 0.972,
+     "mean_width": 0.07981549251862813,
+     "sd_width": 0.0030393993008920256,
+     "finite": 1000,
+     "n": 1000
+    },
+    "paper": {
+     "coverage": 0.972,
+     "mean_width": 0.07832812120677843,
+     "sd_width": 0.0030787756721717386,
+     "finite": 1000,
+     "n": 1000
+    }
+   },
+   "srs": {
+    "first": {
+     "coverage": 0.981,
+     "mean_width": 0.08083344783820245,
+     "sd_width": 0.0037726947211898865,
+     "finite": 1000,
+     "n": 1000
+    },
+    "paper": {
+     "coverage": 0.982,
+     "mean_width": 0.07888566673322497,
+     "sd_width": 0.0036589504152999643,
+     "finite": 1000,
+     "n": 1000
+    }
+   }
+  },
+  "p2": {
+   "76": {
+    "LLM-as-retriever": {
+     "first": {
+      "coverage": 0.942,
+      "mean_width": 0.14305956803422332,
+      "sd_width": 0.020962388168735916,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.928,
+      "mean_width": 0.13853951524002978,
+      "sd_width": 0.020264935886328543,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post+auto_ais_reranking": {
+     "first": {
+      "coverage": 0.94,
+      "mean_width": 0.1739705092437685,
+      "sd_width": 0.019224180033242978,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.93,
+      "mean_width": 0.16764796904474819,
+      "sd_width": 0.018509474110176838,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-1": {
+     "first": {
+      "coverage": 0.944,
+      "mean_width": 0.15328632297428146,
+      "sd_width": 0.020066016138181167,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.93,
+      "mean_width": 0.1497225296982838,
+      "sd_width": 0.019413444609206243,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-2": {
+     "first": {
+      "coverage": 0.949,
+      "mean_width": 0.15693138755030478,
+      "sd_width": 0.019431848725838335,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.936,
+      "mean_width": 0.15349075035271506,
+      "sd_width": 0.018272098446015,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-3": {
+     "first": {
+      "coverage": 0.914,
+      "mean_width": 0.14575510790178162,
+      "sd_width": 0.01875930587283773,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.903,
+      "mean_width": 0.1423597983217287,
+      "sd_width": 0.018488489427112342,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-4": {
+     "first": {
+      "coverage": 0.936,
+      "mean_width": 0.1497559247635037,
+      "sd_width": 0.0195311019927697,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.927,
+      "mean_width": 0.14639733024308177,
+      "sd_width": 0.01926264877349932,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-5": {
+     "first": {
+      "coverage": 0.951,
+      "mean_width": 0.13402628944245926,
+      "sd_width": 0.021721598642998025,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.937,
+      "mean_width": 0.1303958394010998,
+      "sd_width": 0.020350642713354763,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-7": {
+     "first": {
+      "coverage": 0.906,
+      "mean_width": 0.13104003402653727,
+      "sd_width": 0.01830243680096126,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.893,
+      "mean_width": 0.12809744581989366,
+      "sd_width": 0.01786787458253893,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-8": {
+     "first": {
+      "coverage": 0.946,
+      "mean_width": 0.15127424338975232,
+      "sd_width": 0.019088763686788933,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.942,
+      "mean_width": 0.14787689848669727,
+      "sd_width": 0.018575035626439876,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR+auto_ais_reranking": {
+     "first": {
+      "coverage": 0.933,
+      "mean_width": 0.16742306451266856,
+      "sd_width": 0.01973213120601719,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.927,
+      "mean_width": 0.16123381949263102,
+      "sd_width": 0.019099616850931898,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-2": {
+     "first": {
+      "coverage": 0.931,
+      "mean_width": 0.11864174121089494,
+      "sd_width": 0.021870591246396124,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.917,
+      "mean_width": 0.1168953229901257,
+      "sd_width": 0.019672603394387082,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-4": {
+     "first": {
+      "coverage": 0.95,
+      "mean_width": 0.1537508513755886,
+      "sd_width": 0.02040470659097853,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.936,
+      "mean_width": 0.148198524108529,
+      "sd_width": 0.01902532743586077,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-6": {
+     "first": {
+      "coverage": 0.943,
+      "mean_width": 0.15019208307727128,
+      "sd_width": 0.018880197880863484,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.925,
+      "mean_width": 0.14664040454025662,
+      "sd_width": 0.018236002448312343,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-8": {
+     "first": {
+      "coverage": 0.942,
+      "mean_width": 0.15943936998675104,
+      "sd_width": 0.01873174276172849,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.927,
+      "mean_width": 0.15559961875797323,
+      "sd_width": 0.018132409285087973,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-9": {
+     "first": {
+      "coverage": 0.945,
+      "mean_width": 0.1495594729034887,
+      "sd_width": 0.01735930850523125,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.934,
+      "mean_width": 0.14718711763867168,
+      "sd_width": 0.016814810766064982,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-11": {
+     "first": {
+      "coverage": 0.93,
+      "mean_width": 0.14150895855422363,
+      "sd_width": 0.02048635783601923,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.926,
+      "mean_width": 0.13750505886278933,
+      "sd_width": 0.020382139800774912,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-12": {
+     "first": {
+      "coverage": 0.946,
+      "mean_width": 0.15999246476140727,
+      "sd_width": 0.019165218299626818,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.94,
+      "mean_width": 0.15475814913923483,
+      "sd_width": 0.018953398694711347,
+      "finite": 1000,
+      "n": 1000
+     }
+    }
+   },
+   "126": {
+    "LLM-as-retriever": {
+     "first": {
+      "coverage": 0.959,
+      "mean_width": 0.11027098860434573,
+      "sd_width": 0.010490821827038668,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.959,
+      "mean_width": 0.10818365047242078,
+      "sd_width": 0.010060814525793339,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post+auto_ais_reranking": {
+     "first": {
+      "coverage": 0.95,
+      "mean_width": 0.13392159090930045,
+      "sd_width": 0.010426067320341851,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.95,
+      "mean_width": 0.13088262881652887,
+      "sd_width": 0.010163291875755251,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-1": {
+     "first": {
+      "coverage": 0.941,
+      "mean_width": 0.11844897458028279,
+      "sd_width": 0.010321448725010578,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.93,
+      "mean_width": 0.1167708690206063,
+      "sd_width": 0.009992669389451543,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-2": {
+     "first": {
+      "coverage": 0.949,
+      "mean_width": 0.12178664813401607,
+      "sd_width": 0.010207355825452244,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.942,
+      "mean_width": 0.12030171893046616,
+      "sd_width": 0.00985419281454873,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-3": {
+     "first": {
+      "coverage": 0.922,
+      "mean_width": 0.1131372677402899,
+      "sd_width": 0.009757298334560507,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.92,
+      "mean_width": 0.11150143592671316,
+      "sd_width": 0.009621398953542193,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-4": {
+     "first": {
+      "coverage": 0.95,
+      "mean_width": 0.11702135248555466,
+      "sd_width": 0.010232927222754474,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.948,
+      "mean_width": 0.11558234324404024,
+      "sd_width": 0.010092172475768633,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-5": {
+     "first": {
+      "coverage": 0.952,
+      "mean_width": 0.10425912801400145,
+      "sd_width": 0.011536130394533103,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.941,
+      "mean_width": 0.10216745242679863,
+      "sd_width": 0.010909875332269926,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-7": {
+     "first": {
+      "coverage": 0.93,
+      "mean_width": 0.10237644944368195,
+      "sd_width": 0.010340551886769645,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.925,
+      "mean_width": 0.1010238478160856,
+      "sd_width": 0.010142772554687861,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-8": {
+     "first": {
+      "coverage": 0.954,
+      "mean_width": 0.11663416805000054,
+      "sd_width": 0.010696333929668614,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.95,
+      "mean_width": 0.11517031573310488,
+      "sd_width": 0.010486462529434021,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR+auto_ais_reranking": {
+     "first": {
+      "coverage": 0.955,
+      "mean_width": 0.12974191514848452,
+      "sd_width": 0.01031905182855558,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.946,
+      "mean_width": 0.1265288563008819,
+      "sd_width": 0.010197989368998081,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-2": {
+     "first": {
+      "coverage": 0.937,
+      "mean_width": 0.0917224849123097,
+      "sd_width": 0.01087841322034999,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.93,
+      "mean_width": 0.0910592223577115,
+      "sd_width": 0.010575113824952362,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-4": {
+     "first": {
+      "coverage": 0.96,
+      "mean_width": 0.11837602050353106,
+      "sd_width": 0.010256119941272871,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.951,
+      "mean_width": 0.11488042971392207,
+      "sd_width": 0.009648429420450685,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-6": {
+     "first": {
+      "coverage": 0.95,
+      "mean_width": 0.11686229797462128,
+      "sd_width": 0.00999093789655753,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.944,
+      "mean_width": 0.11526960838637042,
+      "sd_width": 0.009491941896786354,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-8": {
+     "first": {
+      "coverage": 0.945,
+      "mean_width": 0.12290582256161778,
+      "sd_width": 0.00996313194841793,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.935,
+      "mean_width": 0.12111512033360572,
+      "sd_width": 0.009724198175699701,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-9": {
+     "first": {
+      "coverage": 0.951,
+      "mean_width": 0.11494452235604269,
+      "sd_width": 0.009431465475172509,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.947,
+      "mean_width": 0.11407687765460972,
+      "sd_width": 0.009136981405940636,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-11": {
+     "first": {
+      "coverage": 0.955,
+      "mean_width": 0.10942932183251983,
+      "sd_width": 0.010533940562662705,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.949,
+      "mean_width": 0.10711694917993603,
+      "sd_width": 0.010274544968888593,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-12": {
+     "first": {
+      "coverage": 0.959,
+      "mean_width": 0.12351265647436085,
+      "sd_width": 0.01007737457993108,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.947,
+      "mean_width": 0.12075226572167864,
+      "sd_width": 0.009635692629977238,
+      "finite": 1000,
+      "n": 1000
+     }
+    }
+   }
+  },
+  "p4": {
+   "78": {
+    "LLM-as-retriever": {
+     "first": {
+      "coverage": 0.951,
+      "mean_width": 0.14151046858351726,
+      "sd_width": 0.019219298309728447,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.942,
+      "mean_width": 0.1372650905169955,
+      "sd_width": 0.018199117288242844,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post+auto_ais_reranking": {
+     "first": {
+      "coverage": 0.94,
+      "mean_width": 0.17163609392981835,
+      "sd_width": 0.016992342884075758,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.935,
+      "mean_width": 0.16586292677196918,
+      "sd_width": 0.016665599986722568,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-1": {
+     "first": {
+      "coverage": 0.942,
+      "mean_width": 0.1519756643127553,
+      "sd_width": 0.01899366221199976,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.931,
+      "mean_width": 0.14808686988428518,
+      "sd_width": 0.01809379720584019,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-2": {
+     "first": {
+      "coverage": 0.934,
+      "mean_width": 0.15486905609813123,
+      "sd_width": 0.018914620420487884,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.919,
+      "mean_width": 0.15139743355778215,
+      "sd_width": 0.018109771411844226,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-3": {
+     "first": {
+      "coverage": 0.913,
+      "mean_width": 0.1444121766441693,
+      "sd_width": 0.018455155725605858,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.898,
+      "mean_width": 0.14142081666141798,
+      "sd_width": 0.018068792170069906,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-4": {
+     "first": {
+      "coverage": 0.937,
+      "mean_width": 0.14865029333140065,
+      "sd_width": 0.01911429330739733,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.919,
+      "mean_width": 0.14565282204496416,
+      "sd_width": 0.018751383349638547,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-5": {
+     "first": {
+      "coverage": 0.948,
+      "mean_width": 0.13193389871497044,
+      "sd_width": 0.019976973901932035,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.94,
+      "mean_width": 0.128419795137011,
+      "sd_width": 0.019248157408285567,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-7": {
+     "first": {
+      "coverage": 0.922,
+      "mean_width": 0.13087446525939528,
+      "sd_width": 0.019330848559741123,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.914,
+      "mean_width": 0.12774429868927112,
+      "sd_width": 0.01856001356146251,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-8": {
+     "first": {
+      "coverage": 0.946,
+      "mean_width": 0.14892197979515032,
+      "sd_width": 0.018602832021953578,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.945,
+      "mean_width": 0.14588807118934835,
+      "sd_width": 0.01818910841953018,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR+auto_ais_reranking": {
+     "first": {
+      "coverage": 0.951,
+      "mean_width": 0.16555961466828206,
+      "sd_width": 0.019141706816695712,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.935,
+      "mean_width": 0.15954174386700248,
+      "sd_width": 0.019092376355599548,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-2": {
+     "first": {
+      "coverage": 0.932,
+      "mean_width": 0.11715198604656368,
+      "sd_width": 0.019137339094230384,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.919,
+      "mean_width": 0.11530372113444556,
+      "sd_width": 0.018549641187587475,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-4": {
+     "first": {
+      "coverage": 0.943,
+      "mean_width": 0.15175856727534248,
+      "sd_width": 0.018990652891856006,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.912,
+      "mean_width": 0.1464282133260785,
+      "sd_width": 0.017928128649416664,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-6": {
+     "first": {
+      "coverage": 0.946,
+      "mean_width": 0.14802085337038737,
+      "sd_width": 0.019554321416446793,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.942,
+      "mean_width": 0.144558028892832,
+      "sd_width": 0.018801505645736957,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-8": {
+     "first": {
+      "coverage": 0.944,
+      "mean_width": 0.1558361145134931,
+      "sd_width": 0.01830670914377596,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.93,
+      "mean_width": 0.15237444066388828,
+      "sd_width": 0.01774384811822487,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-9": {
+     "first": {
+      "coverage": 0.943,
+      "mean_width": 0.14719571773424434,
+      "sd_width": 0.017404966156256228,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.936,
+      "mean_width": 0.14496114299269544,
+      "sd_width": 0.016891332674849005,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-11": {
+     "first": {
+      "coverage": 0.929,
+      "mean_width": 0.13884845211750502,
+      "sd_width": 0.01982609779457468,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.907,
+      "mean_width": 0.13485849617778106,
+      "sd_width": 0.01943763700650237,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-12": {
+     "first": {
+      "coverage": 0.923,
+      "mean_width": 0.1566163475403101,
+      "sd_width": 0.01685419129959641,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.915,
+      "mean_width": 0.15173749825150634,
+      "sd_width": 0.016360687149317557,
+      "finite": 1000,
+      "n": 1000
+     }
+    }
+   },
+   "300": {
+    "LLM-as-retriever": {
+     "first": {
+      "coverage": 0.981,
+      "mean_width": 0.07173626359394954,
+      "sd_width": 0.0037637142797850207,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.983,
+      "mean_width": 0.0708701333237663,
+      "sd_width": 0.0035366447988155634,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post+auto_ais_reranking": {
+     "first": {
+      "coverage": 0.963,
+      "mean_width": 0.08666771683772206,
+      "sd_width": 0.0034638041613378762,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.967,
+      "mean_width": 0.08556851778013336,
+      "sd_width": 0.0033624979901294215,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-1": {
+     "first": {
+      "coverage": 0.953,
+      "mean_width": 0.07682318578839181,
+      "sd_width": 0.003763917672375339,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.958,
+      "mean_width": 0.07615259150070204,
+      "sd_width": 0.0035677421456930796,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-2": {
+     "first": {
+      "coverage": 0.97,
+      "mean_width": 0.07881196581479581,
+      "sd_width": 0.003718944254954585,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.973,
+      "mean_width": 0.07843539178473026,
+      "sd_width": 0.003508556389876448,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-3": {
+     "first": {
+      "coverage": 0.89,
+      "mean_width": 0.07293777933529116,
+      "sd_width": 0.0036202786500224246,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.911,
+      "mean_width": 0.07259743719799112,
+      "sd_width": 0.0034738119692911693,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-4": {
+     "first": {
+      "coverage": 0.938,
+      "mean_width": 0.07551272785312903,
+      "sd_width": 0.003684052793430951,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.94,
+      "mean_width": 0.07516670979989665,
+      "sd_width": 0.0035791459341905684,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-5": {
+     "first": {
+      "coverage": 0.975,
+      "mean_width": 0.06739576847941418,
+      "sd_width": 0.0038902222532783536,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.978,
+      "mean_width": 0.06668287777741241,
+      "sd_width": 0.003635711693670071,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-7": {
+     "first": {
+      "coverage": 0.909,
+      "mean_width": 0.06662815164098475,
+      "sd_width": 0.003771696751682665,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.93,
+      "mean_width": 0.06602131405364692,
+      "sd_width": 0.0035254331789585204,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "Post-8": {
+     "first": {
+      "coverage": 0.976,
+      "mean_width": 0.07543975226676944,
+      "sd_width": 0.0037254995884431884,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.978,
+      "mean_width": 0.07499980908284384,
+      "sd_width": 0.0035644727030405454,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR+auto_ais_reranking": {
+     "first": {
+      "coverage": 0.975,
+      "mean_width": 0.08367658726311773,
+      "sd_width": 0.003686003717534045,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.978,
+      "mean_width": 0.08257250216323186,
+      "sd_width": 0.003590628847337677,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-2": {
+     "first": {
+      "coverage": 0.956,
+      "mean_width": 0.06030649090370275,
+      "sd_width": 0.004087224887153988,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.957,
+      "mean_width": 0.060214545869283355,
+      "sd_width": 0.003824142830770353,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-4": {
+     "first": {
+      "coverage": 0.975,
+      "mean_width": 0.07664430724453362,
+      "sd_width": 0.0036113672637667535,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.969,
+      "mean_width": 0.07504373568559673,
+      "sd_width": 0.0033450683395504052,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-6": {
+     "first": {
+      "coverage": 0.962,
+      "mean_width": 0.075263540343132,
+      "sd_width": 0.0037381455661779756,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.955,
+      "mean_width": 0.07476529940578558,
+      "sd_width": 0.0035845660292307575,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-8": {
+     "first": {
+      "coverage": 0.969,
+      "mean_width": 0.07953994034472961,
+      "sd_width": 0.003473567865231979,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.97,
+      "mean_width": 0.07905778287991773,
+      "sd_width": 0.003295262119505218,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-9": {
+     "first": {
+      "coverage": 0.956,
+      "mean_width": 0.07447607002829025,
+      "sd_width": 0.0034496102758800784,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.967,
+      "mean_width": 0.07446623313051444,
+      "sd_width": 0.0033236033209650367,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-11": {
+     "first": {
+      "coverage": 0.972,
+      "mean_width": 0.07078677559515091,
+      "sd_width": 0.003890124550666678,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.974,
+      "mean_width": 0.06984115102646969,
+      "sd_width": 0.00366232346053687,
+      "finite": 1000,
+      "n": 1000
+     }
+    },
+    "RTR-12": {
+     "first": {
+      "coverage": 0.978,
+      "mean_width": 0.07992085872742144,
+      "sd_width": 0.0036371043026897838,
+      "finite": 1000,
+      "n": 1000
+     },
+     "paper": {
+      "coverage": 0.974,
+      "mean_width": 0.07871058191939706,
+      "sd_width": 0.0034455723564971934,
+      "finite": 1000,
+      "n": 1000
+     }
+    }
+   }
+  },
+  "p3": {
+   "76": {
+    "LLM-as-retriever": {
+     "first": {
+      "c": 941,
+      "n": 1000
+     },
+     "paper": {
+      "c": 930,
+      "n": 1000
+     }
+    },
+    "Post+auto_ais_reranking": {
+     "first": {
+      "c": 940,
+      "n": 1000
+     },
+     "paper": {
+      "c": 931,
+      "n": 1000
+     }
+    },
+    "Post-1": {
+     "first": {
+      "c": 939,
+      "n": 1000
+     },
+     "paper": {
+      "c": 918,
+      "n": 1000
+     }
+    },
+    "Post-2": {
+     "first": {
+      "c": 945,
+      "n": 1000
+     },
+     "paper": {
+      "c": 937,
+      "n": 1000
+     }
+    },
+    "Post-3": {
+     "first": {
+      "c": 960,
+      "n": 1000
+     },
+     "paper": {
+      "c": 942,
+      "n": 1000
+     }
+    },
+    "Post-4": {
+     "first": {
+      "c": 943,
+      "n": 1000
+     },
+     "paper": {
+      "c": 930,
+      "n": 1000
+     }
+    },
+    "Post-5": {
+     "first": {
+      "c": 942,
+      "n": 1000
+     },
+     "paper": {
+      "c": 936,
+      "n": 1000
+     }
+    },
+    "Post-7": {
+     "first": {
+      "c": 938,
+      "n": 1000
+     },
+     "paper": {
+      "c": 922,
+      "n": 1000
+     }
+    },
+    "Post-8": {
+     "first": {
+      "c": 929,
+      "n": 1000
+     },
+     "paper": {
+      "c": 925,
+      "n": 1000
+     }
+    },
+    "RTR+auto_ais_reranking": {
+     "first": {
+      "c": 935,
+      "n": 1000
+     },
+     "paper": {
+      "c": 927,
+      "n": 1000
+     }
+    },
+    "RTR-2": {
+     "first": {
+      "c": 921,
+      "n": 1000
+     },
+     "paper": {
+      "c": 923,
+      "n": 1000
+     }
+    },
+    "RTR-4": {
+     "first": {
+      "c": 940,
+      "n": 1000
+     },
+     "paper": {
+      "c": 941,
+      "n": 1000
+     }
+    },
+    "RTR-6": {
+     "first": {
+      "c": 944,
+      "n": 1000
+     },
+     "paper": {
+      "c": 943,
+      "n": 1000
+     }
+    },
+    "RTR-8": {
+     "first": {
+      "c": 962,
+      "n": 1000
+     },
+     "paper": {
+      "c": 951,
+      "n": 1000
+     }
+    },
+    "RTR-9": {
+     "first": {
+      "c": 937,
+      "n": 1000
+     },
+     "paper": {
+      "c": 931,
+      "n": 1000
+     }
+    },
+    "RTR-11": {
+     "first": {
+      "c": 932,
+      "n": 1000
+     },
+     "paper": {
+      "c": 909,
+      "n": 1000
+     }
+    },
+    "RTR-12": {
+     "first": {
+      "c": 945,
+      "n": 1000
+     },
+     "paper": {
+      "c": 930,
+      "n": 1000
+     }
+    },
+    "RTR-10": {
+     "first": {
+      "c": 949,
+      "n": 1000
+     },
+     "paper": {
+      "c": 930,
+      "n": 1000
+     }
+    },
+    "Post-6": {
+     "first": {
+      "c": 947,
+      "n": 1000
+     },
+     "paper": {
+      "c": 939,
+      "n": 1000
+     }
+    }
+   },
+   "126": {
+    "LLM-as-retriever": {
+     "first": {
+      "c": 949,
+      "n": 1000
+     },
+     "paper": {
+      "c": 951,
+      "n": 1000
+     }
+    },
+    "Post+auto_ais_reranking": {
+     "first": {
+      "c": 949,
+      "n": 1000
+     },
+     "paper": {
+      "c": 938,
+      "n": 1000
+     }
+    },
+    "Post-1": {
+     "first": {
+      "c": 958,
+      "n": 1000
+     },
+     "paper": {
+      "c": 954,
+      "n": 1000
+     }
+    },
+    "Post-2": {
+     "first": {
+      "c": 959,
+      "n": 1000
+     },
+     "paper": {
+      "c": 950,
+      "n": 1000
+     }
+    },
+    "Post-3": {
+     "first": {
+      "c": 949,
+      "n": 1000
+     },
+     "paper": {
+      "c": 949,
+      "n": 1000
+     }
+    },
+    "Post-4": {
+     "first": {
+      "c": 952,
+      "n": 1000
+     },
+     "paper": {
+      "c": 955,
+      "n": 1000
+     }
+    },
+    "Post-5": {
+     "first": {
+      "c": 942,
+      "n": 1000
+     },
+     "paper": {
+      "c": 952,
+      "n": 1000
+     }
+    },
+    "Post-7": {
+     "first": {
+      "c": 930,
+      "n": 1000
+     },
+     "paper": {
+      "c": 940,
+      "n": 1000
+     }
+    },
+    "Post-8": {
+     "first": {
+      "c": 951,
+      "n": 1000
+     },
+     "paper": {
+      "c": 941,
+      "n": 1000
+     }
+    },
+    "RTR+auto_ais_reranking": {
+     "first": {
+      "c": 955,
+      "n": 1000
+     },
+     "paper": {
+      "c": 949,
+      "n": 1000
+     }
+    },
+    "RTR-2": {
+     "first": {
+      "c": 951,
+      "n": 1000
+     },
+     "paper": {
+      "c": 955,
+      "n": 1000
+     }
+    },
+    "RTR-4": {
+     "first": {
+      "c": 960,
+      "n": 1000
+     },
+     "paper": {
+      "c": 952,
+      "n": 1000
+     }
+    },
+    "RTR-6": {
+     "first": {
+      "c": 942,
+      "n": 1000
+     },
+     "paper": {
+      "c": 950,
+      "n": 1000
+     }
+    },
+    "RTR-8": {
+     "first": {
+      "c": 955,
+      "n": 1000
+     },
+     "paper": {
+      "c": 954,
+      "n": 1000
+     }
+    },
+    "RTR-9": {
+     "first": {
+      "c": 949,
+      "n": 1000
+     },
+     "paper": {
+      "c": 956,
+      "n": 1000
+     }
+    },
+    "RTR-11": {
+     "first": {
+      "c": 945,
+      "n": 1000
+     },
+     "paper": {
+      "c": 943,
+      "n": 1000
+     }
+    },
+    "RTR-12": {
+     "first": {
+      "c": 955,
+      "n": 1000
+     },
+     "paper": {
+      "c": 951,
+      "n": 1000
+     }
+    },
+    "RTR-10": {
+     "first": {
+      "c": 962,
+      "n": 1000
+     },
+     "paper": {
+      "c": 957,
+      "n": 1000
+     }
+    },
+    "Post-6": {
+     "first": {
+      "c": 959,
+      "n": 1000
+     },
+     "paper": {
+      "c": 955,
+      "n": 1000
+     }
+    }
+   },
+   "500": {
+    "LLM-as-retriever": {
+     "first": {
+      "c": 930,
+      "n": 1000
+     },
+     "paper": {
+      "c": 994,
+      "n": 1000
+     }
+    },
+    "Post+auto_ais_reranking": {
+     "first": {
+      "c": 967,
+      "n": 1000
+     },
+     "paper": {
+      "c": 994,
+      "n": 1000
+     }
+    },
+    "Post-1": {
+     "first": {
+      "c": 946,
+      "n": 1000
+     },
+     "paper": {
+      "c": 996,
+      "n": 1000
+     }
+    },
+    "Post-2": {
+     "first": {
+      "c": 948,
+      "n": 1000
+     },
+     "paper": {
+      "c": 994,
+      "n": 1000
+     }
+    },
+    "Post-3": {
+     "first": {
+      "c": 930,
+      "n": 1000
+     },
+     "paper": {
+      "c": 990,
+      "n": 1000
+     }
+    },
+    "Post-4": {
+     "first": {
+      "c": 951,
+      "n": 1000
+     },
+     "paper": {
+      "c": 993,
+      "n": 1000
+     }
+    },
+    "Post-5": {
+     "first": {
+      "c": 905,
+      "n": 1000
+     },
+     "paper": {
+      "c": 998,
+      "n": 1000
+     }
+    },
+    "Post-7": {
+     "first": {
+      "c": 905,
+      "n": 1000
+     },
+     "paper": {
+      "c": 996,
+      "n": 1000
+     }
+    },
+    "Post-8": {
+     "first": {
+      "c": 919,
+      "n": 1000
+     },
+     "paper": {
+      "c": 992,
+      "n": 1000
+     }
+    },
+    "RTR+auto_ais_reranking": {
+     "first": {
+      "c": 978,
+      "n": 1000
+     },
+     "paper": {
+      "c": 995,
+      "n": 1000
+     }
+    },
+    "RTR-2": {
+     "first": {
+      "c": 891,
+      "n": 1000
+     },
+     "paper": {
+      "c": 997,
+      "n": 1000
+     }
+    },
+    "RTR-4": {
+     "first": {
+      "c": 938,
+      "n": 1000
+     },
+     "paper": {
+      "c": 993,
+      "n": 1000
+     }
+    },
+    "RTR-6": {
+     "first": {
+      "c": 938,
+      "n": 1000
+     },
+     "paper": {
+      "c": 991,
+      "n": 1000
+     }
+    },
+    "RTR-8": {
+     "first": {
+      "c": 950,
+      "n": 1000
+     },
+     "paper": {
+      "c": 996,
+      "n": 1000
+     }
+    },
+    "RTR-9": {
+     "first": {
+      "c": 954,
+      "n": 1000
+     },
+     "paper": {
+      "c": 990,
+      "n": 1000
+     }
+    },
+    "RTR-11": {
+     "first": {
+      "c": 930,
+      "n": 1000
+     },
+     "paper": {
+      "c": 996,
+      "n": 1000
+     }
+    },
+    "RTR-12": {
+     "first": {
+      "c": 953,
+      "n": 1000
+     },
+     "paper": {
+      "c": 997,
+      "n": 1000
+     }
+    },
+    "RTR-10": {
+     "first": {
+      "c": 963,
+      "n": 1000
+     },
+     "paper": {
+      "c": 993,
+      "n": 1000
+     }
+    },
+    "Post-6": {
+     "first": {
+      "c": 941,
+      "n": 1000
+     },
+     "paper": {
+      "c": 993,
+      "n": 1000
+     }
+    }
+   }
+  }
+ },
+ "tolerances": {
+  "exact": "relative 1e-9 (Clopper-Pearson 1e-7, replay 1e-12)",
+  "fresh": "coverage 4.5 sigma (P3 5 sigma) of the combined binomial error at the run's rate; width 4.5 sigma of the combined Monte Carlo error, from this validator's own per-draw width SD (version 2; version 1 used fixed 0.0008, 1% and 1.5% bounds)"
+ },
+ "independence_note": "Own StratPPI (validate_amendment3.strat_ppi, the first and paper conventions), own loader, own generator stream (seed 515) for every fresh draw, own Clopper-Pearson, slope, interpolation and decision rules written from AMENDMENT-4.md. Not independent: the conventions, grids and pooling rules (finite-interval weighted mean width, normal interval from within-target variances with ddof 1) come from AMENDMENT-4.md and the output field names. The sealed check-then-act permutations are not re-drawn: the replay is checked against the sealed per-seed values, and the GLIDE intervals themselves are checked only through their tallies."
+}

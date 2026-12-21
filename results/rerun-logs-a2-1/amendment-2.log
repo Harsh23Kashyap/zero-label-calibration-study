@@ -1,0 +1,23 @@
+{
+ "ran": true,
+ "run": "amendment-2-rerun1",
+ "amendment": "AMENDMENT-2.md",
+ "command": "./rerun-env-a2-1/.venv/bin/python ./scripts/run_amendment2.py ../../cache/datasets/attributed-qa/ratings.csv amendment-2-rerun1",
+ "started": "2026-12-09T20:35:55Z",
+ "finished": "2026-12-09T21:31:47Z",
+ "exit_code": 0,
+ "seconds": 3351.52,
+ "failure_kept": false,
+ "outputs": [
+  "results/amendment-2-rerun1/summary.json",
+  "results/amendment-2-rerun1/exactness.json",
+  "results/amendment-2-rerun1/family_blocked.json",
+  "results/amendment-2-rerun1/question_split.json",
+  "results/amendment-2-rerun1/stratppi_audit.json",
+  "results/amendment-2-rerun1/cluster_bootstrap.json",
+  "results/amendment-2-rerun1/progress.jsonl"
+ ],
+ "receipts": 1,
+ "receipt": "results/amendment-2-rerun1.receipt.json.gz",
+ "stdout_tail": "audit verdict: design_mismatch; Post-3 V1 indep 0.9054, V2 indep 0.9802\nfamily-blocked: covered 16/17, mean width 0.1351, RMS ratio 0.713\ncluster bootstrap primary: count17 {'lo': 16.0, 'hi': 16.0}, ratio17 {'lo': 0.6875643238463262, 'hi': 0.7864941912649126}\n"
+}

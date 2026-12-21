@@ -1,0 +1,64 @@
+{
+ "exactness": {
+  "k10_max_abs_diff": 3.3306690738754696e-16,
+  "labels_equivalent_max_abs_diff": 3.353761712787673e-12,
+  "passed": true
+ },
+ "cluster_bootstrap": {
+  "B": 10000,
+  "resampling": "the AMENDMENT-2 question-level resamples (seeds [b, 2026, 12, 4]); bins rebuilt",
+  "k10_primary": {
+   "count17_percentile95": {
+    "lo": 16.0,
+    "hi": 16.0
+   },
+   "count15_percentile95": {
+    "lo": 15.0,
+    "hi": 15.0
+   },
+   "ratio17_percentile95": {
+    "lo": 0.7190650374436369,
+    "hi": 0.8235152197992643
+   },
+   "ratio15_percentile95": {
+    "lo": 0.6538224123104021,
+    "hi": 0.9038425530955657
+   },
+   "share_ratio17_lt1": 1.0,
+   "width17_percentile95": {
+    "lo": 0.13396025609608314,
+    "hi": 0.1778062612599147
+   },
+   "sealed_point": {
+    "count17": 16
+   }
+  },
+  "labels_equivalent": {
+   "control_width": "held at the sealed n = 300 Monte Carlo mean width per target",
+   "median_point": 77.97309162327285,
+   "mean_point": 95.74351261937241,
+   "median_percentile95": {
+    "lo": 54.7498473950248,
+    "hi": 99.70370165432769
+   },
+   "mean_percentile95": {
+    "lo": 64.58507643834147,
+    "hi": 119.44036730433734
+   }
+  }
+ },
+ "check_then_act_monte_carlo": {
+  "50": {
+   "mean_coverage": 0.9742705882352941,
+   "monte_carlo_lo": 0.9733720809454822,
+   "monte_carlo_hi": 0.975169095525106,
+   "note": "trial randomness only, for these 17 systems and their labeled rows; not an interval over systems or questions"
+  },
+  "100": {
+   "mean_coverage": 0.9888588235294118,
+   "monte_carlo_lo": 0.9881668942384942,
+   "monte_carlo_hi": 0.9895507528203293,
+   "note": "trial randomness only, for these 17 systems and their labeled rows; not an interval over systems or questions"
+  }
+ }
+}

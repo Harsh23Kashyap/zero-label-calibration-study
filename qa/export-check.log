@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/stratppi-audit-post-auto-ais-reranking.json" website/dist/data.json
+exit 0
+export check PASS Post+auto_ais_reranking strat primary_all_sources_K5
+

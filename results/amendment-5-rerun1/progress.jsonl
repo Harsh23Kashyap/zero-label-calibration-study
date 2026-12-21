@@ -1,0 +1,5 @@
+{"stage": "p1_done", "jobs": 20, "elapsed_s": 11.9}
+{"stage": "p2_done", "jobs": 170, "elapsed_s": 99.3}
+{"stage": "p3_done", "jobs": 190, "elapsed_s": 160.6}
+{"stage": "p4_done", "jobs": 153, "elapsed_s": 181.4}
+{"stage": "done", "elapsed_s": 181.5}

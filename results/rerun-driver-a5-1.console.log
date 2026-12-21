@@ -1,0 +1,46 @@
+[
+ {
+  "step": "uv sync",
+  "cmd": [
+   "uv",
+   "sync",
+   "--frozen",
+   "--no-cache",
+   "-p",
+   "3.13"
+  ],
+  "cwd": "./rerun-env-a5-1",
+  "log": "results/rerun-logs-a5-1/uv-sync.log",
+  "exit_code": 0,
+  "seconds": 49.3
+ },
+ {
+  "step": "tests",
+  "cmd": [
+   "./rerun-env-a5-1/.venv/bin/python",
+   "-m",
+   "pytest",
+   "-q",
+   "-p",
+   "no:cacheprovider",
+   "./tests"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-a5-1/tests.log",
+  "exit_code": 0,
+  "seconds": 91.7
+ },
+ {
+  "step": "amendment-5",
+  "cmd": [
+   "./rerun-env-a5-1/.venv/bin/python",
+   "./scripts/run_amendment5.py",
+   "../../cache/datasets/attributed-qa/ratings.csv",
+   "amendment-5-rerun1"
+  ],
+  "cwd": ".",
+  "log": "results/rerun-logs-a5-1/amendment-5.log",
+  "exit_code": 0,
+  "seconds": 183.3
+ }
+]

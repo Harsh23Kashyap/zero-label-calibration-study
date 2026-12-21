@@ -1,0 +1,235 @@
+{
+  "base": "/",
+  "readySelector": "#main[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": [
+    "stratppi-zero-label-prefs"
+  ],
+  "steps": [
+    {
+      "name": "choose the judge-reranked system",
+      "actions": [
+        {
+          "select": [
+            "#system",
+            "Post+auto_ais_reranking"
+          ]
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#result",
+            "Post\\+auto_ais_reranking"
+          ]
+        },
+        {
+          "text": [
+            "#evidence",
+            "Missed"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "switch to the single-number correction",
+      "actions": [
+        {
+          "click": "[data-group=method] [data-value=unstrat]"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#evidence",
+            "single-number correction"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "switch the source rule",
+      "actions": [
+        {
+          "select": [
+            "#rule",
+            "no_judge_reranked_sources_K5"
+          ]
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#evidence",
+            "without the two judge-reranked systems"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "choose the family-blocked pool",
+      "actions": [
+        {
+          "select": [
+            "#rule",
+            "family_blocked"
+          ]
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#evidence",
+            "family-blocked"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "choose a covered system",
+      "actions": [
+        {
+          "click": "[data-group=method] [data-value=strat]"
+        },
+        {
+          "select": [
+            "#rule",
+            "primary_all_sources_K5"
+          ]
+        },
+        {
+          "select": [
+            "#system",
+            "Post-1"
+          ]
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#evidence",
+            "Covered"
+          ]
+        },
+        {
+          "text": [
+            "#evidence",
+            "Nested audit, reference, 83 labels"
+          ]
+        },
+        {
+          "text": [
+            "#evidence",
+            "StratPPI at 76 labels"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "switch the audit chart to the first implementation",
+      "actions": [
+        {
+          "click": "[data-group=impl] [data-value=prod]"
+        }
+      ],
+      "expect": [
+        {
+          "visible": "#auditchart"
+        }
+      ]
+    },
+    {
+      "name": "switch the nested audit chart to 300 labels",
+      "actions": [
+        {
+          "click": "[data-group=nested] [data-value=n300]"
+        }
+      ],
+      "expect": [
+        {
+          "visible": "#nestedchart"
+        },
+        {
+          "text": [
+            "[data-group=nested] [aria-pressed=true]",
+            "300 labels"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "switch the budget chart to the 100-label check",
+      "actions": [
+        {
+          "click": "[data-group=budget] [data-value=\"100\"]"
+        }
+      ],
+      "expect": [
+        {
+          "visible": "#budgetchart"
+        },
+        {
+          "text": [
+            "[data-group=budget] [aria-pressed=true]",
+            "126 labels"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "see the coverage sweep",
+      "actions": [],
+      "expect": [
+        {
+          "visible": "#sweepchart"
+        }
+      ]
+    },
+    {
+      "name": "open a second methods disclosure",
+      "actions": [
+        {
+          "click": "#methods details:nth-of-type(2) summary"
+        }
+      ],
+      "expect": [
+        {
+          "visible": "#methods details:nth-of-type(2)[open] p"
+        }
+      ]
+    }
+  ],
+  "motion": {
+    "reducedExpect": [
+      {
+        "hidden": "#play"
+      }
+    ],
+    "play": "#play",
+    "pausedExpect": [
+      {
+        "text": [
+          "#playstate",
+          "paused"
+        ]
+      }
+    ]
+  },
+  "colorSchemes": [
+    "dark"
+  ],
+  "export": {
+    "before": [
+      {
+        "select": [
+          "#system",
+          "Post+auto_ais_reranking"
+        ]
+      }
+    ],
+    "trigger": "#export",
+    "checker": "python3 website/tools/check_export.py {file} website/dist/data.json"
+  },
+  "minTabStops": 8
+}

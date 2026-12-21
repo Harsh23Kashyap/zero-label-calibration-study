@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en" data-type="product">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>StratPPI study: zero-label error bars for judge-rated QA</title>
+  <meta name="description" content="An independent reproduction and extension of stratified prediction-powered inference on the released AttributedQA ratings, with a held-out system checker.">
+  <meta name="page-type" content="product">
+  <meta name="site-kind" content="tech">
+  <meta name="theme-color" content="#fcfaf8">
+  <meta property="og:title" content="StratPPI study: zero-label error bars for judge-rated QA">
+  <meta property="og:description" content="Does a judge correction learned on other QA systems give a valid interval for a new one with no labels from it?">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('m-enter')</script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav__row">
+      <a class="skip skip-link" href="#main">Skip to content</a>
+      <a class="nav__name" href="#top">StratPPI study</a>
+      <nav aria-label="Sections">
+        <ul class="nav__links">
+          <li><a href="#paper">Paper</a></li>
+          <li><a href="#study">Extension</a></li>
+          <li><a href="#check">Check</a></li>
+          <li><a href="#budget">Budget</a></li>
+          <li><a href="#control">Audit</a></li>
+          <li><a href="#methods">Methods</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary nav__cta" href="#application">Compare held-out systems</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="section loading" id="loading" aria-label="Loading state">
+      <div class="wrap">
+        <p id="status" class="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+        <div id="error" class="error" hidden>
+          <p class="error__title">The saved results could not be loaded</p>
+          <p>This page reads data.json from its own folder. Check the connection, then try again.</p>
+          <button id="retry" class="btn btn--secondary" type="button">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+            Retry
+          </button>
+        </div>
+      </div>
+    </section>
+
+      <section class="hero section" id="top" data-enter aria-labelledby="hero-h">
+        <div class="wrap">
+          <div class="hero-text hero__grid">
+            <div class="hero__copy">
+              <p class="notice">An independent reproduction and extension of StratPPI (Fisch et al., NeurIPS 2024) on the released AttributedQA ratings.</p>
+              <h1 id="hero-h">StratPPI reproduction: error bars with no new labels</h1>
+              <p class="lead">Can a judge’s bias correction transfer to a system with no labels of its own? Compare the saved intervals, their misses and the cost of labeling the target instead.</p>
+              <p class="hero__fact">Zero-label bands covered <strong>15 of 15</strong> systems the judge did not rerank, at a mean width of 0.149 with all 18 other systems as sources. Dropping the two judge-reranked sources narrowed the mean width to 0.046 and covered 14 of 15. Stratified PPI with 300 labels from each system: mean coverage 0.960, mean width 0.075.</p>
+              <div class="btn-row">
+                <a class="btn btn--primary" href="#application">Compare held-out systems</a>
+                <a class="link" href="#paper">Read the method</a>
+              </div>
+            </div>
+            <figure class="rail-figure" aria-labelledby="rail-title">
+              <p class="rail-title" id="rail-title">Zero-label between-system bands for the 17 held-out systems, per-bin correction, against each system's 1,000-label human rate</p>
+              <div class="scroll-region" role="region" aria-label="Interval rail" tabindex="0">
+                <svg id="rail" class="rail" role="img" aria-labelledby="rail-title rail-sum"></svg>
+              </div>
+              <p class="rail-key" id="rail-sum"><span class="key-item"><span class="key key--wide" aria-hidden="true"></span>All 18 other systems as sources</span> <span class="key-item"><span class="key key--strat" aria-hidden="true"></span>Without the two judge-reranked sources</span> <span class="key-item"><span class="key key--truth" aria-hidden="true"></span>1,000-label human rate</span> <span class="key-item"><span class="key key--miss" aria-hidden="true"></span>Missed</span></p>
+              <p class="rail-example" id="rail-example"></p>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="paper" aria-labelledby="paper-h">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="paper-h">The paper: stratified PPI on AttributedQA</h2>
+            <p>Prediction-powered inference estimates a QA system's human attribution rate from two parts: the judge's score on every answer, and human labels on a random few that measure how far the judge is off. StratPPI measures that error separately inside bins of the judge's NLI score, which narrows the interval for the same labels.</p>
+            <h3>Our reproduction on the paper's two systems</h3>
+            <p data-claim="C22"></p>
+            <p data-claim="C36"></p>
+          </div>
+          <figure class="split__visual diagram">
+            <svg class="flow flow--wide" viewBox="0 0 520 472" role="img" aria-labelledby="diag-cap">
+              <title id="diag-cap">How stratified PPI corrects the judge: every answer gets a judge score, a random few get a human label, and the gap between them is measured in each of five equal-size NLI-score bins, from lowest to highest score.</title>
+              <g class="flow__box"><rect x="8" y="8" width="504" height="96" rx="12"/><text x="32" y="48" class="flow__h">Judge scores every answer</text><text x="32" y="78" class="flow__t">AutoAIS label and NLI score, all questions</text></g>
+              <path class="flow__line" d="M260 104v44"/><path class="flow__head" d="m252 140 8 10 8-10"/>
+              <g class="flow__box"><rect x="8" y="160" width="504" height="96" rx="12"/><text x="32" y="200" class="flow__h">Humans label a random few</text><text x="32" y="230" class="flow__t">Human AIS on a sampled subset of answers</text></g>
+              <path class="flow__line" d="M260 256v44"/><path class="flow__head" d="m252 292 8 10 8-10"/>
+              <g class="flow__box flow__box--bins"><rect x="8" y="312" width="504" height="152" rx="12"/><text x="32" y="346" class="flow__h">Correct the judge bin by bin</text>
+                <rect class="flow__bin" x="32" y="368" width="84" height="40" rx="6"/><text class="flow__binlabel" x="74" y="393" text-anchor="middle">Lowest</text><rect class="flow__bin" x="126" y="368" width="84" height="40" rx="6"/><text class="flow__binlabel" x="168" y="393" text-anchor="middle">Low</text><rect class="flow__bin" x="220" y="368" width="84" height="40" rx="6"/><text class="flow__binlabel" x="262" y="393" text-anchor="middle">Middle</text><rect class="flow__bin" x="314" y="368" width="84" height="40" rx="6"/><text class="flow__binlabel" x="356" y="393" text-anchor="middle">High</text><rect class="flow__bin" x="408" y="368" width="84" height="40" rx="6"/><text class="flow__binlabel" x="450" y="393" text-anchor="middle">Highest</text>
+                <text x="32" y="440" class="flow__t">NLI-score bins of equal size; the judge's error is measured inside each</text>
+              </g>
+            </svg>
+            <svg class="flow flow--phone" viewBox="0 0 342 460" role="img" aria-labelledby="diag-cap-p">
+              <title id="diag-cap-p">How stratified PPI corrects the judge: every answer gets a judge score, a random few get a human label, and the gap between them is measured in each of five equal-size NLI-score bins, from lowest to highest score.</title>
+              <g class="flow__box"><rect x="1" y="1" width="340" height="96" rx="12"/><text x="20" y="36" class="flow__h">Judge scores every answer</text><text x="20" y="62" class="flow__t">AutoAIS label and NLI score,</text><text x="20" y="82" class="flow__t">all questions</text></g>
+              <path class="flow__line" d="M171 97v28"/><path class="flow__head" d="m163 118 8 10 8-10"/>
+              <g class="flow__box"><rect x="1" y="136" width="340" height="96" rx="12"/><text x="20" y="172" class="flow__h">Humans label a random few</text><text x="20" y="198" class="flow__t">Human AIS on a sampled subset</text><text x="20" y="218" class="flow__t">of answers</text></g>
+              <path class="flow__line" d="M171 232v28"/><path class="flow__head" d="m163 253 8 10 8-10"/>
+              <g class="flow__box"><rect x="1" y="272" width="340" height="184" rx="12"/><text x="20" y="308" class="flow__h">Correct the judge bin by bin</text><rect class="flow__bin" x="16" y="328" width="58" height="40" rx="6"/><text class="flow__binlabel" x="45" y="353" text-anchor="middle">Lowest</text><rect class="flow__bin" x="79" y="328" width="58" height="40" rx="6"/><text class="flow__binlabel" x="108" y="353" text-anchor="middle">Low</text><rect class="flow__bin" x="142" y="328" width="58" height="40" rx="6"/><text class="flow__binlabel" x="171" y="353" text-anchor="middle">Middle</text><rect class="flow__bin" x="205" y="328" width="58" height="40" rx="6"/><text class="flow__binlabel" x="234" y="353" text-anchor="middle">High</text><rect class="flow__bin" x="268" y="328" width="58" height="40" rx="6"/><text class="flow__binlabel" x="297" y="353" text-anchor="middle">Highest</text><text x="20" y="400" class="flow__t">NLI-score bins of equal size; the</text><text x="20" y="420" class="flow__t">judge's error is measured inside</text><text x="20" y="440" class="flow__t">each bin</text></g>
+            </svg>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="study" aria-labelledby="study-h">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="study-h">Our extension: zero labels from the held-out system, by source pool</h2>
+            <p>We held out each of 17 systems in turn, learned the judge's per-bin error from the other systems' human labels and applied it to the held-out system's judge scores alone. The band adds the spread between source systems to the sampling error, so it depends on which systems are in the source pool.</p>
+            <p data-claim="C1"></p>
+            <p data-claim="C34"></p>
+            <p data-claim="C35"></p>
+          </div>
+          <figure class="split__visual" aria-labelledby="pool-title">
+            <p class="chart-title" id="pool-title">Zero-label coverage and mean width under four source pools, on the 15 targets the judge did not rerank</p>
+            <div class="cmp" id="pool-chart"></div>
+            <p class="small" data-claim="C16"></p>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="uncertainty" aria-labelledby="unc-h">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="unc-h">Zero-label counts over all 17 targets and under question resampling</h2>
+            <p data-claim="C2"></p>
+            <p data-claim="C3"></p>
+            <p data-claim="C4"></p>
+            <p data-claim="C5"></p>
+          </div>
+          <figure class="split__visual" aria-labelledby="boot-title">
+            <p class="chart-title" id="boot-title">Targets covered out of 17 in each of 10,000 question-level bootstrap resamples, per source pool</p>
+            <div class="scroll-region" role="region" aria-label="Bootstrap count chart" tabindex="0"><svg id="boot" class="boot" role="img" aria-labelledby="boot-title"></svg></div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="reranked" aria-labelledby="rr-h">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="rr-h">Systems reranked by the judge in the zero-label setting, an exploratory comparison</h2>
+            <p data-claim="C20"></p>
+            <p>Both systems had their answers reranked by AutoAIS, the judge this correction learns from. The family-blocked rule still misses Post+auto_ais_reranking, so removing its sibling systems from the sources does not explain the miss.</p>
+          </div>
+          <figure class="split__visual" aria-labelledby="err-title">
+            <p class="chart-title" id="err-title">Signed error of the per-bin estimate for each held-out system, all 18 sources (estimate minus the 1,000-label human rate)</p>
+            <div class="scroll-region" role="region" aria-label="Signed error chart" tabindex="0"><svg id="errors" class="errors" role="img" aria-labelledby="err-title"></svg></div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section statement" id="statement" data-moment="word-highlight" aria-labelledby="st-h">
+        <div class="wrap">
+          <h2 class="t-label" id="st-h">The zero-label result in one sentence</h2>
+          <p class="mo-wh__text" role="note">On the 15 systems the judge did not rerank, the same borrowed correction covered 15 of 15 at a mean width of 0.149, or 14 of 15 at 0.046, depending only on whether <strong>two judge-reranked systems</strong> were among its sources.</p>
+        </div>
+      </section>
+
+      <section class="section" id="check" aria-labelledby="check-h">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="check-h">Check-then-act: a 50-label or 100-label test before trusting the zero-label interval</h2>
+            <p>Draw a few labels from the new system, test whether the borrowed correction fits them, and fall back to within-system stratified PPI with 300 labels when it does not.</p>
+            <p data-claim="C17"></p>
+            <p data-claim="C18"></p>
+            <p data-claim="C19"></p>
+          </div>
+          <figure class="split__visual" aria-labelledby="acc-title">
+            <p class="chart-title" id="acc-title">How often the label check accepts the borrowed interval, per held-out system</p>
+            <div class="scroll-region" role="region" aria-label="Accept-rate chart" tabindex="0"><svg id="accept" class="accept" role="img" aria-labelledby="acc-title"></svg></div>
+            <p class="rail-key"><span class="key-item"><span class="key key--strat key--dot" aria-hidden="true"></span>50-label check</span> <span class="key-item"><span class="key key--unstrat key--square" aria-hidden="true"></span>100-label check</span></p>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="budget" aria-labelledby="budget-h">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="budget-h">Check-then-act against within-system StratPPI at the same label budget</h2>
+            <p data-claim="C37"></p>
+            <p data-claim="C38"></p>
+            <p data-claim="C39"></p>
+          </div>
+          <figure class="split__visual" aria-labelledby="budget-title">
+            <p class="chart-title" id="budget-title">Coverage per held-out system on 5,000 replayed trials: the check-then-act fallback against within-system StratPPI given the same mean label budget, first implementation, with Clopper-Pearson 95% intervals</p>
+            <div class="scroll-region" role="region" aria-label="Budget-matched chart" tabindex="0"><svg id="budgetchart" class="design" role="img" aria-labelledby="budget-title budget-key"></svg></div>
+            <p class="rail-key" id="budget-key"><span class="key-item"><span class="key key--fallback" aria-hidden="true"></span>Check-then-act fallback</span> <span class="key-item"><span class="key key--first" aria-hidden="true"></span>Within-system StratPPI at the same budget</span></p>
+            <p class="field-label" id="budget-label">Label check and budget in the chart</p>
+            <div class="toggles" role="group" aria-labelledby="budget-label" data-group="budget">
+              <button type="button" class="toggle" data-value="50" aria-pressed="true">50-label check, 76 labels</button>
+              <button type="button" class="toggle" data-value="100" aria-pressed="false">100-label check, 126 labels</button>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="sweep" aria-labelledby="sweep-h">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="sweep-h">Within-system StratPPI coverage from 25 to 500 labels, against the matched truth</h2>
+            <p>Each system's 1,000 labeled rows are the population, so the truth is the estimand. For each of the 19 systems and each label count, every interval is scored against that system's 1,000-label rate.</p>
+            <p data-claim="C40"></p>
+            <p>This is a pooled rule for these 19 systems, not a guarantee of 95% coverage for each system. “Reaches nominal” means the pooled upper bound stays at or above 0.95 at this and every larger tested label count. The systems share questions, so the pooled interval understates uncertainty from that dependence.</p>
+            <p data-claim="C41"></p>
+            <p data-claim="C44"></p>
+          </div>
+          <figure class="split__visual" aria-labelledby="sweep-title">
+            <p class="chart-title" id="sweep-title">Pooled coverage over 19 systems at each label count, matched truth, with Clopper-Pearson 95% intervals, for two stratum-weighting conventions</p>
+            <div class="scroll-region" role="region" aria-label="Coverage against labels chart" tabindex="0"><svg id="sweepchart" class="sweep" role="img" aria-labelledby="sweep-title sweep-key"></svg></div>
+            <p class="rail-key" id="sweep-key"><span class="key-item"><span class="key key--paper" aria-hidden="true"></span>Paper corner, as StratPPI section 4 specifies</span> <span class="key-item"><span class="key key--first" aria-hidden="true"></span>First implementation, the control of record</span></p>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="control" aria-labelledby="control-h">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="control-h">Methods note: within-system StratPPI with 300 labels, the labeled control</h2>
+            <p>The first implementation is the control of record; the paper corner takes bin edges and stratum weights from all rows the estimator sees and leaves lambda unclipped, as StratPPI section 4 specifies.</p>
+            <p data-claim="C9"></p>
+            <p data-claim="C43"></p>
+            <p data-claim="C11"></p>
+          </div>
+          <figure class="split__visual" aria-labelledby="design-title">
+            <p class="chart-title" id="design-title">Post-3: coverage of within-system StratPPI with 300 labels over 10,000 new draws, under two evaluation designs and two implementations, with simultaneous 95% intervals</p>
+            <div class="scroll-region" role="region" aria-label="Post-3 design chart" tabindex="0"><svg id="design" class="design" role="img" aria-labelledby="design-title"></svg></div>
+            <p class="rail-key"><span class="key-item"><span class="key key--ring" aria-hidden="true"></span>Mismatched design, StratPPI's pool with BayesPPI's truth: truth is the mean of the 1,000 labels, the unlabeled pool is every other row</span> <span class="key-item"><span class="key key--box" aria-hidden="true"></span>Matched design: truth and estimand on the same rows</span></p>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="audit" aria-labelledby="audit-h">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="audit-h">The control's audit on all 19 systems under two evaluation designs</h2>
+            <p data-claim="C10"></p>
+            <p data-claim="C13"></p>
+            <p data-claim="C14"></p>
+            <p class="field-label" id="impl-label">Implementation shown in the chart</p>
+            <div class="toggles" role="group" aria-labelledby="impl-label" data-group="impl">
+              <button type="button" class="toggle" data-value="indep" aria-pressed="true">Second implementation</button>
+              <button type="button" class="toggle" data-value="prod" aria-pressed="false">First implementation</button>
+            </div>
+          </div>
+          <figure class="split__visual" aria-labelledby="audit-title">
+            <p class="chart-title" id="audit-title">Within-system StratPPI with 300 labels: coverage on 10,000 new draws for each of 19 systems, under both designs, with simultaneous 95% intervals</p>
+            <div class="scroll-region" role="region" aria-label="Audit chart" tabindex="0"><svg id="auditchart" class="design" role="img" aria-labelledby="audit-title audit-key"></svg></div>
+            <p class="rail-key" id="audit-key"><span class="key-item"><span class="key key--ring" aria-hidden="true"></span>Mismatched design</span> <span class="key-item"><span class="key key--box" aria-hidden="true"></span>Matched design</span> <span class="key-item"><span class="key key--miss" aria-hidden="true"></span>Below nominal</span></p>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="ladder" aria-labelledby="ladder-h">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="ladder-h">Post-3 with 300 labels: the convention that separates the two implementations</h2>
+            <p>Both implementations score the same replayed draws. We switched one convention at a time in the first implementation, under both designs, to find which one accounts for the gap. The named reference is GLIDE's StratifiedPPIMeanEstimator, a third-party library that cites the paper; it gives the second implementation's intervals.</p>
+            <p data-claim="C15"></p>
+            <p data-claim="C31"></p>
+          </div>
+          <figure class="split__visual" aria-labelledby="ladder-title">
+            <p class="chart-title" id="ladder-title">Post-3, 300 labels: coverage on the replayed draws for the first implementation, each single switch from it, and the second, under both designs</p>
+            <div class="scroll-region" role="region" aria-label="Implementation ladder chart" tabindex="0"><svg id="ladderchart" class="design" role="img" aria-labelledby="ladder-title ladder-key"></svg></div>
+            <p class="rail-key" id="ladder-key"><span class="key-item"><span class="key key--ring" aria-hidden="true"></span>Mismatched design</span> <span class="key-item"><span class="key key--box" aria-hidden="true"></span>Matched design</span></p>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="nested" aria-labelledby="nested-h">
+        <div class="wrap split">
+          <div class="split__text">
+            <h2 id="nested-h">Inside the 1,000 labeled rows: one interval scored against two truths</h2>
+            <p>Each system's 1,000 labeled rows act as the population. Labels are drawn from a random subset and every row not drawn is the pool, so the estimator targets the 1,000-row mean. Each interval is scored against the subset's mean label and the 1,000-row mean, on the same draws.</p>
+            <p data-claim="C28"></p>
+            <p data-claim="C29"></p>
+            <p data-claim="C30"></p>
+          </div>
+          <figure class="split__visual" aria-labelledby="nested-title">
+            <p class="chart-title" id="nested-title">Reference implementation, 19 systems: coverage by how far the subset's mean judge score sits from the 1,000-row mean (score-gap z), against each truth</p>
+            <div class="scroll-region" role="region" aria-label="Nested audit chart" tabindex="0"><svg id="nestedchart" class="design" role="img" aria-labelledby="nested-title nested-key"></svg></div>
+            <p class="rail-key" id="nested-key"><span class="key-item"><span class="key key--ring" aria-hidden="true"></span>Subset truth, the mismatched design's counterpart</span> <span class="key-item"><span class="key key--box" aria-hidden="true"></span>1,000-row truth, matched to the estimand</span></p>
+            <p class="field-label" id="nested-label">Labels per draw in the chart</p>
+            <div class="toggles" role="group" aria-labelledby="nested-label" data-group="nested">
+              <button type="button" class="toggle" data-value="matched_fractions" aria-pressed="true">83 labels</button>
+              <button type="button" class="toggle" data-value="n300" aria-pressed="false">300 labels</button>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section app" id="application" aria-labelledby="app-h">
+        <div class="wrap">
+          <h2 id="app-h">Compare one held-out system across source pools</h2>
+          <p class="intro">Pick one of the 17 held-out systems, then switch the method and the source pool. The record you download carries the data hash and the claim ids, and the bundled checker recomputes it.</p>
+          <div class="tool" data-ui>
+            <div class="tool__pick">
+              <label class="field-label" for="system">Held-out system</label>
+              <select id="system" class="select" disabled></select>
+              <label class="field-label" for="rule">Source pool</label>
+              <select id="rule" class="select" disabled></select>
+              <p class="field-label" id="method-label">Method</p>
+              <div class="toggles" role="group" aria-labelledby="method-label" data-group="method">
+                <button type="button" class="toggle" data-value="strat" aria-pressed="true">Per-bin correction</button>
+                <button type="button" class="toggle" data-value="unstrat" aria-pressed="false">Single-number correction</button>
+              </div>
+              <div class="playback">
+                <button type="button" id="play" class="btn btn--secondary">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg>
+                  <span id="play-label">Step through the systems</span>
+                </button>
+                <button type="button" id="restart" class="btn btn--quiet">Start again</button>
+                <p class="small" id="playstate" aria-live="polite">Playback idle</p>
+              </div>
+            </div>
+            <div class="tool__evidence" id="evidence" aria-live="polite">
+              <p class="empty">Pick a held-out system to see its interval under each source pool, its control and its label check.</p>
+            </div>
+            <div class="tool__export">
+              <button type="button" id="export" class="btn btn--primary" disabled>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>
+                Download the audit record
+              </button>
+              <p class="small" id="export-status" role="status">The record is a JSON file. Check it with tools/check_export.py.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section methods" id="methods" aria-labelledby="methods-h">
+        <div class="wrap split">
+          <div class="split__text">
+          <h2 id="methods-h">Methods, limits and evidence</h2>
+          <div class="disclosures">
+            <details name="methods">
+              <summary><svg class="icon summary__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>What the application does</summary>
+              <div class="details__body" role="region" aria-label="What the application does" tabindex="0">
+              <p>It reads data.json, which build/project_data.py writes only from validated results after checking every input hash and the clean reruns. Each held-out system shows its 1,000-label rate, its zero-label band under every source pool, the 300-label control and its audits, the label checks and StratPPI at the same budgets. The export adds the package version, data hash and claim ids, and tools/check_export.py rejects a record that does not match.</p>
+            </div>
+            </details>
+            <details name="methods">
+              <summary><svg class="icon summary__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>What we extended and measured</summary>
+              <div class="details__body" role="region" aria-label="What we extended and measured" tabindex="0">
+              <p data-claim="C27"></p>
+              <p>The held-out system contributes no labels. Its NLI scores over every row set its bin edges, its labeled questions set the bin shares, and its human labels are used only as the truth. The source corrections come from the other systems' labels on the same questions, and the question split removes that overlap. The between-system interval uses a t quantile over source systems.</p>
+              <p>The protocol was locally hash-sealed before the first run. A second amendment, sealed before its own run, added the StratPPI audit, the family-blocked rule, the question split and the question-level bootstrap. A third added the nested audit inside the labeled rows, the switch-by-switch comparison of the two implementations and question-level intervals for two ranges that had been resampled over systems. A fourth added the Figure 2 rerun with proportional allocation, the budget-matched comparison, the coverage sweep against the matched truth and a direct test of width scaling; its run stopped on a GLIDE error, and a fifth reran the same analyses with GLIDE failures counted. Each was sealed before its run, and no earlier output was changed.</p>
+              <p>The within-system control draws a simple random sample of each system's labeled rows and weights the bins by the unlabeled pool's shares, so it is post-stratified simple random sampling. The method transfers the per-bin mean of the human label minus the judge score; the protocol's hypothesis described a shared human rate per bin instead, and the fourth amendment records that erratum.</p>
+              <p data-claim="C42"></p>
+            </div>
+            </details>
+            <details name="methods">
+              <summary><svg class="icon summary__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>What we reproduced</summary>
+              <div class="details__body" role="region" aria-label="What we reproduced" tabindex="0">
+              <p data-claim="C22"></p>
+              <p data-claim="C23"></p>
+              <p data-claim="C36"></p>
+              <p>The reproduction is partial. The plain difference estimate in Table 2 matches neither form we tried, and we did not match BayesPPI Table 2 exactly.</p>
+            </div>
+            </details>
+            <details name="methods">
+              <summary><svg class="icon summary__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>Secondary zero-label intervals</summary>
+              <div class="details__body" role="region" aria-label="Secondary zero-label intervals" tabindex="0">
+              <p data-claim="C7"></p>
+              <p data-claim="C8"></p>
+              <p data-claim="C21"></p>
+              <p data-claim="C32"></p>
+            </div>
+            </details>
+            <details name="methods">
+              <summary><svg class="icon summary__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>Methods and limits</summary>
+              <div class="details__body" role="region" aria-label="Methods and limits" tabindex="0">
+              <ul>
+                <li>One judge (an NLI model), one dataset, and every system answers the same questions. The question split tests unseen questions inside this dataset; another judge or dataset is not tested.</li>
+                <li>The counts describe this fixed cohort of systems. The bootstrap and the question split measure question sampling only, and no interval here generalizes over systems.</li>
+                <li>The method transfers the mean residual of the human label minus the judge inside each bin, so it needs that residual to be about the same across systems.</li>
+                <li>The between-system interval assumes the systems are exchangeable; a system tuned against the judge breaks that.</li>
+                <li>Truth is the mean of each system's human labels, itself a finite sample. In the audit, the within-system control's coverage on Post-3 and Post-7 changed with that choice and with the stratum-weight convention. At 83 labels, a low-label stress test below the paper's 300-label setup, the nested audit fell short against the matched truth too.</li>
+                <li>The nested audit's and the coverage sweep's intervals cover subset and draw randomness for these 19 systems. Their population is each system's 1,000 labeled rows, so the sampling fraction grows with the label count and coverage at large counts includes a finite-population effect.</li>
+                <li>The budget-matched intervals cover trial randomness for these 17 systems only, and the fallback's miss rate comes from one judge-optimized system.</li>
+                <li>The second StratPPI implementation is by the same author, written after the first Post-3 result was seen. GLIDE is a third-party library that cites the paper and is separate from the authors' code.</li>
+                <li>RTR-1, RTR-3, RTR-5 and RTR-7 are excluded, because their labels are not a random subset.</li>
+              </ul>
+            </div>
+            </details>
+            <details name="methods">
+              <summary><svg class="icon summary__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>What failed</summary>
+              <div class="details__body" role="region" aria-label="What failed" tabindex="0">
+              <ul>
+                <li>Within-system StratPPI with 300 labels is below nominal on Post-3 and Post-7 under the mismatched design, under both weighting conventions. The nested audit and the factor ladder describe contributing effects; they do not decompose this shortfall.</li>
+                <li><span data-claim="C12"></span></li>
+                <li>Against the matched truth, the paper corner is below nominal under 126 labels, and the first implementation never meets the nominal rule on the grid.</li>
+                <li>At 76 labels the fallback's worst target covers far less often than budget-matched StratPPI's worst target.</li>
+                <li>The fourth amendment's sealed run stopped when GLIDE raised an error on one draw. It is kept, and the fifth amendment reran the same analyses with GLIDE failures counted.</li>
+                <li>The first validations of the first, second, third and fifth amendments failed through defects in the validators themselves; each validator was fixed and rerun on the same outputs.</li>
+                <li>Only 2 of 8 Table 2 widths fall within the pre-set tolerance, and the rank interval is wider than the width set in advance as a failure.</li>
+              </ul>
+              <p data-claim="C26"></p>
+            </div>
+            </details>
+            <details name="methods">
+              <summary><svg class="icon summary__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>Withdrawn</summary>
+              <div class="details__body" role="region" aria-label="Withdrawn" tabindex="0">
+              <p data-claim="C6"></p>
+              <ul>
+                <li>Ranges over targets from earlier rounds (labels-equivalent, check-then-act, ten bins) are replaced by question-level or Monte Carlo intervals.</li>
+                <li>"Proportional allocation" for the within-system control and for the old Figure 2 baseline point: both drew simple random samples.</li>
+                <li>"Nominal 95%" for the zero-label interval: it is a heuristic between-system band.</li>
+                <li>The rank interval's distribution-free guarantee.</li>
+                <li>"Within-system StratPPI at 76 and 126 labels was not run": the fifth amendment ran it.</li>
+                <li>"Account for most of it" and "not a failure of StratPPI" for the Post-3 shortfall: the analyses do not support either.</li>
+                <li>"The paper's design" for the mismatched design. It joins StratPPI's pool to BayesPPI's truth, and no StratPPI sentence we found defines coverage truth for AttributedQA.</li>
+                <li>"Controls" for RTR-10 and Post-6, the papers' benchmark systems.</li>
+                <li>"Supported" for the judge-reranked comparison: it is exploratory.</li>
+                <li>The labels-equivalent figure as a label count: it is an extrapolated width-equivalent count.</li>
+              </ul>
+            </div>
+            </details>
+            <details name="methods">
+              <summary><svg class="icon summary__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>Evidence and validation</summary>
+              <div class="details__body" role="region" aria-label="Evidence and validation" tabindex="0">
+              <p data-claim="C24"></p>
+              <p data-claim="C25"></p>
+              <div class="scroll-region" role="region" aria-label="Every held-out interval as a table" tabindex="0">
+                <table class="table" id="rail-table"><caption>Every held-out interval, per-bin correction, five bins</caption><thead><tr><th scope="col">System</th><th scope="col">Human rate</th><th scope="col">All sources</th><th scope="col">Covered</th><th scope="col">Without reranked</th><th scope="col">Covered</th></tr></thead><tbody></tbody></table>
+              </div>
+            </div>
+            </details>
+            <details name="methods">
+              <summary><svg class="icon summary__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>Sources and licences</summary>
+              <div class="details__body" role="region" aria-label="Sources and licences" tabindex="0">
+              <ul>
+                <li>Fisch, Maynez, Hofer, Dhingra, Globerson, Cohen. Stratified Prediction-Powered Inference for Hybrid Language Model Evaluation. NeurIPS 2024. <a class="link" href="https://arxiv.org/abs/2406.04291">arXiv:2406.04291</a></li>
+                <li>The same authors. Bayesian Prediction-Powered Inference, preprint. <a class="link" href="https://arxiv.org/abs/2405.06034">arXiv:2405.06034</a></li>
+                <li>AttributedQA ratings, Google Research, Apache License 2.0. <a class="link" href="https://github.com/google-research-datasets/Attributed-QA">google-research-datasets/Attributed-QA</a></li>
+                <li>ppi_py (MIT) and glide-py (Apache License 2.0) estimators, used as installed packages. GLIDE is a third-party library by EmertonData that cites the paper.</li>
+                <li>Fonts: Big Shoulders and Literata, SIL Open Font License 1.1. Icons: Lucide, ISC. Statement moment: tasteskill, MIT.</li>
+              </ul>
+              <p data-claim="C33"></p>
+            </div>
+            </details>
+          </div>
+          </div>
+          <figure class="split__visual diagram">
+            <svg class="flow flow--wide" viewBox="0 0 520 472" role="img" aria-labelledby="prov-cap">
+              <title id="prov-cap">Where the numbers on this page come from: the released ratings, a sealed protocol and five sealed amendments, the runs checked by a separate validator and a clean rerun, then data.json for this page, and the record you export, which the bundled checker recomputes.</title>
+              <g class="flow__box"><rect x="8" y="8" width="504" height="72" rx="12"/><text x="32" y="40" class="flow__h">Released AttributedQA ratings</text><text x="32" y="64" class="flow__t">Human AIS, AutoAIS and NLI score per answer</text></g>
+              <path class="flow__line" d="M260 80v16"/><path class="flow__head" d="m252 92 8 8 8-8"/>
+              <g class="flow__box"><rect x="8" y="104" width="504" height="72" rx="12"/><text x="32" y="136" class="flow__h">Sealed protocol and five amendments</text><text x="32" y="160" class="flow__t">Hashes recorded before each run</text></g>
+              <path class="flow__line" d="M260 176v16"/><path class="flow__head" d="m252 188 8 8 8-8"/>
+              <g class="flow__box"><rect x="8" y="200" width="504" height="72" rx="12"/><text x="32" y="232" class="flow__h">Runs, a separate validator, a clean rerun</text><text x="32" y="256" class="flow__t">Planted corruptions rejected; rerun values matched</text></g>
+              <path class="flow__line" d="M260 272v16"/><path class="flow__head" d="m252 284 8 8 8-8"/>
+              <g class="flow__box"><rect x="8" y="296" width="504" height="72" rx="12"/><text x="32" y="328" class="flow__h">data.json for this page</text><text x="32" y="352" class="flow__t">Written only from validated results, hash checked</text></g>
+              <path class="flow__line" d="M260 368v16"/><path class="flow__head" d="m252 380 8 8 8-8"/>
+              <g class="flow__box"><rect x="8" y="392" width="504" height="72" rx="12"/><text x="32" y="424" class="flow__h">Your exported record</text><text x="32" y="448" class="flow__t">tools/check_export.py recomputes it against data.json</text></g>
+            </svg>
+            <svg class="flow flow--phone" viewBox="0 0 342 538" role="img" aria-labelledby="prov-cap-p">
+              <title id="prov-cap-p">Where the numbers on this page come from: the released ratings, a sealed protocol and five sealed amendments, the runs checked by a separate validator and a clean rerun, then data.json for this page, and the record you export, which the bundled checker recomputes.</title>
+              <g class="flow__box"><rect x="1" y="1" width="340" height="88" rx="12"/><text x="20" y="35" class="flow__h">Released AttributedQA ratings</text><text x="20" y="59" class="flow__t">Human AIS, AutoAIS and NLI score</text><text x="20" y="79" class="flow__t">per answer</text></g>
+              <path class="flow__line" d="M171 90v14"/><path class="flow__head" d="m163 98 8 8 8-8"/>
+              <g class="flow__box"><rect x="1" y="113" width="340" height="88" rx="12"/><text x="20" y="147" class="flow__h">Sealed protocol</text><text x="20" y="171" class="flow__t">and five sealed amendments; hashes</text><text x="20" y="191" class="flow__t">recorded before each run</text></g>
+              <path class="flow__line" d="M171 202v14"/><path class="flow__head" d="m163 210 8 8 8-8"/>
+              <g class="flow__box"><rect x="1" y="225" width="340" height="88" rx="12"/><text x="20" y="259" class="flow__h">Runs, validator, clean rerun</text><text x="20" y="283" class="flow__t">Planted corruptions rejected;</text><text x="20" y="303" class="flow__t">rerun values matched</text></g>
+              <path class="flow__line" d="M171 314v14"/><path class="flow__head" d="m163 322 8 8 8-8"/>
+              <g class="flow__box"><rect x="1" y="337" width="340" height="88" rx="12"/><text x="20" y="371" class="flow__h">data.json for this page</text><text x="20" y="395" class="flow__t">Written only from validated</text><text x="20" y="415" class="flow__t">results, hash checked</text></g>
+              <path class="flow__line" d="M171 426v14"/><path class="flow__head" d="m163 434 8 8 8-8"/>
+              <g class="flow__box"><rect x="1" y="449" width="340" height="88" rx="12"/><text x="20" y="483" class="flow__h">Your exported record</text><text x="20" y="507" class="flow__t">tools/check_export.py recomputes</text><text x="20" y="527" class="flow__t">it against data.json</text></g>
+            </svg>
+          </figure>
+        </div>
+      </section>
+  </main>
+
+  <footer class="closing" id="closing" hidden>
+    <div class="wrap">
+      <div class="closing__call">
+      <div class="closing__cta">
+        <h2 class="closing__h">Check one held-out system yourself</h2>
+        <a class="btn btn--primary" href="#application">Compare held-out systems</a>
+      </div>
+      <p class="closing__word" aria-hidden="true">StratPPI study</p>
+      </div>
+      <div class="closing__legal">
+        <p>Built by Harsh Kashyap. <a href="licenses/NOTICE.txt">Third-party notices</a> · <a href="https://github.com/Harsh23Kashyap/zero-label-calibration-study">Study code and evidence</a> · <a href="https://github.com/Harsh23Kashyap/zero-label-calibration-study/archive/refs/heads/main.zip">Download source ZIP</a></p>
+        <p>An independent study of Stratified Prediction-Powered Inference for Hybrid Language Model Evaluation (Fisch et al.); not affiliated with or endorsed by its authors.</p>
+        <p>Figures in the text and their evidence labels come from the study's claims file. The application reads results that passed the separate validator.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

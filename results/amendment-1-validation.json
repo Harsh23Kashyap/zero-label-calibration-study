@@ -1,0 +1,348 @@
+{
+ "validator": "validate/validate_amendment1.py",
+ "validator_sha256": "33e6c9c5870b76253e0313f8d46becd847284cdd3bdaa009e6dd66a48bfae5fe",
+ "run_dir": "results/amendment-1-run1",
+ "inputs": {
+  "results/amendment-1-run1/control50_fixed.json": "e5127173bdcae413bcf3f91b1c86efd5cc8b39ba37ef378f1dde63d27d9f9049",
+  "results/amendment-1-run1/progress.jsonl": "7cdc5d218f809201df2b1427bf43182f4bd713f748f6497bbc2b1df491ee0898",
+  "results/amendment-1-run1.receipt.json.gz": "6007526e37f00a7b99fe0a29c27be2c699fe2b4630d1aaf7f46904d6f1c2c8ee",
+  "results/extension-run1/labeled_per_target.json": "578bd7454b8d9d11150176c046b43a7774fbd2661ca22323c8e972623643f669",
+  "results/diag-control50-run1/control50_nan.json": "530a5717ca4e73760503b65fc7c967dcceea6508ae64eef181e532690b99fb5d",
+  "ratings.csv (cache/datasets/attributed-qa)": "fc534f1c812ed11b689550714cf5f1481d2a5f4179e6960882a7aee02e9f6d56"
+ },
+ "definitions_used": [
+  "control: simple random sample of 50 of the target's 1,000 labeled rows; unlabeled pool = the other 3,560 rows; truth = mean of the 1,000 human labels (PROTOCOL.md Control; AMENDMENT-2.md A1 V1 describes the same draw)",
+  "strata: K = 5 equal-frequency bins on the target's nli_score over all 3,610 rows (numpy linear quantiles, searchsorted side=right)",
+  "merge: a bin with fewer than 2 labeled or 2 unlabeled rows joins the nearest kept bin by index, the lower one on a tie (AMENDMENT-1.md, Run)",
+  "estimator: per-stratum PPI++ with lambda_k = cov(Y, f) / ((1 + n_k / N_k) var(f over the stratum)), no clipping, weights (n_k + N_k) / N, normal 95% interval (StratPPI section 4)",
+  "tolerances fixed before comparing: identities 1e-9; per-target coverage 4 SE + 0.02 and width 10%; aggregate coverage 4 SE + 0.01 and width 5%; sparse-bin rate 4 SE"
+ ],
+ "passed": false,
+ "checks": [
+  {
+   "name": "ratings.csv sha256 equals the environment/README value",
+   "ok": true,
+   "detail": "fc534f1c812ed11b689550714cf5f1481d2a5f4179e6960882a7aee02e9f6d56"
+  },
+  {
+   "name": "receipt input sha256 equals ratings.csv",
+   "ok": true,
+   "detail": "fc534f1c812ed11b689550714cf5f1481d2a5f4179e6960882a7aee02e9f6d56"
+  },
+  {
+   "name": "per_target holds exactly the 17 evaluation targets",
+   "ok": true,
+   "detail": "['LLM-as-retriever', 'Post+auto_ais_reranking', 'Post-1', 'Post-2', 'Post-3', 'Post-4', 'Post-5', 'Post-7', 'Post-8', 'RTR+auto_ais_reranking', 'RTR-11', 'RTR-12', 'RTR-2', 'RTR-4', 'RTR-6', 'RTR-8', 'RTR-9']"
+  },
+  {
+   "name": "5,000 trials per target; aggregate 17 targets and 85,000 trials",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sealed arm equals the sealed extension-run1 n = 50 control coverage on every target",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "sealed NaN counts and coverage equal the diag-control50 replay",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "sealed NaN trials sum to the aggregate (98)",
+   "ok": true,
+   "detail": "98"
+  },
+  {
+   "name": "fixed arm has 0 NaN trials on every target and in the aggregate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "only the NaN trials changed (changed = sparse-bin = sealed NaN trials per target)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "repaired trials that cover: an integer between 0 and the NaN count on every target",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "repaired trials that cover sum to 85 of 98 (AMENDMENT-1.md)",
+   "ok": true,
+   "detail": "85"
+  },
+  {
+   "name": "aggregate coverage and width are the means of the per-target values",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "implied mean width of the repaired trials lies in (0, 1] given the finite-only replay width",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "progress.jsonl repeats every per-target record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per target: fresh-draw coverage within 4 SE + 0.02 and mean width within 10% of the fixed arm",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "aggregate: fresh-draw coverage within 4 SE + 0.01 and mean width within 5% of the fixed arm",
+   "ok": false,
+   "detail": "coverage 0.8977 vs 0.9237 (tol 0.0168); width 0.1775 vs 0.1843"
+  },
+  {
+   "name": "sparse-bin trial rate of the fresh draws within 4 SE of the run's",
+   "ok": true,
+   "detail": "validator 0.00097 vs run 0.00115 (tol 0.00087)"
+  },
+  {
+   "name": "seal amendment-1-freeze.json: environment/uv.lock",
+   "ok": true,
+   "detail": "c4a76ca474dc"
+  },
+  {
+   "name": "seal amendment-1-freeze.json: scripts/amendment1.py",
+   "ok": true,
+   "detail": "d9ae15445791"
+  },
+  {
+   "name": "seal amendment-1-freeze.json: scripts/run_amendment1.py",
+   "ok": true,
+   "detail": "4ae736d23be5"
+  },
+  {
+   "name": "seal amendment-1-freeze.json: src/ppi_amend1.py",
+   "ok": true,
+   "detail": "d4e004439d99"
+  },
+  {
+   "name": "seal amendment-1-freeze.json: src/ppi_core.py",
+   "ok": true,
+   "detail": "961fcb8a37a9"
+  },
+  {
+   "name": "seal amendment-1-freeze.json: src/transfer_study.py",
+   "ok": true,
+   "detail": "3d8cabb48d27"
+  },
+  {
+   "name": "seal amendment-1-freeze.json: tests/test_amendment1.py",
+   "ok": true,
+   "detail": "3f09fbc5f014"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: Post-2 and Post-3 records swapped",
+   "rejected": true,
+   "failed_checks": [
+    "sealed arm equals the sealed extension-run1 n = 50 control coverage on every target",
+    "sealed NaN counts and coverage equal the diag-control50 replay",
+    "implied mean width of the repaired trials lies in (0, 1] given the finite-only replay width",
+    "progress.jsonl repeats every per-target record"
+   ]
+  },
+  {
+   "name": "score change: RTR-4 fixed coverage +0.002",
+   "rejected": true,
+   "failed_checks": [
+    "repaired trials that cover: an integer between 0 and the NaN count on every target",
+    "repaired trials that cover sum to 85 of 98 (AMENDMENT-1.md)",
+    "aggregate coverage and width are the means of the per-target values",
+    "progress.jsonl repeats every per-target record"
+   ]
+  },
+  {
+   "name": "score change: Post-3 unlabeled nli_score +0.3 in the data",
+   "rejected": true,
+   "failed_checks": [
+    "per target: fresh-draw coverage within 4 SE + 0.02 and mean width within 10% of the fixed arm",
+    "sparse-bin trial rate of the fresh draws within 4 SE of the run's"
+   ]
+  },
+  {
+   "name": "membership change: Post-8 dropped",
+   "rejected": true,
+   "failed_checks": [
+    "per_target holds exactly the 17 evaluation targets",
+    "sealed NaN trials sum to the aggregate (98)",
+    "repaired trials that cover sum to 85 of 98 (AMENDMENT-1.md)",
+    "aggregate coverage and width are the means of the per-target values"
+   ]
+  },
+  {
+   "name": "membership change: development system RTR-10 added",
+   "rejected": true,
+   "failed_checks": [
+    "per_target holds exactly the 17 evaluation targets",
+    "sealed arm equals the sealed extension-run1 n = 50 control coverage on every target",
+    "sealed NaN counts and coverage equal the diag-control50 replay",
+    "sealed NaN trials sum to the aggregate (98)"
+   ]
+  },
+  {
+   "name": "label flip: Post-1 sealed and fixed coverage swapped",
+   "rejected": true,
+   "failed_checks": [
+    "sealed arm equals the sealed extension-run1 n = 50 control coverage on every target",
+    "sealed NaN counts and coverage equal the diag-control50 replay",
+    "repaired trials that cover: an integer between 0 and the NaN count on every target",
+    "repaired trials that cover sum to 85 of 98 (AMENDMENT-1.md)"
+   ]
+  },
+  {
+   "name": "count change: aggregate fixed NaN trials 0 to 1",
+   "rejected": true,
+   "failed_checks": [
+    "fixed arm has 0 NaN trials on every target and in the aggregate"
+   ]
+  }
+ ],
+ "recomputed": {
+  "repaired_trials_that_cover": {
+   "LLM-as-retriever": 3,
+   "Post+auto_ais_reranking": 5,
+   "Post-1": 8,
+   "Post-2": 4,
+   "Post-3": 3,
+   "Post-4": 5,
+   "Post-5": 3,
+   "Post-7": 5,
+   "Post-8": 6,
+   "RTR+auto_ais_reranking": 7,
+   "RTR-11": 4,
+   "RTR-12": 9,
+   "RTR-2": 0,
+   "RTR-4": 6,
+   "RTR-6": 6,
+   "RTR-8": 5,
+   "RTR-9": 6
+  },
+  "repaired_trials_that_cover_total": 85,
+  "fresh_draw_mean_coverage": 0.8977058823529412,
+  "fresh_draw_mean_width": 0.1775179076077967,
+  "fresh_draw_sparse_trials": 33,
+  "run_fixed_mean_coverage": 0.9237411764705883,
+  "run_fixed_mean_width": 0.184277037789809,
+  "per_target_fresh_draws": {
+   "LLM-as-retriever": {
+    "draws": 2000,
+    "coverage": 0.9095,
+    "mean_width": 0.1701140134186374,
+    "sparse_trials": 1
+   },
+   "Post+auto_ais_reranking": {
+    "draws": 2000,
+    "coverage": 0.8995,
+    "mean_width": 0.20394644304437584,
+    "sparse_trials": 1
+   },
+   "Post-1": {
+    "draws": 2000,
+    "coverage": 0.899,
+    "mean_width": 0.18213426189972903,
+    "sparse_trials": 4
+   },
+   "Post-2": {
+    "draws": 2000,
+    "coverage": 0.911,
+    "mean_width": 0.1871872881308069,
+    "sparse_trials": 2
+   },
+   "Post-3": {
+    "draws": 2000,
+    "coverage": 0.88,
+    "mean_width": 0.17356470577758873,
+    "sparse_trials": 3
+   },
+   "Post-4": {
+    "draws": 2000,
+    "coverage": 0.897,
+    "mean_width": 0.1796607508632227,
+    "sparse_trials": 1
+   },
+   "Post-5": {
+    "draws": 2000,
+    "coverage": 0.8985,
+    "mean_width": 0.15941174381158016,
+    "sparse_trials": 3
+   },
+   "Post-7": {
+    "draws": 2000,
+    "coverage": 0.8775,
+    "mean_width": 0.15783500188980062,
+    "sparse_trials": 2
+   },
+   "Post-8": {
+    "draws": 2000,
+    "coverage": 0.894,
+    "mean_width": 0.1816403842249133,
+    "sparse_trials": 1
+   },
+   "RTR+auto_ais_reranking": {
+    "draws": 2000,
+    "coverage": 0.9135,
+    "mean_width": 0.19664443512933902,
+    "sparse_trials": 2
+   },
+   "RTR-11": {
+    "draws": 2000,
+    "coverage": 0.8995,
+    "mean_width": 0.16771115922202678,
+    "sparse_trials": 2
+   },
+   "RTR-12": {
+    "draws": 2000,
+    "coverage": 0.907,
+    "mean_width": 0.18767931654406025,
+    "sparse_trials": 4
+   },
+   "RTR-2": {
+    "draws": 2000,
+    "coverage": 0.886,
+    "mean_width": 0.14236900153736815,
+    "sparse_trials": 2
+   },
+   "RTR-4": {
+    "draws": 2000,
+    "coverage": 0.902,
+    "mean_width": 0.18107493974471237,
+    "sparse_trials": 1
+   },
+   "RTR-6": {
+    "draws": 2000,
+    "coverage": 0.891,
+    "mean_width": 0.17684051416043525,
+    "sparse_trials": 1
+   },
+   "RTR-8": {
+    "draws": 2000,
+    "coverage": 0.8945,
+    "mean_width": 0.1895520238194426,
+    "sparse_trials": 2
+   },
+   "RTR-9": {
+    "draws": 2000,
+    "coverage": 0.9015,
+    "mean_width": 0.1804384461145056,
+    "sparse_trials": 1
+   }
+  }
+ },
+ "monte_carlo": {
+  "draws_per_target": 2000,
+  "seed": 21
+ },
+ "not_validated": [
+  "the run's own draws (not recorded in the outputs); the fixed arm is checked through this validator's own fresh draws and through identities against the sealed outputs"
+ ]
+}

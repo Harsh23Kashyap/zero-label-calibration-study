@@ -1,0 +1,13 @@
+{
+ "label": "amendment-1",
+ "sealed_at": "2026-12-09T17:32:08+0530",
+ "files": {
+  "environment/uv.lock": "c4a76ca474dc7229f17b3857a9ea5cd560300e7bd40b019d52ee35a5b886fbe7",
+  "scripts/amendment1.py": "d9ae154457912fb5735e4153ff86b8d62e770d997038d95b3ccb150eabf06c21",
+  "scripts/run_amendment1.py": "4ae736d23be5a09e00d8f5fd75954fe69940427dbef86035d1c9abafff114df9",
+  "src/ppi_amend1.py": "d4e004439d99accf1aabe86585def684053d8e28c13d59b4af6878f3ec4deeda",
+  "src/ppi_core.py": "961fcb8a37a9c7270f2c8d9903a1cfed50147ff686d5cec15fcbfc16e732fe2a",
+  "src/transfer_study.py": "3d8cabb48d2761de18fd171304dca010e68514509a68b2376f8128ec3aa6ff61",
+  "tests/test_amendment1.py": "3f09fbc5f0140e5477a0db218645be9c5eb2efd9b9103721ac36498db6076858"
+ }
+}

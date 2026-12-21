@@ -1,0 +1,14 @@
+{
+ "matched": true,
+ "leaf_values_compared": 6434,
+ "differences": [],
+ "byte_identical": [
+  "results/rerun-amendment-1-run1/control50_fixed.json",
+  "results/rerun-amendment-1-run1/progress.jsonl",
+  "results/amendment-2-rerun1/exactness.json",
+  "results/amendment-2-rerun1/family_blocked.json",
+  "results/amendment-2-rerun1/question_split.json",
+  "results/amendment-2-rerun1/stratppi_audit.json",
+  "results/amendment-2-rerun1/cluster_bootstrap.json"
+ ]
+}

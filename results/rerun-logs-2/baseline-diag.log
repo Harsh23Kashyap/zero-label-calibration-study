@@ -1,0 +1,20 @@
+RTR-10|remaining
+  difference_auto    width 0.1033 coverage 96.9
+  ppi_pp_auto        width 0.0895 coverage 98.2
+  difference_nli     width 0.0893 coverage 98.6
+  bayes_strat5_nli   width 0.0836 coverage 98.6
+RTR-10|never_labeled
+  difference_auto    width 0.1048 coverage 97.0
+  ppi_pp_auto        width 0.0901 coverage 97.5
+  difference_nli     width 0.0905 coverage 98.6
+  bayes_strat5_nli   width 0.0838 coverage 97.7
+Post-6|remaining
+  difference_auto    width 0.1008 coverage 95.5
+  ppi_pp_auto        width 0.0883 coverage 97.1
+  difference_nli     width 0.0864 coverage 96.8
+  bayes_strat5_nli   width 0.0848 coverage 96.1
+Post-6|never_labeled
+  difference_auto    width 0.1021 coverage 94.6
+  ppi_pp_auto        width 0.0888 coverage 96.4
+  difference_nli     width 0.0875 coverage 95.9
+  bayes_strat5_nli   width 0.0860 coverage 95.3

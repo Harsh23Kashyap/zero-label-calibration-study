@@ -1,0 +1,15 @@
+{
+ "label": "amendment-4",
+ "sealed_at": "2026-12-12T01:11:55+0530",
+ "files": {
+  "AMENDMENT-4.md": "831c02649007121c4d01ba3eb03e7d65b5c3a413e7eeb764599fc0903141050c",
+  "environment/uv.lock": "c4a76ca474dc7229f17b3857a9ea5cd560300e7bd40b019d52ee35a5b886fbe7",
+  "scripts/amendment4.py": "8782bf212f8cc64c42372a314f6a1020d8ad1c196dedddaef14201a039bf634a",
+  "scripts/run_amendment4.py": "6980c405a3831027adf7f82361a9fd60086acdfb78a756a1f8e35aa56612b51b",
+  "src/ppi_core.py": "961fcb8a37a9c7270f2c8d9903a1cfed50147ff686d5cec15fcbfc16e732fe2a",
+  "src/stratppi_indep.py": "ca1e05b8c419a4978b8de2774d5ba265c00e2debc7e23f5e24e79097c8afdbe2",
+  "src/stratppi_ladder.py": "6db86758f69272c2e4fd550f07d5df6fca872dac541e5479ac7d0a42880e81d5",
+  "src/transfer_study.py": "3d8cabb48d2761de18fd171304dca010e68514509a68b2376f8128ec3aa6ff61",
+  "tests/test_amendment4.py": "42c6b3324c5ceb031a678339f1a4cd3b615ef21e21289e8769ea6e35c9e48a15"
+ }
+}

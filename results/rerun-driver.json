@@ -1,0 +1,21 @@
+{
+ "environment": "fresh uv venv from environment/uv.lock (uv sync --frozen --no-cache), UV_NO_CACHE=1, PYTHONDONTWRITEBYTECODE=1, PYTHONPYCACHEPREFIX in the new env dir",
+ "python": "./rerun-env/.venv/bin/python",
+ "packages": [],
+ "steps": [
+  {
+   "cmd": [
+    "uv",
+    "sync",
+    "--frozen",
+    "--no-cache",
+    "-p",
+    "3.13"
+   ],
+   "cwd": "./rerun-env",
+   "log": "results/rerun-logs/uv-sync.log",
+   "exit_code": -15,
+   "seconds": 457.7
+  }
+ ]
+}

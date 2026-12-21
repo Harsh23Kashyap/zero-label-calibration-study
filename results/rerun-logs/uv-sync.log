@@ -1,0 +1,13 @@
+Using CPython 3.13.14
+Creating virtual environment at: .venv
+Downloading pygments (1.2MiB)
+Downloading scikit-learn (7.9MiB)
+Downloading scipy (19.5MiB)
+Downloading statsmodels (11.0MiB)
+Downloading numpy (5.3MiB)
+Downloading numba (2.6MiB)
+Downloading llvmlite (38.7MiB)
+Downloading pandas (10.7MiB)
+ Downloaded pygments
+ Downloaded numba
+ Downloaded numpy

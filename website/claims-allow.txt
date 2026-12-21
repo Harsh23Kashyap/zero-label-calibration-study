@@ -1,0 +1,6 @@
+# Structural numbers only: the venue year, the arXiv identifiers and licence versions in the sources list.
+2024
+2406.04291
+2405.06034
+2.0
+1.1

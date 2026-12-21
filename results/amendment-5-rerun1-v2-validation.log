@@ -1,0 +1,28 @@
+PASS ratings.csv sha256 equals the environment/README value
+PASS receipt: exit 0 and the input hash is ratings.csv
+PASS seals: protocol and amendment-1 to amendment-5 intact
+PASS 19 randomly labeled systems: 3,610 rows and 1,000 labels each
+PASS P1: 20 runs, every tally, pooled numbers, seed ranges and the decision rule recomputed exactly
+PASS P2: replay equals the sealed per-seed check-then-act values (max abs diff 0), budgets, paired identities, per-target and aggregate numbers, interval, worst targets, GLIDE counts and verdicts recomputed exactly
+PASS P3: 190 runs, truths from the 1,000 labels, every tally, pooled and per-system numbers and the three smallest-n rules recomputed exactly
+PASS P4: transfer widths from the sealed zero-label file, formula n_eq (sealed and this run), predicted over observed, slopes, empirical n_eq, medians and verdicts recomputed exactly
+PASS summary.json equals the detail files; not a smoke run; all four stages done
+PASS P1 fresh draws: RTR-10 proportional and SRS mean width and coverage within 4.5 sigma (first and paper)
+PASS P2 fresh draws: budget-matched StratPPI at 76 and 126 labels, mean coverage over 17 targets within 4.5 sigma and mean width within 4.5 sigma (first and paper)
+PASS P3 fresh draws: pooled matched-truth coverage at n = 76, 126 and 500 on all 19 systems within 5 sigma (first and paper)
+PASS P4 fresh draws: mean width at n = 78 and 300 on all 17 targets within 4.5 sigma (first and paper)
+REJECTED reorder: swap the n = 78 and n = 100 widths of Post-3 in the P4 curve
+REJECTED reorder: swap the budget-matched blocks of two P2 runs
+REJECTED score change: one P1 run's paper-corner covered count -3 (tally kept consistent)
+REJECTED score change: P2 m = 50 paired difference +0.002
+REJECTED score change: P3 paper n = 126 pooled coverage -0.002
+REJECTED score change: P4 empirical labels-equivalent median 78.93 to 78.0
+REJECTED membership change: Post-3 n = 126 removed from the P3 runs
+REJECTED membership change: Post-3 relabelled RTR-1 in the P2 runs
+REJECTED label flip: one human label of Post-3
+REJECTED score change: one replayed fallback coverage +0.001
+REJECTED count change: P3 GLIDE failures at n = 25 set to 0
+REJECTED verdict change: P2 m = 100 first implementation
+REJECTED verdict change: first implementation said to reach nominal at n = 126
+REJECTED hash change: ratings.csv bytes altered
+passed=True checks 13/13 corruptions 14/14

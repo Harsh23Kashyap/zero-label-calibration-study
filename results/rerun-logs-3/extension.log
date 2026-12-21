@@ -1,0 +1,15 @@
+{
+ "ran": true,
+ "run": "rerun-extension-run3",
+ "exit_code": 0,
+ "seconds": 884.43,
+ "failure_kept": false,
+ "outputs": [
+  "results/rerun-extension-run3/summary.json",
+  "results/rerun-extension-run3/zero_label_per_target.json",
+  "results/rerun-extension-run3/labeled_per_target.json",
+  "results/rerun-extension-run3/progress.jsonl"
+ ],
+ "receipt": "results/rerun-extension-run3.receipt.json.gz",
+ "stdout_tail": "primary: covered 16/17 (Wilson 0.73 to 0.99), mean width 0.1440\n"
+}

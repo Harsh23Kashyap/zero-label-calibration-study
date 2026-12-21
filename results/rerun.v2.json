@@ -1,0 +1,86 @@
+{
+ "label": "clean rerun",
+ "environment": "fresh uv venv from environment/uv.lock (uv sync --frozen --no-cache), UV_NO_CACHE=1, PYTHONDONTWRITEBYTECODE=1, PYTHONPYCACHEPREFIX in the new env dir",
+ "python": "rerun-env-a2-1/.venv/bin/python",
+ "commands": [
+  {
+   "step": "uv sync",
+   "cmd": "uv sync --frozen --no-cache -p 3.13",
+   "exit_code": 0,
+   "seconds": 175.9,
+   "log": "results/rerun-logs-a2-1/uv-sync.log"
+  },
+  {
+   "step": "tests",
+   "cmd": "rerun-env-a2-1/.venv/bin/python -m pytest -q -p no:cacheprovider tests",
+   "exit_code": 0,
+   "seconds": 236.8,
+   "log": "results/rerun-logs-a2-1/tests.log"
+  },
+  {
+   "step": "amendment-1",
+   "cmd": "rerun-env-a2-1/.venv/bin/python scripts/amendment1.py ../../cache/datasets/attributed-qa/ratings.csv results/rerun-amendment-1-run1",
+   "exit_code": 0,
+   "seconds": 417.2,
+   "log": "results/rerun-amendment-1-run1.receipt.json.gz"
+  },
+  {
+   "step": "amendment-2",
+   "cmd": "rerun-env-a2-1/.venv/bin/python scripts/run_amendment2.py ../../cache/datasets/attributed-qa/ratings.csv amendment-2-rerun1",
+   "exit_code": 0,
+   "seconds": 3352.0,
+   "log": "results/rerun-logs-a2-1/amendment-2.log"
+  }
+ ],
+ "launched_with": "cd ../../toolkit && python3 -m prt heavy -- python3 ./validate/clean_rerun_a2.py ../../cache/datasets/attributed-qa/ratings.csv 1",
+ "compared": [
+  "results/rerun-amendment-1-run1/control50_fixed.json",
+  "results/rerun-amendment-1-run1/progress.jsonl",
+  "results/amendment-2-rerun1/summary.json",
+  "results/amendment-2-rerun1/exactness.json",
+  "results/amendment-2-rerun1/family_blocked.json",
+  "results/amendment-2-rerun1/question_split.json",
+  "results/amendment-2-rerun1/stratppi_audit.json",
+  "results/amendment-2-rerun1/cluster_bootstrap.json",
+  "results/amendment-2-rerun1/progress.jsonl",
+  "results/rerun-extension-run3/summary.json",
+  "results/rerun-extension-run3/zero_label_per_target.json",
+  "results/rerun-extension-run3/labeled_per_target.json",
+  "results/rerun-extension-run3/progress.jsonl",
+  "results/rerun-baseline-dev-run3/summary.json",
+  "results/rerun-baseline-dev-run3/progress.jsonl",
+  "results/rerun-baseline-diag-run3/diag.json",
+  "results/rerun-dev-check-run3/dev_check.json",
+  "results/rerun-diag-control50-run3/control50_nan.json"
+ ],
+ "leaf_values_compared": 12603,
+ "excluded_fields": [
+  "elapsed_s",
+  "log file warnings",
+  "receipt seconds and stderr",
+  "receipt timings",
+  "run record started, finished, command",
+  "seconds"
+ ],
+ "tolerances": {
+  "all compared values": "exact (same lockfile, fixed seeds); NaN equals NaN; types must match"
+ },
+ "matched": true,
+ "differences": [],
+ "records": [
+  {
+   "record": "results/rerun-amendment-2.json",
+   "sha256": "c881db9af45fdeae1b03a4a1fda428ecec225146d62225a6d9959fee54deefd8",
+   "matched": true,
+   "leaf_values_compared": 6434,
+   "covers": "AMENDMENT-1 (amendment-1-run1) and AMENDMENT-2 (amendment-2-run1), rerun on 10 Dec in rerun-env-a2-1/"
+  },
+  {
+   "record": "results/rerun.v1.json",
+   "sha256": "e9d599e7312a0126878219c28a124a9ef7c3a3fbfc025517cee0c32b60241190",
+   "matched": true,
+   "leaf_values_compared": 6169,
+   "covers": "the first delivery: extension-run1, baseline-dev-run1, baseline-diag-run1, dev-check-run1 and diag-control50-run1, rerun on 9 Dec (attempt 3); its venv rerun-env-3/ was not copied when the package was reopened, and its compared outputs, logs and receipts stay in results/"
+  }
+ ]
+}

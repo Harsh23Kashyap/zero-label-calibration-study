@@ -1,0 +1,18 @@
+started 2026-12-08T19:56:04Z
+{
+ "ran": true,
+ "run": "extension-run1",
+ "exit_code": 0,
+ "seconds": 293.179,
+ "failure_kept": false,
+ "outputs": [
+  "results/extension-run1/summary.json",
+  "results/extension-run1/zero_label_per_target.json",
+  "results/extension-run1/labeled_per_target.json",
+  "results/extension-run1/progress.jsonl"
+ ],
+ "receipt": "results/extension-run1.receipt.json.gz",
+ "stdout_tail": "primary: covered 16/17 (Wilson 0.73 to 0.99), mean width 0.1440\n"
+}
+exit 0
+finished 2026-12-08T20:16:53Z

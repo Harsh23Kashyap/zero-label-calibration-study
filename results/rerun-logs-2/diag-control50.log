@@ -1,0 +1,14 @@
+./src/ppi_core.py:85: RuntimeWarning: Degrees of freedom <= 0 for slice
+  cov = np.cov(y, f_lab, ddof=1)[0, 1]
+./rerun-env-2/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+./src/ppi_core.py:132: RuntimeWarning: Mean of empty slice
+  est += w * (lam * fuk.mean() + (yk - lam * flk).mean())
+Traceback (most recent call last):
+  File "./scripts/diag_control50.py", line 61, in <module>
+    main()
+    ~~~~^^
+  File "./scripts/diag_control50.py", line 55, in main
+    with open(os.path.join(out, "control50_nan.json"), "x") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device: './results/rerun-diag-control50-run2/control50_nan.json'

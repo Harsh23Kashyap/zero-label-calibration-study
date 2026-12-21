@@ -1,0 +1,4304 @@
+{
+ "primary_all_sources_K5": [
+  {
+   "target": "LLM-as-retriever",
+   "truth": 0.46,
+   "n_sources": 18,
+   "sources": [
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.43571338285914174,
+    "error": -0.02428661714085828,
+    "inner_rms": 0.035155861954573014,
+    "intervals": {
+     "naive": {
+      "lo": 0.43092896884858256,
+      "hi": 0.4404977968697009,
+      "width": 0.009568828021118359,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.3618536576351079,
+      "hi": 0.5095731080831756,
+      "width": 0.14771945044806767,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.30896316672886404,
+      "hi": 0.5624635989894194,
+      "width": 0.2535004322605554,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.42294332586513583,
+    "error": -0.03705667413486419,
+    "inner_rms": 0.0481395409369883,
+    "intervals": {
+     "naive": {
+      "lo": 0.4177981227673924,
+      "hi": 0.42808852896287924,
+      "width": 0.010290406195486823,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.32180590330353137,
+      "hi": 0.5240807484267402,
+      "width": 0.20227484512320887,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.26655736926488816,
+      "hi": 0.5793292824653835,
+      "width": 0.31277191320049536,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post+auto_ais_reranking",
+   "truth": 0.59,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.71780948997481,
+    "error": 0.12780948997481,
+    "inner_rms": 0.017407065349205646,
+    "intervals": {
+     "naive": {
+      "lo": 0.712893947541175,
+      "hi": 0.722725032408445,
+      "width": 0.009831084867270024,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.6812386027267477,
+      "hi": 0.7543803772228722,
+      "width": 0.07314177449612447,
+      "covers": false
+     },
+     "rank_max": {
+      "lo": 0.6610756009364234,
+      "hi": 0.7745433790131966,
+      "width": 0.11346777807677322,
+      "covers": false
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.7479619880132949,
+    "error": 0.15796198801329497,
+    "inner_rms": 0.03043244196834568,
+    "intervals": {
+     "naive": {
+      "lo": 0.7428955353559746,
+      "hi": 0.7530284406706153,
+      "width": 0.010132905314640617,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.6840257999436411,
+      "hi": 0.8118981760829488,
+      "width": 0.1278723761393077,
+      "covers": false
+     },
+     "rank_max": {
+      "lo": 0.642661416403858,
+      "hi": 0.8532625596227319,
+      "width": 0.2106011432188739,
+      "covers": false
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-1",
+   "truth": 0.478,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.463764216683351,
+    "error": -0.014235783316648987,
+    "inner_rms": 0.03544682940241413,
+    "intervals": {
+     "naive": {
+      "lo": 0.45874925151964724,
+      "hi": 0.46877918184705475,
+      "width": 0.01002993032740751,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.38929319153515507,
+      "hi": 0.5382352418315469,
+      "width": 0.14894205029639185,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.33644236781927006,
+      "hi": 0.5910860655474319,
+      "width": 0.25464369772816187,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.45366738151349006,
+    "error": -0.024332618486509916,
+    "inner_rms": 0.04861590210288217,
+    "intervals": {
+     "naive": {
+      "lo": 0.4485327588097697,
+      "hi": 0.4588020042172104,
+      "width": 0.010269245407440675,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.3515291612793443,
+      "hi": 0.5558056017476358,
+      "width": 0.20427644046829152,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.29657234441271485,
+      "hi": 0.6107624186142653,
+      "width": 0.31419007420155043,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-2",
+   "truth": 0.491,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.4880470712942353,
+    "error": -0.0029529287057646902,
+    "inner_rms": 0.035497263453049314,
+    "intervals": {
+     "naive": {
+      "lo": 0.48263390403688844,
+      "hi": 0.49346023855158216,
+      "width": 0.010826334514693725,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.4134700881374813,
+      "hi": 0.5626240544509893,
+      "width": 0.14915396631350797,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.36043290597713973,
+      "hi": 0.6156612366113309,
+      "width": 0.25522833063419115,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.47289071713792774,
+    "error": -0.01810928286207225,
+    "inner_rms": 0.04877592756731767,
+    "intervals": {
+     "naive": {
+      "lo": 0.46776669343813226,
+      "hi": 0.4780147408377232,
+      "width": 0.010248047399590954,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.37041629587854963,
+      "hi": 0.5753651383973059,
+      "width": 0.20494884251875622,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.31544886876396405,
+      "hi": 0.6303325655118914,
+      "width": 0.3148836967479274,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-3",
+   "truth": 0.469,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.44438640063116175,
+    "error": -0.024613599368838224,
+    "inner_rms": 0.03510393540732494,
+    "intervals": {
+     "naive": {
+      "lo": 0.4392603881899703,
+      "hi": 0.4495124130723532,
+      "width": 0.01025202488238286,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.370635769034715,
+      "hi": 0.5181370322276084,
+      "width": 0.14750126319289342,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.31786511719956,
+      "hi": 0.5709076840627635,
+      "width": 0.2530425668632035,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.4259252516426259,
+    "error": -0.04307474835737407,
+    "inner_rms": 0.04784308419268146,
+    "intervals": {
+     "naive": {
+      "lo": 0.42079141967912104,
+      "hi": 0.43105908360613077,
+      "width": 0.01026766392700973,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.3254106615891138,
+      "hi": 0.526439841696138,
+      "width": 0.2010291801070242,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.26987466759966977,
+      "hi": 0.581975835685582,
+      "width": 0.3121011680859122,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-4",
+   "truth": 0.486,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.46679928439816964,
+    "error": -0.019200715601830343,
+    "inner_rms": 0.035174929701481346,
+    "intervals": {
+     "naive": {
+      "lo": 0.46119244318599806,
+      "hi": 0.47240612561034123,
+      "width": 0.011213682424343174,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.3928994993243984,
+      "hi": 0.5406990694719409,
+      "width": 0.14779957014754252,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3404308858967062,
+      "hi": 0.5931676828996331,
+      "width": 0.25273679700292684,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.4413735055155209,
+    "error": -0.044626494484479085,
+    "inner_rms": 0.047759089427943234,
+    "intervals": {
+     "naive": {
+      "lo": 0.436245259457105,
+      "hi": 0.4465017515739368,
+      "width": 0.010256492116831772,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.3410353819145122,
+      "hi": 0.5417116291165296,
+      "width": 0.20067624720201738,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.28540939648893593,
+      "hi": 0.5973376145421059,
+      "width": 0.31192821805316995,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-5",
+   "truth": 0.494,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.491008162890633,
+    "error": -0.0029918371093670126,
+    "inner_rms": 0.035478564881119695,
+    "intervals": {
+     "naive": {
+      "lo": 0.48629919843610653,
+      "hi": 0.49571712734515944,
+      "width": 0.009417928909052908,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.4164704639757669,
+      "hi": 0.565545861805499,
+      "width": 0.14907539782973211,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.36352280865834075,
+      "hi": 0.6184935171229252,
+      "width": 0.2549707084645845,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.492307922985505,
+    "error": -0.0016920770144949748,
+    "inner_rms": 0.048972163954736615,
+    "intervals": {
+     "naive": {
+      "lo": 0.4871396298592244,
+      "hi": 0.49747621611178566,
+      "width": 0.010336586252561286,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.38942122437470117,
+      "hi": 0.5951946215963089,
+      "width": 0.2057733972216077,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3339511838831934,
+      "hi": 0.6506646620878167,
+      "width": 0.3167134782046233,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-6",
+   "truth": 0.556,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.5396266260582493,
+    "error": -0.016373373941750757,
+    "inner_rms": 0.035361308176897935,
+    "intervals": {
+     "naive": {
+      "lo": 0.5340827960748621,
+      "hi": 0.5451704560416365,
+      "width": 0.01108765996677441,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.46533527433764876,
+      "hi": 0.6139179777788498,
+      "width": 0.14858270344120106,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.41238053522592766,
+      "hi": 0.6668727168905709,
+      "width": 0.25449218166464327,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5323017230267757,
+    "error": -0.023698276973224353,
+    "inner_rms": 0.04863438825307545,
+    "intervals": {
+     "naive": {
+      "lo": 0.5271783294754615,
+      "hi": 0.5374251165780899,
+      "width": 0.010246787102628385,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.43012466483224965,
+      "hi": 0.6344787812213017,
+      "width": 0.2043541163890521,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.37517133562495053,
+      "hi": 0.6894321104286009,
+      "width": 0.31426077480365033,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": false
+  },
+  {
+   "target": "Post-7",
+   "truth": 0.474,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.4637933688131035,
+    "error": -0.010206631186896464,
+    "inner_rms": 0.03539057233406439,
+    "intervals": {
+     "naive": {
+      "lo": 0.4591978006103793,
+      "hi": 0.46838893701582773,
+      "width": 0.009191136405448441,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.3894405353797229,
+      "hi": 0.5381462022464841,
+      "width": 0.14870566686676123,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.33652982510144924,
+      "hi": 0.5910569125247578,
+      "width": 0.25452708742330854,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.46393021768843273,
+    "error": -0.010069782311567244,
+    "inner_rms": 0.04891276500083735,
+    "intervals": {
+     "naive": {
+      "lo": 0.4587620713646631,
+      "hi": 0.46909836401220234,
+      "width": 0.010336292647539214,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.36116831164904306,
+      "hi": 0.5666921237278224,
+      "width": 0.20552381207877934,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.30604034761196414,
+      "hi": 0.6218200877649014,
+      "width": 0.31577974015293725,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-8",
+   "truth": 0.519,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.52637724586642,
+    "error": 0.007377245866419968,
+    "inner_rms": 0.03523269982716745,
+    "intervals": {
+     "naive": {
+      "lo": 0.5207556531924548,
+      "hi": 0.5319988385403852,
+      "width": 0.011243185347930451,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.45235609026232726,
+      "hi": 0.6003984014705127,
+      "width": 0.14804231120818545,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3987080466956603,
+      "hi": 0.6540464450371797,
+      "width": 0.2553383983415194,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5142472637000179,
+    "error": -0.004752736299982074,
+    "inner_rms": 0.04896027914302407,
+    "intervals": {
+     "naive": {
+      "lo": 0.5091066526143022,
+      "hi": 0.5193878747857337,
+      "width": 0.010281222171431459,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.41138553415208506,
+      "hi": 0.6171089932479508,
+      "width": 0.2057234590958657,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3560610876538636,
+      "hi": 0.6724334397461723,
+      "width": 0.31637235209230874,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR+auto_ais_reranking",
+   "truth": 0.714,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.760489842981979,
+    "error": 0.046489842981979,
+    "inner_rms": 0.03411949612934131,
+    "intervals": {
+     "naive": {
+      "lo": 0.7551616593575544,
+      "hi": 0.7658180266064035,
+      "width": 0.010656367248849108,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.688807441561927,
+      "hi": 0.832172244402031,
+      "width": 0.143364802840104,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.6271649275445388,
+      "hi": 0.8938147584194192,
+      "width": 0.26664983087488037,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.8101999038444716,
+    "error": 0.09619990384447163,
+    "inner_rms": 0.04303926890254324,
+    "intervals": {
+     "naive": {
+      "lo": 0.8051046759953723,
+      "hi": 0.8152951316935709,
+      "width": 0.010190455698198653,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.7197777552112578,
+      "hi": 0.9006220524776855,
+      "width": 0.1808442972664277,
+      "covers": false
+     },
+     "rank_max": {
+      "lo": 0.6463878840750968,
+      "hi": 0.9740119236138464,
+      "width": 0.3276240395387495,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-10",
+   "truth": 0.655,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.6489413100066339,
+    "error": -0.006058689993366118,
+    "inner_rms": 0.03553612596159068,
+    "intervals": {
+     "naive": {
+      "lo": 0.6433035169723557,
+      "hi": 0.6545791030409122,
+      "width": 0.011275586068556498,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.5742826797491463,
+      "hi": 0.7235999402641216,
+      "width": 0.1493172605149753,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.5209716976539746,
+      "hi": 0.7769109223592933,
+      "width": 0.2559392247053187,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.6643560143381061,
+    "error": 0.009356014338106067,
+    "inner_rms": 0.04892112757781897,
+    "intervals": {
+     "naive": {
+      "lo": 0.6592465842400368,
+      "hi": 0.6694654444361754,
+      "width": 0.010218860196138602,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.5615765391764226,
+      "hi": 0.7671354894997896,
+      "width": 0.20555895032336702,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.5053835921263616,
+      "hi": 0.8233284365498506,
+      "width": 0.3179448444234889,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": false
+  },
+  {
+   "target": "RTR-11",
+   "truth": 0.51,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.49311241241469883,
+    "error": -0.016887587585301178,
+    "inner_rms": 0.03557205786361313,
+    "intervals": {
+     "naive": {
+      "lo": 0.48876858233967235,
+      "hi": 0.4974562424897253,
+      "width": 0.008687660150052956,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.4183782920323045,
+      "hi": 0.5678465327970932,
+      "width": 0.1494682407647887,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3655371692181685,
+      "hi": 0.6206876556112292,
+      "width": 0.2551504863930607,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.49853721665669853,
+    "error": -0.011462783343301475,
+    "inner_rms": 0.048894669570452555,
+    "intervals": {
+     "naive": {
+      "lo": 0.4933922542341956,
+      "hi": 0.5036821790792014,
+      "width": 0.010289924845005849,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.39581332770583194,
+      "hi": 0.6012611056075652,
+      "width": 0.20544777790173324,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.34072497512069816,
+      "hi": 0.656349458192699,
+      "width": 0.3156244830720008,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-12",
+   "truth": 0.633,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.6264268476475493,
+    "error": -0.006573152352450706,
+    "inner_rms": 0.03557348361851468,
+    "intervals": {
+     "naive": {
+      "lo": 0.6210435897738396,
+      "hi": 0.631810105521259,
+      "width": 0.010766515747419492,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.5516897318652583,
+      "hi": 0.7011639634298403,
+      "width": 0.14947423156458206,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4986643115982675,
+      "hi": 0.7541893836968311,
+      "width": 0.25552507209856357,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.6371467667920397,
+    "error": 0.0041467667920397355,
+    "inner_rms": 0.048963528682394425,
+    "intervals": {
+     "naive": {
+      "lo": 0.6320321904652637,
+      "hi": 0.6422613431188158,
+      "width": 0.010229152653552065,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.534278210215223,
+      "hi": 0.7400153233688564,
+      "width": 0.2057371131536334,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4784646432051535,
+      "hi": 0.795828890378926,
+      "width": 0.31736424717377254,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-2",
+   "truth": 0.26,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.2652312470618716,
+    "error": 0.005231247061871613,
+    "inner_rms": 0.03576245278209083,
+    "intervals": {
+     "naive": {
+      "lo": 0.26203044120502833,
+      "hi": 0.2684320529187149,
+      "width": 0.0064016117136865835,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.19009712179889757,
+      "hi": 0.34036537232484565,
+      "width": 0.15026825052594808,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.13563822250853186,
+      "hi": 0.3948242716152114,
+      "width": 0.25918604910667953,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.2625964939843402,
+    "error": 0.002596493984340198,
+    "inner_rms": 0.04896982723867197,
+    "intervals": {
+     "naive": {
+      "lo": 0.2574084081612424,
+      "hi": 0.26778457980743803,
+      "width": 0.010376171646195642,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.1597147046318183,
+      "hi": 0.3654782833368621,
+      "width": 0.2057635787050438,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.1040007633093381,
+      "hi": 0.4211922246593423,
+      "width": 0.3171914613500042,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-4",
+   "truth": 0.485,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.45034689213714807,
+    "error": -0.03465310786285192,
+    "inner_rms": 0.035070461887569314,
+    "intervals": {
+     "naive": {
+      "lo": 0.445998443314903,
+      "hi": 0.4546953409593931,
+      "width": 0.00869689764449011,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.3766665857961204,
+      "hi": 0.5240271984781758,
+      "width": 0.14736061268205541,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3227826148647658,
+      "hi": 0.5779111694095304,
+      "width": 0.2551285545447646,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.4489301452794604,
+    "error": -0.036069854720539585,
+    "inner_rms": 0.04818374629530118,
+    "intervals": {
+     "naive": {
+      "lo": 0.44381008266857724,
+      "hi": 0.45405020789034356,
+      "width": 0.010240125221766316,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.3476998507062797,
+      "hi": 0.5501604398526412,
+      "width": 0.2024605891463615,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.2924891956468355,
+      "hi": 0.6053710949120853,
+      "width": 0.3128818992652498,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-6",
+   "truth": 0.538,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.5286358434026543,
+    "error": -0.009364156597345685,
+    "inner_rms": 0.035544218331870096,
+    "intervals": {
+     "naive": {
+      "lo": 0.5236844817261508,
+      "hi": 0.5335872050791579,
+      "width": 0.009902723353007126,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.4539602117060889,
+      "hi": 0.6033114750992198,
+      "width": 0.14935126339313087,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4009569878873257,
+      "hi": 0.656314698917983,
+      "width": 0.2553577110306573,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5313488205087018,
+    "error": -0.006651179491298231,
+    "inner_rms": 0.04894723158715228,
+    "intervals": {
+     "naive": {
+      "lo": 0.5262144696040999,
+      "hi": 0.5364831714133037,
+      "width": 0.010268701809203806,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.42851450285847126,
+      "hi": 0.6341831381589323,
+      "width": 0.2056686353004611,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.37326844005834825,
+      "hi": 0.6894292009590554,
+      "width": 0.3161607609007071,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-8",
+   "truth": 0.6,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.5830716462308025,
+    "error": -0.016928353769197435,
+    "inner_rms": 0.03540859720090923,
+    "intervals": {
+     "naive": {
+      "lo": 0.5777410818720284,
+      "hi": 0.5884022105895766,
+      "width": 0.010661128717548207,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.5086809439573952,
+      "hi": 0.6574623485042099,
+      "width": 0.14878140454681477,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4559925441982007,
+      "hi": 0.7101507482634044,
+      "width": 0.25415820406520373,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5845964906046323,
+    "error": -0.01540350939536772,
+    "inner_rms": 0.04883074467387611,
+    "intervals": {
+     "naive": {
+      "lo": 0.5794855637984082,
+      "hi": 0.5897074174108563,
+      "width": 0.010221853612448095,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.48200690287790326,
+      "hi": 0.6871860783313612,
+      "width": 0.20517917545345798,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.42700385609320524,
+      "hi": 0.7421891251160593,
+      "width": 0.31518526902285404,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-9",
+   "truth": 0.587,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8"
+   ],
+   "strat": {
+    "estimate": 0.5824885062302594,
+    "error": -0.004511493769740582,
+    "inner_rms": 0.03565824964172763,
+    "intervals": {
+     "naive": {
+      "lo": 0.5774380769144023,
+      "hi": 0.5875389355461165,
+      "width": 0.010100858631714171,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.5075733036415367,
+      "hi": 0.657403708818982,
+      "width": 0.14983040517744528,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.45434150333460877,
+      "hi": 0.71063550912591,
+      "width": 0.25629400579130124,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5937388509028225,
+    "error": 0.006738850902822557,
+    "inner_rms": 0.04894652400293386,
+    "intervals": {
+     "naive": {
+      "lo": 0.5886151999831241,
+      "hi": 0.598862501822521,
+      "width": 0.010247301839396927,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.49090601983187176,
+      "hi": 0.6965716819737733,
+      "width": 0.20566566214190152,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.43491227680821465,
+      "hi": 0.7525654249974304,
+      "width": 0.31765314818921575,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  }
+ ],
+ "no_judge_reranked_sources_K5": [
+  {
+   "target": "LLM-as-retriever",
+   "truth": 0.46,
+   "n_sources": 16,
+   "sources": [
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.44568338117956474,
+    "error": -0.014316618820435278,
+    "inner_rms": 0.010677988473033676,
+    "intervals": {
+     "naive": {
+      "lo": 0.4406964444233217,
+      "hi": 0.4506703179358078,
+      "width": 0.009973873512486131,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.42304705683055716,
+      "hi": 0.4683197055285723,
+      "width": 0.04527264869801517,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4200764384505222,
+      "hi": 0.47129032390860726,
+      "width": 0.05121388545808503,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.43774859134266897,
+    "error": -0.02225140865733105,
+    "inner_rms": 0.016720211331601165,
+    "intervals": {
+     "naive": {
+      "lo": 0.43240912213759886,
+      "hi": 0.4430880605477391,
+      "width": 0.010678938410140226,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.4023033267367084,
+      "hi": 0.47319385594862956,
+      "width": 0.07089052921192118,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4063642527724313,
+      "hi": 0.4691329299129066,
+      "width": 0.06276867714047529,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post+auto_ais_reranking",
+   "truth": 0.59,
+   "n_sources": 17,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.7233249154374402,
+    "error": 0.13332491543744018,
+    "inner_rms": 0.01087696964116429,
+    "intervals": {
+     "naive": {
+      "lo": 0.7184149659658159,
+      "hi": 0.7282348649090644,
+      "width": 0.009819898943248528,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.7003765154488917,
+      "hi": 0.7462733154259886,
+      "width": 0.04589679997709695,
+      "covers": false
+     },
+     "rank_max": {
+      "lo": 0.6986806396117715,
+      "hi": 0.7479691912631088,
+      "width": 0.049288551651337276,
+      "covers": false
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.7538120197693747,
+    "error": 0.16381201976937476,
+    "inner_rms": 0.017088421523717708,
+    "intervals": {
+     "naive": {
+      "lo": 0.7486436253769274,
+      "hi": 0.758980414161822,
+      "width": 0.010336788784894635,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.717758601838053,
+      "hi": 0.7898654377006965,
+      "width": 0.07210683586264355,
+      "covers": false
+     },
+     "rank_max": {
+      "lo": 0.7239409893127602,
+      "hi": 0.7836830502259893,
+      "width": 0.05974206091322909,
+      "covers": false
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-1",
+   "truth": 0.478,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.47458384701979106,
+    "error": -0.0034161529802089197,
+    "inner_rms": 0.011240422678867233,
+    "intervals": {
+     "naive": {
+      "lo": 0.46935124530987204,
+      "hi": 0.4798164487297101,
+      "width": 0.010465203419838032,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.4507552154173736,
+      "hi": 0.4984124786222085,
+      "width": 0.04765726320483488,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4495858345002869,
+      "hi": 0.49958185953929524,
+      "width": 0.04999602503900835,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.4685563578834466,
+    "error": -0.009443642116553408,
+    "inner_rms": 0.017513835955233575,
+    "intervals": {
+     "naive": {
+      "lo": 0.4632302989583051,
+      "hi": 0.47388241680858806,
+      "width": 0.010652117850282972,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.43142868423225517,
+      "hi": 0.5056840315346379,
+      "width": 0.07425534730238276,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4379756438804734,
+      "hi": 0.49913707188641976,
+      "width": 0.06116142800594637,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-2",
+   "truth": 0.491,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.4995729212471703,
+    "error": 0.008572921247170295,
+    "inner_rms": 0.011043371878446387,
+    "intervals": {
+     "naive": {
+      "lo": 0.49392235852398714,
+      "hi": 0.5052234839703534,
+      "width": 0.0113011254463663,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.4761620186807808,
+      "hi": 0.5229838238135598,
+      "width": 0.046821805132779004,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4752529251307527,
+      "hi": 0.5238929173635879,
+      "width": 0.048639992232835216,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.4878206365054134,
+    "error": -0.0031793634945865845,
+    "inner_rms": 0.01766427820283985,
+    "intervals": {
+     "naive": {
+      "lo": 0.48250776051954797,
+      "hi": 0.49313351249127885,
+      "width": 0.010625751971730879,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.45037403953629473,
+      "hi": 0.5252672334745321,
+      "width": 0.07489319393823735,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4576329752787205,
+      "hi": 0.5180082977321063,
+      "width": 0.06037532245338584,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-3",
+   "truth": 0.469,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.45490299621745417,
+    "error": -0.014097003782545803,
+    "inner_rms": 0.010642979854774215,
+    "intervals": {
+     "naive": {
+      "lo": 0.4495508062934141,
+      "hi": 0.46025518614149424,
+      "width": 0.010704379848080148,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.4323408868238133,
+      "hi": 0.47746510561109506,
+      "width": 0.04512421878728179,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4292601280968218,
+      "hi": 0.48054586433808655,
+      "width": 0.05128573624126476,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.44069092452658987,
+    "error": -0.028309075473410106,
+    "inner_rms": 0.016095552895666703,
+    "intervals": {
+     "naive": {
+      "lo": 0.4353650885627529,
+      "hi": 0.4460167604904268,
+      "width": 0.010651671927673911,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.40656987664917,
+      "hi": 0.47481197240400974,
+      "width": 0.06824209575483975,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4089264970580884,
+      "hi": 0.4724553519950913,
+      "width": 0.06352885493700289,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-4",
+   "truth": 0.486,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.47802720708814955,
+    "error": -0.007972792911850435,
+    "inner_rms": 0.011035974600585132,
+    "intervals": {
+     "naive": {
+      "lo": 0.47216381629524573,
+      "hi": 0.4838905978810534,
+      "width": 0.011726781585807644,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.454631986050298,
+      "hi": 0.5014224281260011,
+      "width": 0.046790442075703154,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4526554785710401,
+      "hi": 0.5033989356052591,
+      "width": 0.05074345703421895,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.4561289695433855,
+    "error": -0.02987103045661449,
+    "inner_rms": 0.015905494370352543,
+    "intervals": {
+     "naive": {
+      "lo": 0.45080988785025655,
+      "hi": 0.46144805123651444,
+      "width": 0.010638163386257893,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.4224108277409413,
+      "hi": 0.4898471113458297,
+      "width": 0.0674362836048884,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.42583461735319406,
+      "hi": 0.48642332173357694,
+      "width": 0.060588704380382885,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-5",
+   "truth": 0.494,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.5019696307448394,
+    "error": 0.007969630744839362,
+    "inner_rms": 0.011008995213456569,
+    "intervals": {
+     "naive": {
+      "lo": 0.49707744185058994,
+      "hi": 0.5068618196390887,
+      "width": 0.009784377788498777,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.47863160345273137,
+      "hi": 0.5253076580369473,
+      "width": 0.046676054584215976,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.47743415309314563,
+      "hi": 0.5265051083965331,
+      "width": 0.049070955303387453,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5073458502861985,
+    "error": 0.013345850286198502,
+    "inner_rms": 0.017343084427792577,
+    "intervals": {
+     "naive": {
+      "lo": 0.501979629666413,
+      "hi": 0.512712070905984,
+      "width": 0.010732441239571067,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.4705801537028794,
+      "hi": 0.5441115468695176,
+      "width": 0.07353139316663815,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4781950652182999,
+      "hi": 0.5364966353540971,
+      "width": 0.058301570135797176,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-6",
+   "truth": 0.556,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.5520417769901851,
+    "error": -0.003958223009814965,
+    "inner_rms": 0.01111189869925076,
+    "intervals": {
+     "naive": {
+      "lo": 0.5462686442067731,
+      "hi": 0.557814909773597,
+      "width": 0.011546265566823921,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.5284856040532336,
+      "hi": 0.5755979499271365,
+      "width": 0.047112345873902894,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.5270959957721774,
+      "hi": 0.5769875582081928,
+      "width": 0.049891562436015446,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5471948726961616,
+    "error": -0.008805127303838423,
+    "inner_rms": 0.017536085751270407,
+    "intervals": {
+     "naive": {
+      "lo": 0.5418825428667277,
+      "hi": 0.5525072025255956,
+      "width": 0.010624659658867941,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.5100200315844452,
+      "hi": 0.584369713807878,
+      "width": 0.07434968222343286,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.5166542223677117,
+      "hi": 0.5777355230246115,
+      "width": 0.06108130065689976,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": false
+  },
+  {
+   "target": "Post-7",
+   "truth": 0.474,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.47425182154289425,
+    "error": 0.0002518215428942705,
+    "inner_rms": 0.011191773315468617,
+    "intervals": {
+     "naive": {
+      "lo": 0.46947803652683695,
+      "hi": 0.47902560655895154,
+      "width": 0.009547570032114594,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.4505263219837493,
+      "hi": 0.4979773211020392,
+      "width": 0.04745099911828987,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.44954814439838475,
+      "hi": 0.49895549868740374,
+      "width": 0.04940735428901899,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.4789130285069086,
+    "error": 0.004913028506908612,
+    "inner_rms": 0.017637680028650852,
+    "intervals": {
+     "naive": {
+      "lo": 0.4735466536740834,
+      "hi": 0.4842794033397338,
+      "width": 0.01073274966565041,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.44152281714820274,
+      "hi": 0.5163032398656144,
+      "width": 0.0747804227174117,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.44923312520972125,
+      "hi": 0.5085929318040959,
+      "width": 0.059359806594374676,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-8",
+   "truth": 0.519,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.5388314379675561,
+    "error": 0.019831437967556043,
+    "inner_rms": 0.009838841702378665,
+    "intervals": {
+     "naive": {
+      "lo": 0.5329737306947947,
+      "hi": 0.5446891452403174,
+      "width": 0.011715414545522718,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.5179740253044844,
+      "hi": 0.5596888506306277,
+      "width": 0.041714825326143234,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.5151743244798473,
+      "hi": 0.5624885514552648,
+      "width": 0.04731422697541743,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5292650550843595,
+    "error": 0.010265055084359487,
+    "inner_rms": 0.017482875969262294,
+    "intervals": {
+     "naive": {
+      "lo": 0.523932470745545,
+      "hi": 0.534597639423174,
+      "width": 0.0106651686776289,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.49220301367149244,
+      "hi": 0.5663270964972266,
+      "width": 0.07412408282573413,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4999209652194828,
+      "hi": 0.5586091449492362,
+      "width": 0.058688179729753376,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR+auto_ais_reranking",
+   "truth": 0.714,
+   "n_sources": 17,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.7707338890383866,
+    "error": 0.05673388903838661,
+    "inner_rms": 0.01087696964116429,
+    "intervals": {
+     "naive": {
+      "lo": 0.765520272117689,
+      "hi": 0.7759475059590841,
+      "width": 0.0104272338413951,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.7477854890498381,
+      "hi": 0.793682289026935,
+      "width": 0.04589679997709695,
+      "covers": false
+     },
+     "rank_max": {
+      "lo": 0.7460896132127179,
+      "hi": 0.7953781648640552,
+      "width": 0.049288551651337276,
+      "covers": false
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.8193005716094369,
+    "error": 0.10530057160943695,
+    "inner_rms": 0.017088421523717708,
+    "intervals": {
+     "naive": {
+      "lo": 0.8141321772169896,
+      "hi": 0.8244689660018842,
+      "width": 0.010336788784894635,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.7832471536781151,
+      "hi": 0.8553539895407587,
+      "width": 0.07210683586264355,
+      "covers": false
+     },
+     "rank_max": {
+      "lo": 0.7894295411528225,
+      "hi": 0.8491716020660514,
+      "width": 0.05974206091322887,
+      "covers": false
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-10",
+   "truth": 0.655,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.663371494740221,
+    "error": 0.00837149474022092,
+    "inner_rms": 0.011034620916173396,
+    "intervals": {
+     "naive": {
+      "lo": 0.6575756022584731,
+      "hi": 0.6691673872219688,
+      "width": 0.011591784963495666,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.6399791433851273,
+      "hi": 0.6867638460953146,
+      "width": 0.04678470271018731,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.6394192471982059,
+      "hi": 0.687323742282236,
+      "width": 0.04790449508403016,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.6794666264503297,
+    "error": 0.02446662645032971,
+    "inner_rms": 0.016511784753921913,
+    "intervals": {
+     "naive": {
+      "lo": 0.6741726763313559,
+      "hi": 0.6847605765693036,
+      "width": 0.010587900237947645,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.64446320645089,
+      "hi": 0.7144700464497695,
+      "width": 0.07000683999887958,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.6510136155731218,
+      "hi": 0.7079196373275377,
+      "width": 0.05690602175441595,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": false
+  },
+  {
+   "target": "RTR-11",
+   "truth": 0.51,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.5041055386888736,
+    "error": -0.005894461311126364,
+    "inner_rms": 0.011254980379694851,
+    "intervals": {
+     "naive": {
+      "lo": 0.49964179360200156,
+      "hi": 0.5085692837757457,
+      "width": 0.008927490173744168,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.4802460461393273,
+      "hi": 0.52796503123842,
+      "width": 0.04771898509909267,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.47898334782858143,
+      "hi": 0.5292277295491659,
+      "width": 0.05024438172058443,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5135108629947025,
+    "error": 0.0035108629947024905,
+    "inner_rms": 0.017660076184040398,
+    "intervals": {
+     "naive": {
+      "lo": 0.5081727021244065,
+      "hi": 0.5188490238649985,
+      "width": 0.010676321740592076,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.4760731739075042,
+      "hi": 0.5509485520819009,
+      "width": 0.07487537817439666,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.48374298068498456,
+      "hi": 0.5432787453044204,
+      "width": 0.05953576461943588,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-12",
+   "truth": 0.633,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.6400721614104473,
+    "error": 0.0070721614104473085,
+    "inner_rms": 0.011159147394869147,
+    "intervals": {
+     "naive": {
+      "lo": 0.6345275814226939,
+      "hi": 0.6456167413982007,
+      "width": 0.011089159975506746,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.6164158257132731,
+      "hi": 0.6637284971076215,
+      "width": 0.04731267139434836,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.6159376554545584,
+      "hi": 0.6642066673663363,
+      "width": 0.048269011911777904,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.6522231075388288,
+    "error": 0.019223107538828832,
+    "inner_rms": 0.016969721794835822,
+    "intervals": {
+     "naive": {
+      "lo": 0.6469226608697314,
+      "hi": 0.6575235542079263,
+      "width": 0.010600893338194917,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.616248904379646,
+      "hi": 0.6881973106980117,
+      "width": 0.07194840631836574,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.6234410915534483,
+      "hi": 0.6810051235242094,
+      "width": 0.0575640319707611,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-2",
+   "truth": 0.26,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.2712622919489907,
+    "error": 0.0112622919489907,
+    "inner_rms": 0.010881696687401996,
+    "intervals": {
+     "naive": {
+      "lo": 0.2679363804913797,
+      "hi": 0.2745882034066017,
+      "width": 0.006651822915222039,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.24819412547684885,
+      "hi": 0.2943304584211326,
+      "width": 0.04613633294428374,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.24753253284969068,
+      "hi": 0.29499205104829074,
+      "width": 0.04745951819860006,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.2776626355679207,
+    "error": 0.017662635567920693,
+    "inner_rms": 0.01708285057669337,
+    "intervals": {
+     "naive": {
+      "lo": 0.27227246685430717,
+      "hi": 0.28305280428153423,
+      "width": 0.01078033742722706,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.24144861010458357,
+      "hi": 0.31387666103125783,
+      "width": 0.07242805092667426,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.24878270761573806,
+      "hi": 0.30654256352010334,
+      "width": 0.057759855904365276,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-4",
+   "truth": 0.485,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.46035572417433135,
+    "error": -0.024644275825668638,
+    "inner_rms": 0.009498358791712697,
+    "intervals": {
+     "naive": {
+      "lo": 0.45584600845638734,
+      "hi": 0.46486543989227536,
+      "width": 0.009019431435888015,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.4402201030378748,
+      "hi": 0.4804913453107879,
+      "width": 0.04027124227291312,
+      "covers": false
+     },
+     "rank_max": {
+      "lo": 0.442294976070016,
+      "hi": 0.4784164722786467,
+      "width": 0.0361214962086307,
+      "covers": false
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.46374190298998247,
+    "error": -0.021258097010017518,
+    "inner_rms": 0.016806486818404603,
+    "intervals": {
+     "naive": {
+      "lo": 0.45843314711042027,
+      "hi": 0.46905065886954467,
+      "width": 0.010617511759124398,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.4281137425223544,
+      "hi": 0.49937006345761054,
+      "width": 0.07125632093525613,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.432419889856439,
+      "hi": 0.49506391612352596,
+      "width": 0.06264402626708698,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-6",
+   "truth": 0.538,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.5406556182634193,
+    "error": 0.0026556182634193126,
+    "inner_rms": 0.011211410690110913,
+    "intervals": {
+     "naive": {
+      "lo": 0.5355334126026573,
+      "hi": 0.5457778239241814,
+      "width": 0.010244411321524094,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.5168884893297074,
+      "hi": 0.5644227471971313,
+      "width": 0.047534257867423824,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.51614903553285,
+      "hi": 0.5651622009939887,
+      "width": 0.049013165461138763,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5463541221352057,
+    "error": 0.0083541221352057,
+    "inner_rms": 0.017550847673722007,
+    "intervals": {
+     "naive": {
+      "lo": 0.541029100395315,
+      "hi": 0.5516791438750964,
+      "width": 0.01065004347978138,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.5091479871458574,
+      "hi": 0.5835602571245541,
+      "width": 0.07441226997869665,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.516890130595088,
+      "hi": 0.5758181136753234,
+      "width": 0.05892798308023539,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-8",
+   "truth": 0.6,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.595877754188842,
+    "error": -0.004122245811157943,
+    "inner_rms": 0.011232046217076484,
+    "intervals": {
+     "naive": {
+      "lo": 0.5903626242172623,
+      "hi": 0.6013928841604218,
+      "width": 0.011030259943159537,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.5720668798921635,
+      "hi": 0.6196886284855205,
+      "width": 0.047621748593356994,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.5709778293570642,
+      "hi": 0.6207776790206199,
+      "width": 0.04979984966355566,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5995442111133462,
+    "error": -0.00045578888665376294,
+    "inner_rms": 0.01768302444162746,
+    "intervals": {
+     "naive": {
+      "lo": 0.5942474339135716,
+      "hi": 0.6048409883131208,
+      "width": 0.010593554399549232,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.5620578738932812,
+      "hi": 0.6370305483334112,
+      "width": 0.07497267444013,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.5695274408424451,
+      "hi": 0.6295609813842473,
+      "width": 0.06003354054180221,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-9",
+   "truth": 0.587,
+   "n_sources": 16,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8"
+   ],
+   "strat": {
+    "estimate": 0.5955570815269281,
+    "error": 0.008557081526928134,
+    "inner_rms": 0.01112060760882227,
+    "intervals": {
+     "naive": {
+      "lo": 0.590368391419813,
+      "hi": 0.6007457716340432,
+      "width": 0.01037738021423018,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.5719824465264256,
+      "hi": 0.6191317165274306,
+      "width": 0.047149270001004995,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.571416338332527,
+      "hi": 0.6196978247213292,
+      "width": 0.04828148638880214,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.6088322448345509,
+    "error": 0.02183224483455093,
+    "inner_rms": 0.01675715318132414,
+    "intervals": {
+     "naive": {
+      "lo": 0.6035208222113264,
+      "hi": 0.6141436674577754,
+      "width": 0.010622845246448964,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.5733086670055996,
+      "hi": 0.6443558226635022,
+      "width": 0.07104715565790265,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.5802139394245882,
+      "hi": 0.6374505502445136,
+      "width": 0.05723661081992537,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  }
+ ],
+ "all_sources_K10": [
+  {
+   "target": "LLM-as-retriever",
+   "truth": 0.46,
+   "n_sources": 18,
+   "sources": [
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.43583027544454134,
+    "error": -0.024169724555458683,
+    "inner_rms": 0.03686657548859739,
+    "intervals": {
+     "naive": {
+      "lo": 0.4310559606982104,
+      "hi": 0.4406045901908723,
+      "width": 0.009548629492661886,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.35837647445233706,
+      "hi": 0.5132840764367457,
+      "width": 0.15490760198440862,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.30253371794293116,
+      "hi": 0.5691268329461515,
+      "width": 0.26659311500322036,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.42294332586513583,
+    "error": -0.03705667413486419,
+    "inner_rms": 0.0481395409369883,
+    "intervals": {
+     "naive": {
+      "lo": 0.4177981227673924,
+      "hi": 0.42808852896287924,
+      "width": 0.010290406195486823,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.32180590330353137,
+      "hi": 0.5240807484267402,
+      "width": 0.20227484512320887,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.26655736926488816,
+      "hi": 0.5793292824653835,
+      "width": 0.31277191320049536,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post+auto_ais_reranking",
+   "truth": 0.59,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.7245152653799908,
+    "error": 0.1345152653799908,
+    "inner_rms": 0.018725565696602272,
+    "intervals": {
+     "naive": {
+      "lo": 0.7193060719122824,
+      "hi": 0.7297244588476992,
+      "width": 0.010418386935416857,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.6851743116920175,
+      "hi": 0.7638562190679641,
+      "width": 0.0786819073759466,
+      "covers": false
+     },
+     "rank_max": {
+      "lo": 0.6625090051722586,
+      "hi": 0.7865215255877229,
+      "width": 0.12401252041546429,
+      "covers": false
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.7479619880132949,
+    "error": 0.15796198801329497,
+    "inner_rms": 0.03043244196834568,
+    "intervals": {
+     "naive": {
+      "lo": 0.7428955353559746,
+      "hi": 0.7530284406706153,
+      "width": 0.010132905314640617,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.6840257999436411,
+      "hi": 0.8118981760829488,
+      "width": 0.1278723761393077,
+      "covers": false
+     },
+     "rank_max": {
+      "lo": 0.642661416403858,
+      "hi": 0.8532625596227319,
+      "width": 0.2106011432188739,
+      "covers": false
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-1",
+   "truth": 0.478,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.46335267052440043,
+    "error": -0.014647329475599546,
+    "inner_rms": 0.037209121351822735,
+    "intervals": {
+     "naive": {
+      "lo": 0.4583362825125618,
+      "hi": 0.46836905853623906,
+      "width": 0.010032776023677248,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.38517920737835265,
+      "hi": 0.5415261336704482,
+      "width": 0.15634692629209557,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.32923612397033464,
+      "hi": 0.5974692170784662,
+      "width": 0.2682330931081316,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.45366738151349006,
+    "error": -0.024332618486509916,
+    "inner_rms": 0.04861590210288217,
+    "intervals": {
+     "naive": {
+      "lo": 0.4485327588097697,
+      "hi": 0.4588020042172104,
+      "width": 0.010269245407440675,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.3515291612793443,
+      "hi": 0.5558056017476358,
+      "width": 0.20427644046829152,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.29657234441271485,
+      "hi": 0.6107624186142653,
+      "width": 0.31419007420155043,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-2",
+   "truth": 0.491,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.48959513893803297,
+    "error": -0.001404861061967022,
+    "inner_rms": 0.037317919692374864,
+    "intervals": {
+     "naive": {
+      "lo": 0.4841291937621224,
+      "hi": 0.49506108411394356,
+      "width": 0.010931890351821183,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.41119309896037753,
+      "hi": 0.5679971789156883,
+      "width": 0.15680407995531082,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3549166826434771,
+      "hi": 0.6242735952325889,
+      "width": 0.26935691258911176,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.47289071713792774,
+    "error": -0.01810928286207225,
+    "inner_rms": 0.04877592756731767,
+    "intervals": {
+     "naive": {
+      "lo": 0.46776669343813226,
+      "hi": 0.4780147408377232,
+      "width": 0.010248047399590954,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.37041629587854963,
+      "hi": 0.5753651383973059,
+      "width": 0.20494884251875622,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.31544886876396405,
+      "hi": 0.6303325655118914,
+      "width": 0.3148836967479274,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-3",
+   "truth": 0.469,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.44387882631162906,
+    "error": -0.025121173688370912,
+    "inner_rms": 0.03685340186718396,
+    "intervals": {
+     "naive": {
+      "lo": 0.4387799698891848,
+      "hi": 0.44897768273407335,
+      "width": 0.010197712844888573,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.36645270207100206,
+      "hi": 0.521304950552256,
+      "width": 0.15485224848125395,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.31047197246716146,
+      "hi": 0.5772856801560966,
+      "width": 0.26681370768893514,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.4259252516426259,
+    "error": -0.04307474835737407,
+    "inner_rms": 0.04784308419268146,
+    "intervals": {
+     "naive": {
+      "lo": 0.42079141967912104,
+      "hi": 0.43105908360613077,
+      "width": 0.01026766392700973,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.3254106615891138,
+      "hi": 0.526439841696138,
+      "width": 0.2010291801070242,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.26987466759966977,
+      "hi": 0.581975835685582,
+      "width": 0.3121011680859122,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-4",
+   "truth": 0.486,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.46714386850282585,
+    "error": -0.018856131497174133,
+    "inner_rms": 0.036994853514868586,
+    "intervals": {
+     "naive": {
+      "lo": 0.4615225385389303,
+      "hi": 0.4727651984667214,
+      "width": 0.011242659927791054,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.3894205653779498,
+      "hi": 0.5448671716277019,
+      "width": 0.15544660624975215,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3335663278980405,
+      "hi": 0.6007214091076112,
+      "width": 0.26715508120957066,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.4413735055155209,
+    "error": -0.044626494484479085,
+    "inner_rms": 0.047759089427943234,
+    "intervals": {
+     "naive": {
+      "lo": 0.436245259457105,
+      "hi": 0.4465017515739368,
+      "width": 0.010256492116831772,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.3410353819145122,
+      "hi": 0.5417116291165296,
+      "width": 0.20067624720201738,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.28540939648893593,
+      "hi": 0.5973376145421059,
+      "width": 0.31192821805316995,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-5",
+   "truth": 0.494,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.4868763544522675,
+    "error": -0.007123645547732482,
+    "inner_rms": 0.03716056288807441,
+    "intervals": {
+     "naive": {
+      "lo": 0.4822724547361101,
+      "hi": 0.49148025416842495,
+      "width": 0.009207799432314867,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.40880490885294885,
+      "hi": 0.5649478000515862,
+      "width": 0.15614289119863733,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3529146302362508,
+      "hi": 0.6208380786682842,
+      "width": 0.2679234484320334,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.492307922985505,
+    "error": -0.0016920770144949748,
+    "inner_rms": 0.048972163954736615,
+    "intervals": {
+     "naive": {
+      "lo": 0.4871396298592244,
+      "hi": 0.49747621611178566,
+      "width": 0.010336586252561286,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.38942122437470117,
+      "hi": 0.5951946215963089,
+      "width": 0.2057733972216077,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3339511838831934,
+      "hi": 0.6506646620878167,
+      "width": 0.3167134782046233,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-6",
+   "truth": 0.556,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.5414305363267806,
+    "error": -0.01456946367321943,
+    "inner_rms": 0.03715702232685701,
+    "intervals": {
+     "naive": {
+      "lo": 0.5357584134736497,
+      "hi": 0.5471026591799115,
+      "width": 0.011344245706261802,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.46336652917055837,
+      "hi": 0.6194945434830028,
+      "width": 0.15612801431244444,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4074148946338736,
+      "hi": 0.6754461780196876,
+      "width": 0.26803128338581406,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5323017230267757,
+    "error": -0.023698276973224353,
+    "inner_rms": 0.04863438825307545,
+    "intervals": {
+     "naive": {
+      "lo": 0.5271783294754615,
+      "hi": 0.5374251165780899,
+      "width": 0.010246787102628385,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.43012466483224965,
+      "hi": 0.6344787812213017,
+      "width": 0.2043541163890521,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.37517133562495053,
+      "hi": 0.6894321104286009,
+      "width": 0.31426077480365033,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": false
+  },
+  {
+   "target": "Post-7",
+   "truth": 0.474,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.4618896162741126,
+    "error": -0.012110383725887353,
+    "inner_rms": 0.03704880588186266,
+    "intervals": {
+     "naive": {
+      "lo": 0.4573624106654507,
+      "hi": 0.46641682188277456,
+      "width": 0.009054411217323866,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.38405296343229556,
+      "hi": 0.5397262691159297,
+      "width": 0.15567330568363413,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3282251422832525,
+      "hi": 0.5955540902649727,
+      "width": 0.26732894798172024,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.46393021768843273,
+    "error": -0.010069782311567244,
+    "inner_rms": 0.04891276500083735,
+    "intervals": {
+     "naive": {
+      "lo": 0.4587620713646631,
+      "hi": 0.46909836401220234,
+      "width": 0.010336292647539214,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.36116831164904306,
+      "hi": 0.5666921237278224,
+      "width": 0.20552381207877934,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.30604034761196414,
+      "hi": 0.6218200877649014,
+      "width": 0.31577974015293725,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "Post-8",
+   "truth": 0.519,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.5290878245434832,
+    "error": 0.010087824543483226,
+    "inner_rms": 0.037047604467493354,
+    "intervals": {
+     "naive": {
+      "lo": 0.5233714773817474,
+      "hi": 0.5348041717052191,
+      "width": 0.011432694323471715,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.4512536957795941,
+      "hi": 0.6069219533073724,
+      "width": 0.1556682575277783,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3941848704784833,
+      "hi": 0.6639907786084832,
+      "width": 0.26980590812999994,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5142472637000179,
+    "error": -0.004752736299982074,
+    "inner_rms": 0.04896027914302407,
+    "intervals": {
+     "naive": {
+      "lo": 0.5091066526143022,
+      "hi": 0.5193878747857337,
+      "width": 0.010281222171431459,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.41138553415208506,
+      "hi": 0.6171089932479508,
+      "width": 0.2057234590958657,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3560610876538636,
+      "hi": 0.6724334397461723,
+      "width": 0.31637235209230874,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR+auto_ais_reranking",
+   "truth": 0.714,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.7647690877030136,
+    "error": 0.05076908770301358,
+    "inner_rms": 0.035823148884147366,
+    "intervals": {
+     "naive": {
+      "lo": 0.7592053611857076,
+      "hi": 0.7703328142203195,
+      "width": 0.011127453034611934,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.6895074446614722,
+      "hi": 0.8400307307445549,
+      "width": 0.15052328608308274,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.6243126252740986,
+      "hi": 0.9052255501319285,
+      "width": 0.2809129248578299,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.8101999038444716,
+    "error": 0.09619990384447163,
+    "inner_rms": 0.04303926890254324,
+    "intervals": {
+     "naive": {
+      "lo": 0.8051046759953723,
+      "hi": 0.8152951316935709,
+      "width": 0.010190455698198653,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.7197777552112578,
+      "hi": 0.9006220524776855,
+      "width": 0.1808442972664277,
+      "covers": false
+     },
+     "rank_max": {
+      "lo": 0.6463878840750968,
+      "hi": 0.9740119236138464,
+      "width": 0.3276240395387495,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-10",
+   "truth": 0.655,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.6541395734894346,
+    "error": -0.000860426510565393,
+    "inner_rms": 0.03734959505217268,
+    "intervals": {
+     "naive": {
+      "lo": 0.6483987787567103,
+      "hi": 0.659880368222159,
+      "width": 0.01148158946544875,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.5756709860502474,
+      "hi": 0.7326081609286219,
+      "width": 0.15693717487837455,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.519301227479746,
+      "hi": 0.7889779194991232,
+      "width": 0.26967669201937716,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.6643560143381061,
+    "error": 0.009356014338106067,
+    "inner_rms": 0.04892112757781897,
+    "intervals": {
+     "naive": {
+      "lo": 0.6592465842400368,
+      "hi": 0.6694654444361754,
+      "width": 0.010218860196138602,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.5615765391764226,
+      "hi": 0.7671354894997896,
+      "width": 0.20555895032336702,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.5053835921263616,
+      "hi": 0.8233284365498506,
+      "width": 0.3179448444234889,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": false
+  },
+  {
+   "target": "RTR-11",
+   "truth": 0.51,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.4888214432799345,
+    "error": -0.021178556720065522,
+    "inner_rms": 0.03709348773461154,
+    "intervals": {
+     "naive": {
+      "lo": 0.4846579671592455,
+      "hi": 0.4929849194006235,
+      "width": 0.008326952241378027,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.4108909173488785,
+      "hi": 0.5667519692109905,
+      "width": 0.15586105186211197,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3550034543505074,
+      "hi": 0.6226394322093616,
+      "width": 0.2676359778588542,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.49853721665669853,
+    "error": -0.011462783343301475,
+    "inner_rms": 0.048894669570452555,
+    "intervals": {
+     "naive": {
+      "lo": 0.4933922542341956,
+      "hi": 0.5036821790792014,
+      "width": 0.010289924845005849,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.39581332770583194,
+      "hi": 0.6012611056075652,
+      "width": 0.20544777790173324,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.34072497512069816,
+      "hi": 0.656349458192699,
+      "width": 0.3156244830720008,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-12",
+   "truth": 0.633,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.6287103830975386,
+    "error": -0.004289616902461435,
+    "inner_rms": 0.03736329535425639,
+    "intervals": {
+     "naive": {
+      "lo": 0.6233003260871742,
+      "hi": 0.6341204401079029,
+      "width": 0.010820114020728688,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.5502130123917457,
+      "hi": 0.7072077538033315,
+      "width": 0.15699474141158576,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4940756377369693,
+      "hi": 0.7633451284581079,
+      "width": 0.2692694907211386,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.6371467667920397,
+    "error": 0.0041467667920397355,
+    "inner_rms": 0.048963528682394425,
+    "intervals": {
+     "naive": {
+      "lo": 0.6320321904652637,
+      "hi": 0.6422613431188158,
+      "width": 0.010229152653552065,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.534278210215223,
+      "hi": 0.7400153233688564,
+      "width": 0.2057371131536334,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4784646432051535,
+      "hi": 0.795828890378926,
+      "width": 0.31736424717377254,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-2",
+   "truth": 0.26,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.26392671140011664,
+    "error": 0.003926711400116634,
+    "inner_rms": 0.037435929303101564,
+    "intervals": {
+     "naive": {
+      "lo": 0.2608027424215059,
+      "hi": 0.26705068037872737,
+      "width": 0.00624793795722145,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.18527674243032524,
+      "hi": 0.34257668036990807,
+      "width": 0.15729993793958283,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.12836640268640714,
+      "hi": 0.39948702011382614,
+      "width": 0.271120617427419,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.2625964939843402,
+    "error": 0.002596493984340198,
+    "inner_rms": 0.04896982723867197,
+    "intervals": {
+     "naive": {
+      "lo": 0.2574084081612424,
+      "hi": 0.26778457980743803,
+      "width": 0.010376171646195642,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.1597147046318183,
+      "hi": 0.3654782833368621,
+      "width": 0.2057635787050438,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.1040007633093381,
+      "hi": 0.4211922246593423,
+      "width": 0.3171914613500042,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-4",
+   "truth": 0.485,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-6",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.45036599077941036,
+    "error": -0.03463400922058962,
+    "inner_rms": 0.03678085048860712,
+    "intervals": {
+     "naive": {
+      "lo": 0.4460215771656169,
+      "hi": 0.4547104043932038,
+      "width": 0.008688827227586904,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.3730922913290853,
+      "hi": 0.5276396902297354,
+      "width": 0.15454739890065017,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.3164576420528747,
+      "hi": 0.584274339505946,
+      "width": 0.2678166974530713,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.4489301452794604,
+    "error": -0.036069854720539585,
+    "inner_rms": 0.04818374629530118,
+    "intervals": {
+     "naive": {
+      "lo": 0.44381008266857724,
+      "hi": 0.45405020789034356,
+      "width": 0.010240125221766316,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.3476998507062797,
+      "hi": 0.5501604398526412,
+      "width": 0.2024605891463615,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.2924891956468355,
+      "hi": 0.6053710949120853,
+      "width": 0.3128818992652498,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-6",
+   "truth": 0.538,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-8",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.529072763845895,
+    "error": -0.008927236154105067,
+    "inner_rms": 0.03727544497950579,
+    "intervals": {
+     "naive": {
+      "lo": 0.5241643543816381,
+      "hi": 0.5339811733101518,
+      "width": 0.009816818928513715,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.45075995992865914,
+      "hi": 0.6073855677631308,
+      "width": 0.15662560783447166,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.39474830440059683,
+      "hi": 0.6633972232911931,
+      "width": 0.2686489188905963,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5313488205087018,
+    "error": -0.006651179491298231,
+    "inner_rms": 0.04894723158715228,
+    "intervals": {
+     "naive": {
+      "lo": 0.5262144696040999,
+      "hi": 0.5364831714133037,
+      "width": 0.010268701809203806,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.42851450285847126,
+      "hi": 0.6341831381589323,
+      "width": 0.2056686353004611,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.37326844005834825,
+      "hi": 0.6894292009590554,
+      "width": 0.3161607609007071,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-8",
+   "truth": 0.6,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-9"
+   ],
+   "strat": {
+    "estimate": 0.5843586951760726,
+    "error": -0.015641304823927338,
+    "inner_rms": 0.03718004658040269,
+    "intervals": {
+     "naive": {
+      "lo": 0.5790183631624429,
+      "hi": 0.5896990271897024,
+      "width": 0.010680664027259423,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.5062463158581162,
+      "hi": 0.6624710744940291,
+      "width": 0.1562247586359129,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4504309158577623,
+      "hi": 0.718286474494383,
+      "width": 0.2678555586366207,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5845964906046323,
+    "error": -0.01540350939536772,
+    "inner_rms": 0.04883074467387611,
+    "intervals": {
+     "naive": {
+      "lo": 0.5794855637984082,
+      "hi": 0.5897074174108563,
+      "width": 0.010221853612448095,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.48200690287790326,
+      "hi": 0.6871860783313612,
+      "width": 0.20517917545345798,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.42700385609320524,
+      "hi": 0.7421891251160593,
+      "width": 0.31518526902285404,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  },
+  {
+   "target": "RTR-9",
+   "truth": 0.587,
+   "n_sources": 18,
+   "sources": [
+    "LLM-as-retriever",
+    "Post+auto_ais_reranking",
+    "Post-1",
+    "Post-2",
+    "Post-3",
+    "Post-4",
+    "Post-5",
+    "Post-6",
+    "Post-7",
+    "Post-8",
+    "RTR+auto_ais_reranking",
+    "RTR-10",
+    "RTR-11",
+    "RTR-12",
+    "RTR-2",
+    "RTR-4",
+    "RTR-6",
+    "RTR-8"
+   ],
+   "strat": {
+    "estimate": 0.5822518583222265,
+    "error": -0.0047481416777734875,
+    "inner_rms": 0.037346243661674695,
+    "intervals": {
+     "naive": {
+      "lo": 0.5772349350561397,
+      "hi": 0.5872687815883133,
+      "width": 0.010033846532173651,
+      "covers": true
+     },
+     "between_t": {
+      "lo": 0.5037903118932019,
+      "hi": 0.6607134047512511,
+      "width": 0.15692309285804917,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.4475912790587604,
+      "hi": 0.7169124375856926,
+      "width": 0.26932115852693217,
+      "covers": true
+     }
+    }
+   },
+   "unstrat": {
+    "estimate": 0.5937388509028225,
+    "error": 0.006738850902822557,
+    "inner_rms": 0.04894652400293386,
+    "intervals": {
+     "naive": {
+      "lo": 0.5886151999831241,
+      "hi": 0.598862501822521,
+      "width": 0.010247301839396927,
+      "covers": false
+     },
+     "between_t": {
+      "lo": 0.49090601983187176,
+      "hi": 0.6965716819737733,
+      "width": 0.20566566214190152,
+      "covers": true
+     },
+     "rank_max": {
+      "lo": 0.43491227680821465,
+      "hi": 0.7525654249974304,
+      "width": 0.31765314818921575,
+      "covers": true
+     }
+    }
+   },
+   "in_evaluation_cohort": true
+  }
+ ]
+}

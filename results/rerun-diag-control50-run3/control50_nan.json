@@ -1,0 +1,129 @@
+{
+ "per_target": {
+  "LLM-as-retriever": {
+   "trials": 5000,
+   "nan_trials": 4,
+   "coverage_nan_as_miss": 0.9268,
+   "coverage_finite_only": 0.9275420336269016,
+   "mean_width_finite": 0.1754868968991773
+  },
+  "Post+auto_ais_reranking": {
+   "trials": 5000,
+   "nan_trials": 5,
+   "coverage_nan_as_miss": 0.921,
+   "coverage_finite_only": 0.9219219219219219,
+   "mean_width_finite": 0.21618637411589398
+  },
+  "Post-1": {
+   "trials": 5000,
+   "nan_trials": 9,
+   "coverage_nan_as_miss": 0.9272,
+   "coverage_finite_only": 0.9288719695451814,
+   "mean_width_finite": 0.18897801120746754
+  },
+  "Post-2": {
+   "trials": 5000,
+   "nan_trials": 5,
+   "coverage_nan_as_miss": 0.9258,
+   "coverage_finite_only": 0.9267267267267267,
+   "mean_width_finite": 0.19400675790678246
+  },
+  "Post-3": {
+   "trials": 5000,
+   "nan_trials": 5,
+   "coverage_nan_as_miss": 0.902,
+   "coverage_finite_only": 0.9029029029029029,
+   "mean_width_finite": 0.18059851365105736
+  },
+  "Post-4": {
+   "trials": 5000,
+   "nan_trials": 6,
+   "coverage_nan_as_miss": 0.9218,
+   "coverage_finite_only": 0.9229074889867841,
+   "mean_width_finite": 0.1862920137324927
+  },
+  "Post-5": {
+   "trials": 5000,
+   "nan_trials": 4,
+   "coverage_nan_as_miss": 0.9258,
+   "coverage_finite_only": 0.9265412329863891,
+   "mean_width_finite": 0.1647800615930897
+  },
+  "Post-7": {
+   "trials": 5000,
+   "nan_trials": 5,
+   "coverage_nan_as_miss": 0.9154,
+   "coverage_finite_only": 0.9163163163163163,
+   "mean_width_finite": 0.16175098690566447
+  },
+  "Post-8": {
+   "trials": 5000,
+   "nan_trials": 6,
+   "coverage_nan_as_miss": 0.9322,
+   "coverage_finite_only": 0.933319983980777,
+   "mean_width_finite": 0.18625471934378046
+  },
+  "RTR+auto_ais_reranking": {
+   "trials": 5000,
+   "nan_trials": 10,
+   "coverage_nan_as_miss": 0.9288,
+   "coverage_finite_only": 0.9306613226452906,
+   "mean_width_finite": 0.2072464586090822
+  },
+  "RTR-11": {
+   "trials": 5000,
+   "nan_trials": 4,
+   "coverage_nan_as_miss": 0.9172,
+   "coverage_finite_only": 0.9179343474779824,
+   "mean_width_finite": 0.1734183932800292
+  },
+  "RTR-12": {
+   "trials": 5000,
+   "nan_trials": 10,
+   "coverage_nan_as_miss": 0.9254,
+   "coverage_finite_only": 0.9272545090180361,
+   "mean_width_finite": 0.19646941037138713
+  },
+  "RTR-2": {
+   "trials": 5000,
+   "nan_trials": 1,
+   "coverage_nan_as_miss": 0.922,
+   "coverage_finite_only": 0.9221844368873775,
+   "mean_width_finite": 0.14559918469255836
+  },
+  "RTR-4": {
+   "trials": 5000,
+   "nan_trials": 6,
+   "coverage_nan_as_miss": 0.929,
+   "coverage_finite_only": 0.9301161393672407,
+   "mean_width_finite": 0.18899542975419822
+  },
+  "RTR-6": {
+   "trials": 5000,
+   "nan_trials": 6,
+   "coverage_nan_as_miss": 0.922,
+   "coverage_finite_only": 0.9231077292751302,
+   "mean_width_finite": 0.18534506328639952
+  },
+  "RTR-8": {
+   "trials": 5000,
+   "nan_trials": 5,
+   "coverage_nan_as_miss": 0.9212,
+   "coverage_finite_only": 0.9221221221221221,
+   "mean_width_finite": 0.1961076259564289
+  },
+  "RTR-9": {
+   "trials": 5000,
+   "nan_trials": 7,
+   "coverage_nan_as_miss": 0.923,
+   "coverage_finite_only": 0.9242940116162628,
+   "mean_width_finite": 0.18493365695305983
+  }
+ },
+ "aggregate": {
+  "nan_trials": 98,
+  "trials": 85000,
+  "mean_coverage_finite_only": 0.9238073644354907,
+  "mean_width_finite": 0.18426173872109117
+ }
+}
