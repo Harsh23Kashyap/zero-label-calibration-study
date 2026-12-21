@@ -95,6 +95,9 @@ main:not(.is-loaded) > section:not(#loading) { display: none; }
 .hero[data-enter] .hero__copy > :nth-child(3) { transition-delay: 100ms; }
 .hero[data-enter] .hero__copy > :nth-child(4), .hero[data-enter] .rail-figure { transition-delay: 150ms; }
 html.m-enter:not(.m-enter-done) .hero[data-enter] :is(.hero__copy > *, .rail-figure) { opacity: 0; transform: translateY(8px); }
+@media (prefers-reduced-motion: reduce) {
+  .hero[data-enter] :is(.hero__copy > *, .rail-figure) { transition: none; }
+}
 
 /* Splits on a 12-column grid: text on the left line, the exhibit from column 7. */
 .split { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 32px; align-items: start; }

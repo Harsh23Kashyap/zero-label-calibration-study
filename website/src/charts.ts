@@ -350,14 +350,20 @@ export function drawSystem(svg: SVGSVGElement, t: Target, rules: string[], metho
   const ivs = rules.map((r) => t.rules[r][method]);
   const lo = Math.floor((Math.min(t.truth, ...ivs.map((v) => v.lo)) - 0.02) * 20) / 20;
   const hi = Math.ceil((Math.max(t.truth, ...ivs.map((v) => v.hi)) + 0.02) * 20) / 20;
-  const narrow = avail(svg) < 440;
+  const narrow = avail(svg) < 640;
   const left = narrow ? 8 : 232, right = 32, rowH = narrow ? 40 : 28, top = 8, axisH = 40;
   const H = top + rules.length * rowH + axisH;
   const W = size(svg, H, 280);
   const x = (v: number) => left + ((v - lo) / (hi - lo)) * (W - left - right);
   const ticks: number[] = [];
   for (let v = lo; v <= hi + 1e-9; v += 0.05) ticks.push(Math.round(v * 100) / 100);
-  xGrid(svg, x, ticks, top, top + rules.length * rowH, (v) => v.toFixed(2));
+  const labelTicks = [ticks[0]];
+  const lastTick = ticks[ticks.length - 1];
+  for (const v of ticks.slice(1, -1)) {
+    if (x(v) - x(labelTicks[labelTicks.length - 1]) >= 48 && x(lastTick) - x(v) >= 48) labelTicks.push(v);
+  }
+  labelTicks.push(lastTick);
+  xGrid(svg, x, labelTicks, top, top + rules.length * rowH, (v) => v.toFixed(2));
   el("text", { x: left, y: H - 4, class: "rail__axis" }, svg, "Human attribution rate");
   rules.forEach((r, i) => {
     const iv = t.rules[r][method];
