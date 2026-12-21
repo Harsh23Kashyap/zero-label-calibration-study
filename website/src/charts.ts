@@ -375,7 +375,12 @@ export function drawSystem(svg: SVGSVGElement, t: Target, rules: string[], metho
     el("rect", { x: x(iv.lo), y: mid - 4, width: Math.max(2, x(iv.hi) - x(iv.lo)), height: 8, rx: 4, class: `rail__bar rail__bar--${method}` }, g);
     if (!iv.covers) missIcon(g, Math.min(W - 16, x(iv.hi) + 6), mid);
   });
-  el("line", { x1: x(t.truth), x2: x(t.truth), y1: top, y2: top + rules.length * rowH, class: "rail__truth" }, svg);
+  if (narrow) {
+    rules.forEach((_, i) => {
+      const mid = top + i * rowH + 28;
+      el("line", { x1: x(t.truth), x2: x(t.truth), y1: mid - 8, y2: mid + 8, class: "rail__truth" }, svg);
+    });
+  } else el("line", { x1: x(t.truth), x2: x(t.truth), y1: top, y2: top + rules.length * rowH, class: "rail__truth" }, svg);
 }
 
 // AMENDMENT-5 P2: for each target, the check-then-act fallback and within-system StratPPI given the same mean label
