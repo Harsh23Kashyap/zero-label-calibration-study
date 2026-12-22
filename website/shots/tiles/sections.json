@@ -594,5 +594,14 @@
    "consoleErrors": []
   }
  },
- "at": "2026-12-11T21:52:23.782Z"
+ "at": "2026-12-11T21:52:23.782Z",
+ "tile_refresh": {
+  "at": "2026-12-22T06:23:30.614233+00:00",
+  "source": "https://harsh-zero-label-calibration-study.dhruv249983.chatgpt.site",
+  "files": [
+   "desktop-sec-16-a.jpg",
+   "mobile-sec-16-a.jpg"
+  ],
+  "note": "Footer tiles replaced with fresh hosted viewport captures, light theme, reduced motion. Remaining tiles and original section geometry are historical; this record is not a current whole-page layout audit."
+ }
 }
