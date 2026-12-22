@@ -1,6 +1,6 @@
 # scripts
 
-Each runner takes the path to the AttributedQA `ratings.csv` and refuses to write into an existing output directory.
+The run wrappers take the path to the AttributedQA `ratings.csv` and refuse an existing run directory. The summary helper is an exception: `summarize_paper_corner.py` writes `results/paper-corner-headline.json` in overwrite mode. Preserve the saved result before running that helper again.
 
 The six `run_extension.py` and `run_amendment1.py` through `run_amendment5.py` wrappers print the worker's status but do not propagate a failed worker's exit code. Their shell exit status alone does not establish a successful run. Check `exit_code` in the printed JSON or run record, and `returncode` in the gzip receipt; both must be zero. Then check that the worker produced every expected output and that the relevant validator reports `passed: true`.
 

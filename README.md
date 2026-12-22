@@ -63,7 +63,7 @@ python3 validate/compare_rerun_a5.py <attempt>
 environment/.venv/bin/python scripts/summarize_paper_corner.py
 ```
 
-The extension runner refuses to start if the protocol seal is broken, and every runner refuses to write into an existing directory. The extension took 293 s in the original run and 885 s in the clean rerun on this laptop; AMENDMENT-5 took 179 s and 183 s.
+The extension runner refuses to start if the protocol seal is broken. The run wrappers refuse an existing run directory, but their shell exit status alone does not establish success; inspect the worker status and expected outputs as described in `scripts/README.md`. The summary helper `summarize_paper_corner.py` writes the fixed path `results/paper-corner-headline.json` in overwrite mode, so running it again replaces that saved summary. The extension took 293 s in the original run and 885 s in the clean rerun on this laptop; AMENDMENT-5 took 179 s and 183 s.
 
 Site, from `website/`: `npm ci`, `npm run build`, `npm run check`, `npm run preview` (binds 127.0.0.1). `SITE_BASE` sets the base path.
 
