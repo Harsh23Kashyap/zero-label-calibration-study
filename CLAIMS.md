@@ -172,7 +172,7 @@ A post-hoc diagnosis suggests that two Table 2 classical widths are Wald interva
 
 ## C24
 
-A second implementation in validate/ recomputed the primary count as 16 of 17 and passed 39 checks with 11 of 11 planted corruptions rejected; for the second amendment it passed 59 of 59 checks, for the third 35 of 35 and for the fifth 13 of 13, with 13, 13 and 14 corruptions rejected, after first versions that failed 2, 4 and 1 checks through their own defects.
+A second implementation in validate/ recomputed the primary count as 16 of 17 and passed 39 checks with 11 of 11 planted corruptions rejected; for the second amendment it passed 59 of 59 checks, for the third 35 of 35 and for the fifth 13 of 13, with 13, 13 and 14 corruptions rejected. The initial second-, third- and fifth-amendment reports failed 2, 4 and 1 checks, respectively. The fifth-amendment pass followed revised width tolerances and more fresh draws, so it uses a changed criterion; the initial discrepancy is not established as a validator defect. One of its 14 rejected mutations stopped the validator with an exception. The earlier failure records remain available.
 
 - Label: separately implemented local validation
 - Evidence: `results/extension-validation.json#/checks`; `results/extension-validation.json#/corruption_tests`; `results/amendment-2-v2-validation.json`; `results/amendment-3-v2-validation.json#/checks_passed`; `results/amendment-3-v2-validation.json#/corruptions_rejected`; `results/amendment-3-validation.json`; `results/amendment-5-run1-v2-validation.json#/checks_passed`; `results/amendment-5-run1-v2-validation.json#/corruptions_rejected`; `results/amendment-5-validation.json#/checks_passed`; `results/validation-disposition.json`
