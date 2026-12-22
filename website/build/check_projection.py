@@ -101,6 +101,9 @@ def main():
         problems.append("data_sha256 does not match the data")
     if len(data["claims"]) != len(claims):
         problems.append(f"{len(data['claims'])} claims projected, {len(claims)} in claims.json")
+    projected_ids = [c["id"] for c in data["claims"]]
+    if len(set(projected_ids)) != len(projected_ids) or set(projected_ids) != set(claims):
+        problems.append("projected claim IDs must contain every source claim exactly once")
     for c in data["claims"]:
         src = claims.get(c["id"])
         if not src:
