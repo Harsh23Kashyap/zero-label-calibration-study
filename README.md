@@ -1,5 +1,9 @@
 # Transferring an autorater's bias correction to a system with no labels
 
+[Open the website](https://harsh-zero-label-calibration-study.dhruv249983.chatgpt.site) · [Browse the source](https://github.com/Harsh23Kashyap/zero-label-calibration-study)
+
+**Project guide:** [Results and limitations](FINDINGS.md) · [Study plan](PROTOCOL.md) · [Website setup](website/README.md) · [Release notes](SOURCE_RELEASE_NOTES.md)
+
 An independent study of "Stratified Prediction-Powered Inference for Hybrid Language Model Evaluation" (StratPPI, NeurIPS 2024, arXiv:2406.04291) and its companion "Bayesian Prediction-Powered Inference" (BayesPPI, arXiv:2405.06034), on the released AttributedQA ratings.
 
 ## Question
