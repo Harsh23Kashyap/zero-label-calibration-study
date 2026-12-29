@@ -53,7 +53,7 @@ export function startApp(data: StudyData): void {
     const t = current();
     exportBtn.disabled = !t;
     if (!t) {
-      evidence.innerHTML = '<p class="empty">Pick a held-out system to see its interval under each source pool, its control and its label check.</p>';
+      evidence.innerHTML = '<p class="empty">Choose a system to compare its intervals, labeled control and label check.</p>';
       return;
     }
     const r = t.rules[state.rule];
