@@ -2,7 +2,7 @@ import { defineConfig, type Plugin } from "vite";
 
 // SITE_BASE: path the host serves the site under. SITE_URL: public address for og:image and the
 // canonical link; set it again if the host gives a different address.
-const SITE_URL = new URL(process.env.SITE_URL ?? "https://zero-label-judge-transfer.pages.dev/").href.replace(/\/?$/, "/");
+const SITE_URL = new URL(process.env.SITE_URL ?? "https://harsh-zero-label-calibration-study.dhruv249983.chatgpt.site/").href.replace(/\/?$/, "/");
 
 function siteUrl(): Plugin {
   return {
