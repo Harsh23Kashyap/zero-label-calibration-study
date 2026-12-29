@@ -9,3 +9,7 @@ Use AQA_RATINGS_CSV=/absolute/path/to/ratings.csv npm run build from website/ to
 The local viewer now explains the pooled coverage criterion beside its chart. Scientific claims, results and projected data have not been rewritten. Full release/privacy/manual review remains unfinished; do not publish this candidate yet.
 
 The candidate also includes the reviewed root-base, custom-404 and noindex hosting fixes from the local working viewer. The proposed pages.dev metadata address is not a live deployment; set SITE_URL for an eventual approved host. The previous empty sitemap is omitted.
+
+## Website wording
+
+Shorter headings and instructions explain source-pool selection, exports and retry behavior. Scientific findings, qualifications, data, application code and styling are unchanged.
