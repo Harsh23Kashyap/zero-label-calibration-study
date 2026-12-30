@@ -105,3 +105,7 @@ https://harsh-zero-label-calibration-study.dhruv249983.chatgpt.site
 Source: https://github.com/Harsh23Kashyap/zero-label-calibration-study
 
 The recorded study results and failed or superseded checks remain preserved. Source and manual review continue; publication does not certify a new-target confidence guarantee or a complete accessibility audit.
+
+## Strict JSON exports
+
+Some archived result files contain non-finite numeric values that strict JSON parsers reject. The [companion exports](interop/manifest.json) replace those values with `null` and record every original value and JSON Pointer. The original files and their evidence hashes remain unchanged. Verify the exports with `python3 tools/export_strict_json.py`.

@@ -1,0 +1,941 @@
+{
+  "policy": "Non-finite numeric values are represented as null. Original evidence remains unchanged.",
+  "files": [
+    {
+      "source": "results/extension-run1/labeled_per_target.json",
+      "source_sha256": "578bd7454b8d9d11150176c046b43a7774fbd2661ca22323c8e972623643f669",
+      "export": "interop/results/extension-run1/labeled_per_target.json",
+      "export_sha256": "fac3de953617c10520a54c5dd467b14e8b409646a58dec45cc09eadf8dd48502",
+      "replacements": [
+        {
+          "pointer": "/control/LLM-as-retriever/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/LLM-as-retriever/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/LLM-as-retriever/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/LLM-as-retriever/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post+auto_ais_reranking/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post+auto_ais_reranking/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post+auto_ais_reranking/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-1/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-1/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-1/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-1/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-4/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-4/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-4/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-4/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-5/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-5/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-5/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-5/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-11/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-11/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-11/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-11/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-2/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-2/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-8/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-8/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-8/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/mean_width",
+          "original": "NaN"
+        }
+      ]
+    },
+    {
+      "source": "results/extension-run1/summary.json",
+      "source_sha256": "fe535d346c95548168c8d5eba2e8cfbf66e6196a9502dfe2c8a4f2f6deffd6b0",
+      "export": "interop/results/extension-run1/summary.json",
+      "export_sha256": "21ee67ff0449146c7102dcb4c75a16d99d0a3fdb95c86eac373155223b28b947",
+      "replacements": [
+        {
+          "pointer": "/control/50/mean_width",
+          "original": "NaN"
+        }
+      ]
+    },
+    {
+      "source": "results/rerun-extension-run2/labeled_per_target.json",
+      "source_sha256": "578bd7454b8d9d11150176c046b43a7774fbd2661ca22323c8e972623643f669",
+      "export": "interop/results/rerun-extension-run2/labeled_per_target.json",
+      "export_sha256": "fac3de953617c10520a54c5dd467b14e8b409646a58dec45cc09eadf8dd48502",
+      "replacements": [
+        {
+          "pointer": "/control/LLM-as-retriever/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/LLM-as-retriever/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/LLM-as-retriever/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/LLM-as-retriever/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post+auto_ais_reranking/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post+auto_ais_reranking/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post+auto_ais_reranking/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-1/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-1/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-1/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-1/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-4/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-4/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-4/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-4/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-5/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-5/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-5/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-5/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-11/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-11/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-11/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-11/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-2/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-2/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-8/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-8/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-8/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/mean_width",
+          "original": "NaN"
+        }
+      ]
+    },
+    {
+      "source": "results/rerun-extension-run2/summary.json",
+      "source_sha256": "fdacc99900d44f59475647442d05ba98e10d63f962e951414a18c102a1d5b415",
+      "export": "interop/results/rerun-extension-run2/summary.json",
+      "export_sha256": "a4363f4c65a6b5da8391a4ba938771e889448cdf1a4bf4477c02e40b017d4ecf",
+      "replacements": [
+        {
+          "pointer": "/control/50/mean_width",
+          "original": "NaN"
+        }
+      ]
+    },
+    {
+      "source": "results/rerun-extension-run3/labeled_per_target.json",
+      "source_sha256": "578bd7454b8d9d11150176c046b43a7774fbd2661ca22323c8e972623643f669",
+      "export": "interop/results/rerun-extension-run3/labeled_per_target.json",
+      "export_sha256": "fac3de953617c10520a54c5dd467b14e8b409646a58dec45cc09eadf8dd48502",
+      "replacements": [
+        {
+          "pointer": "/control/LLM-as-retriever/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/LLM-as-retriever/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/LLM-as-retriever/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/LLM-as-retriever/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post+auto_ais_reranking/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post+auto_ais_reranking/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post+auto_ais_reranking/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-1/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-1/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-1/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-1/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-2/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-3/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-4/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-4/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-4/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-4/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-5/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-5/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-5/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-5/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-7/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/Post-8/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR+auto_ais_reranking/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-11/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-11/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-11/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-11/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-12/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-2/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-2/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-4/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-6/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-8/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-8/50/per_seed/4/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-8/50/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/per_seed/0/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/per_seed/1/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/per_seed/2/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/per_seed/3/mean_width",
+          "original": "NaN"
+        },
+        {
+          "pointer": "/control/RTR-9/50/mean_width",
+          "original": "NaN"
+        }
+      ]
+    },
+    {
+      "source": "results/rerun-extension-run3/summary.json",
+      "source_sha256": "e771daae939cc60c9a707658a484a4350eb115b6e6f00eb951568b0f71686b40",
+      "export": "interop/results/rerun-extension-run3/summary.json",
+      "export_sha256": "34ea62336ff547880d1f19e31d42c5ffdf2cc0df47fb38896a702cb44b563ac0",
+      "replacements": [
+        {
+          "pointer": "/control/50/mean_width",
+          "original": "NaN"
+        }
+      ]
+    }
+  ]
+}
